@@ -1,0 +1,2169 @@
+[gd_resource type="SpriteFrames" load_steps=269 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/units/core/enemies/dune_devourer/motion.png" id="motion"]
+[ext_resource type="Texture2D" path="res://assets/units/core/enemies/dune_devourer/death.png" id="death"]
+[ext_resource type="Texture2D" path="res://assets/units/core/enemies/dune_devourer/skills.png" id="skills"]
+
+[sub_resource type="AtlasTexture" id="idle_down_0"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_1"]
+atlas = ExtResource("motion")
+region = Rect2(101, 1, 99, 100)
+margin = Rect2(62, 58, 125, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_2"]
+atlas = ExtResource("motion")
+region = Rect2(202, 1, 99, 100)
+margin = Rect2(62, 58, 125, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_3"]
+atlas = ExtResource("motion")
+region = Rect2(303, 1, 97, 100)
+margin = Rect2(63, 58, 127, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_4"]
+atlas = ExtResource("motion")
+region = Rect2(402, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_5"]
+atlas = ExtResource("motion")
+region = Rect2(502, 1, 99, 100)
+margin = Rect2(62, 58, 125, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_6"]
+atlas = ExtResource("motion")
+region = Rect2(603, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_7"]
+atlas = ExtResource("motion")
+region = Rect2(703, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_0"]
+atlas = ExtResource("motion")
+region = Rect2(503, 103, 101, 97)
+margin = Rect2(61, 61, 123, 127)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_1"]
+atlas = ExtResource("motion")
+region = Rect2(1351, 1, 100, 98)
+margin = Rect2(62, 60, 124, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_2"]
+atlas = ExtResource("motion")
+region = Rect2(1, 103, 100, 98)
+margin = Rect2(62, 60, 124, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_3"]
+atlas = ExtResource("motion")
+region = Rect2(803, 1, 101, 100)
+margin = Rect2(61, 58, 123, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_4"]
+atlas = ExtResource("motion")
+region = Rect2(906, 1, 99, 99)
+margin = Rect2(62, 59, 125, 125)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_5"]
+atlas = ExtResource("motion")
+region = Rect2(103, 103, 97, 98)
+margin = Rect2(63, 60, 127, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_6"]
+atlas = ExtResource("motion")
+region = Rect2(202, 103, 98, 98)
+margin = Rect2(63, 60, 126, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_7"]
+atlas = ExtResource("motion")
+region = Rect2(302, 103, 99, 98)
+margin = Rect2(62, 60, 125, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_0"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_1"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_2"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_3"]
+atlas = ExtResource("motion")
+region = Rect2(1, 301, 98, 95)
+margin = Rect2(63, 63, 126, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_4"]
+atlas = ExtResource("motion")
+region = Rect2(606, 103, 98, 97)
+margin = Rect2(63, 61, 126, 127)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_5"]
+atlas = ExtResource("motion")
+region = Rect2(403, 103, 98, 98)
+margin = Rect2(63, 60, 126, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_6"]
+atlas = ExtResource("motion")
+region = Rect2(1007, 1, 98, 99)
+margin = Rect2(63, 59, 126, 125)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_7"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1, 98, 100)
+margin = Rect2(63, 58, 126, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(206, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(311, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(623, 495, 103, 93)
+margin = Rect2(60, 65, 121, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(416, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(101, 301, 103, 95)
+margin = Rect2(60, 63, 121, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(206, 301, 102, 95)
+margin = Rect2(61, 63, 122, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(706, 103, 103, 96)
+margin = Rect2(60, 62, 121, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(811, 103, 103, 96)
+margin = Rect2(60, 62, 121, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(310, 301, 100, 95)
+margin = Rect2(62, 63, 124, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(412, 301, 101, 95)
+margin = Rect2(61, 62, 123, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(515, 301, 101, 95)
+margin = Rect2(61, 62, 123, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(618, 301, 102, 95)
+margin = Rect2(61, 62, 122, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(722, 301, 101, 95)
+margin = Rect2(61, 62, 123, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(916, 103, 101, 96)
+margin = Rect2(61, 61, 123, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(1019, 103, 101, 96)
+margin = Rect2(61, 62, 123, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(1122, 103, 101, 96)
+margin = Rect2(61, 62, 123, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(206, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(1145, 495, 103, 92)
+margin = Rect2(59, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(1145, 495, 103, 92)
+margin = Rect2(59, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(625, 685, 102, 91)
+margin = Rect2(62, 67, 122, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(1250, 495, 103, 92)
+margin = Rect2(61, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(728, 495, 103, 93)
+margin = Rect2(61, 65, 121, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(521, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(206, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(729, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(835, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(941, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(1047, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(1153, 685, 105, 91)
+margin = Rect2(60, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(1355, 495, 105, 92)
+margin = Rect2(60, 66, 119, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(1, 591, 106, 92)
+margin = Rect2(59, 66, 118, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(109, 591, 105, 92)
+margin = Rect2(59, 66, 119, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(1260, 685, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(1368, 685, 105, 91)
+margin = Rect2(59, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(1, 779, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(107, 779, 105, 91)
+margin = Rect2(60, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(214, 779, 105, 91)
+margin = Rect2(60, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(321, 779, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(429, 779, 105, 91)
+margin = Rect2(60, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(536, 779, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(729, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(626, 398, 105, 94)
+margin = Rect2(59, 61, 119, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(626, 398, 105, 94)
+margin = Rect2(59, 61, 119, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(1107, 1, 120, 99)
+margin = Rect2(52, 58, 104, 125)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(1225, 103, 119, 96)
+margin = Rect2(53, 61, 105, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(647, 965, 114, 90)
+margin = Rect2(56, 66, 110, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(216, 591, 109, 92)
+margin = Rect2(58, 66, 115, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(729, 685, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(327, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(421, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(644, 779, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(738, 779, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(832, 779, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(926, 779, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(515, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(609, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(703, 591, 88, 92)
+margin = Rect2(67, 66, 136, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(793, 591, 89, 92)
+margin = Rect2(67, 66, 135, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(1020, 779, 91, 91)
+margin = Rect2(66, 67, 133, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(1113, 779, 91, 91)
+margin = Rect2(66, 67, 133, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(763, 965, 91, 90)
+margin = Rect2(66, 68, 133, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(856, 965, 92, 90)
+margin = Rect2(66, 68, 132, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(950, 965, 92, 90)
+margin = Rect2(66, 68, 132, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(1206, 779, 91, 91)
+margin = Rect2(66, 67, 133, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_0"]
+atlas = ExtResource("motion")
+region = Rect2(327, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_1"]
+atlas = ExtResource("motion")
+region = Rect2(305, 1058, 90, 89)
+margin = Rect2(67, 69, 134, 135)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_2"]
+atlas = ExtResource("motion")
+region = Rect2(489, 1058, 89, 88)
+margin = Rect2(67, 70, 135, 136)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_3"]
+atlas = ExtResource("motion")
+region = Rect2(884, 591, 97, 92)
+margin = Rect2(63, 66, 127, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_4"]
+atlas = ExtResource("motion")
+region = Rect2(1044, 965, 95, 90)
+margin = Rect2(64, 68, 129, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_5"]
+atlas = ExtResource("motion")
+region = Rect2(675, 1058, 92, 86)
+margin = Rect2(66, 72, 132, 138)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_6"]
+atlas = ExtResource("motion")
+region = Rect2(1299, 779, 93, 91)
+margin = Rect2(65, 67, 131, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_right_7"]
+atlas = ExtResource("motion")
+region = Rect2(327, 591, 92, 92)
+margin = Rect2(66, 66, 132, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_0"]
+atlas = ExtResource("motion")
+region = Rect2(1346, 103, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_1"]
+atlas = ExtResource("motion")
+region = Rect2(1437, 103, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_2"]
+atlas = ExtResource("motion")
+region = Rect2(1, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_3"]
+atlas = ExtResource("motion")
+region = Rect2(92, 203, 88, 96)
+margin = Rect2(67, 62, 136, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_4"]
+atlas = ExtResource("motion")
+region = Rect2(182, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_5"]
+atlas = ExtResource("motion")
+region = Rect2(273, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_6"]
+atlas = ExtResource("motion")
+region = Rect2(364, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_7"]
+atlas = ExtResource("motion")
+region = Rect2(455, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_0"]
+atlas = ExtResource("motion")
+region = Rect2(546, 203, 91, 96)
+margin = Rect2(66, 62, 133, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_1"]
+atlas = ExtResource("motion")
+region = Rect2(639, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_2"]
+atlas = ExtResource("motion")
+region = Rect2(730, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_3"]
+atlas = ExtResource("motion")
+region = Rect2(821, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_4"]
+atlas = ExtResource("motion")
+region = Rect2(912, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_5"]
+atlas = ExtResource("motion")
+region = Rect2(1003, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_6"]
+atlas = ExtResource("motion")
+region = Rect2(1094, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_7"]
+atlas = ExtResource("motion")
+region = Rect2(1185, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_0"]
+atlas = ExtResource("motion")
+region = Rect2(1346, 103, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_1"]
+atlas = ExtResource("motion")
+region = Rect2(825, 301, 89, 95)
+margin = Rect2(67, 63, 135, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_2"]
+atlas = ExtResource("motion")
+region = Rect2(916, 301, 89, 95)
+margin = Rect2(67, 63, 135, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_3"]
+atlas = ExtResource("motion")
+region = Rect2(733, 398, 92, 94)
+margin = Rect2(65, 64, 132, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_4"]
+atlas = ExtResource("motion")
+region = Rect2(827, 398, 91, 94)
+margin = Rect2(66, 64, 133, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_5"]
+atlas = ExtResource("motion")
+region = Rect2(1007, 301, 89, 95)
+margin = Rect2(67, 63, 135, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_6"]
+atlas = ExtResource("motion")
+region = Rect2(1276, 203, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_7"]
+atlas = ExtResource("motion")
+region = Rect2(1346, 103, 89, 96)
+margin = Rect2(67, 62, 135, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(983, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(1078, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(1394, 779, 93, 91)
+margin = Rect2(65, 67, 131, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(1, 872, 93, 91)
+margin = Rect2(65, 67, 131, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(1141, 965, 93, 90)
+margin = Rect2(65, 68, 131, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(96, 872, 93, 91)
+margin = Rect2(65, 67, 131, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(1173, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_up_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(1268, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(1363, 591, 89, 92)
+margin = Rect2(68, 66, 135, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(1, 685, 90, 92)
+margin = Rect2(67, 66, 134, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(191, 872, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(1236, 965, 92, 90)
+margin = Rect2(66, 68, 132, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(1330, 965, 92, 90)
+margin = Rect2(66, 68, 132, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(1424, 965, 93, 90)
+margin = Rect2(65, 68, 131, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(1, 1058, 93, 90)
+margin = Rect2(65, 68, 131, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_up_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(285, 872, 92, 91)
+margin = Rect2(66, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(983, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(96, 1058, 91, 90)
+margin = Rect2(66, 68, 133, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(397, 1058, 90, 89)
+margin = Rect2(67, 69, 134, 135)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(833, 495, 97, 93)
+margin = Rect2(63, 65, 127, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(379, 872, 95, 91)
+margin = Rect2(64, 67, 129, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(580, 1058, 93, 87)
+margin = Rect2(65, 71, 131, 137)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(476, 872, 92, 91)
+margin = Rect2(65, 67, 132, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_up_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(983, 591, 93, 92)
+margin = Rect2(65, 66, 131, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(570, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(676, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(782, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(888, 872, 105, 91)
+margin = Rect2(59, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(995, 872, 105, 91)
+margin = Rect2(59, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(93, 685, 105, 92)
+margin = Rect2(59, 66, 119, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(200, 685, 106, 92)
+margin = Rect2(59, 66, 118, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(308, 685, 105, 92)
+margin = Rect2(60, 66, 119, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(1102, 872, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(1210, 872, 105, 91)
+margin = Rect2(60, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(1317, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(1423, 872, 105, 91)
+margin = Rect2(59, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(1, 965, 105, 91)
+margin = Rect2(59, 67, 119, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(108, 965, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(216, 965, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(324, 965, 106, 91)
+margin = Rect2(59, 67, 118, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(570, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(932, 495, 106, 93)
+margin = Rect2(59, 62, 118, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(932, 495, 106, 93)
+margin = Rect2(59, 62, 118, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(1229, 1, 120, 99)
+margin = Rect2(52, 59, 104, 125)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(1367, 203, 118, 96)
+margin = Rect2(53, 62, 106, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(189, 1058, 114, 90)
+margin = Rect2(54, 67, 110, 134)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(432, 965, 109, 91)
+margin = Rect2(57, 67, 115, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(570, 872, 104, 91)
+margin = Rect2(60, 67, 120, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(920, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(1025, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(1130, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(1235, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(1098, 301, 102, 95)
+margin = Rect2(60, 63, 122, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(1202, 301, 102, 95)
+margin = Rect2(60, 63, 122, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(1306, 301, 103, 95)
+margin = Rect2(60, 63, 121, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="idle_down_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(1411, 301, 103, 95)
+margin = Rect2(60, 63, 121, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(1, 398, 100, 95)
+margin = Rect2(61, 63, 124, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(1340, 398, 101, 94)
+margin = Rect2(61, 63, 123, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(1, 495, 101, 94)
+margin = Rect2(61, 63, 123, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(104, 495, 102, 94)
+margin = Rect2(60, 63, 122, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(208, 495, 101, 94)
+margin = Rect2(61, 63, 123, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(311, 495, 101, 94)
+margin = Rect2(61, 63, 123, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(414, 495, 102, 94)
+margin = Rect2(61, 63, 122, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="walk_down_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(103, 398, 101, 95)
+margin = Rect2(61, 63, 123, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_0"]
+atlas = ExtResource("motion")
+region = Rect2(920, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_1"]
+atlas = ExtResource("motion")
+region = Rect2(415, 685, 103, 92)
+margin = Rect2(61, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_2"]
+atlas = ExtResource("motion")
+region = Rect2(415, 685, 103, 92)
+margin = Rect2(61, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_3"]
+atlas = ExtResource("motion")
+region = Rect2(543, 965, 102, 91)
+margin = Rect2(59, 67, 122, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_4"]
+atlas = ExtResource("motion")
+region = Rect2(520, 685, 103, 92)
+margin = Rect2(59, 66, 121, 132)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_5"]
+atlas = ExtResource("motion")
+region = Rect2(1040, 495, 103, 93)
+margin = Rect2(59, 65, 121, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_6"]
+atlas = ExtResource("motion")
+region = Rect2(518, 495, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="attack_down_left_7"]
+atlas = ExtResource("motion")
+region = Rect2(920, 398, 103, 94)
+margin = Rect2(60, 64, 121, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="death_down_0"]
+atlas = ExtResource("death")
+region = Rect2(192, 1, 104, 98)
+margin = Rect2(20, 18, 40, 38)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_1"]
+atlas = ExtResource("death")
+region = Rect2(116, 108, 108, 87)
+margin = Rect2(18, 29, 36, 49)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_2"]
+atlas = ExtResource("death")
+region = Rect2(226, 108, 109, 85)
+margin = Rect2(17, 31, 35, 51)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_3"]
+atlas = ExtResource("death")
+region = Rect2(690, 108, 122, 70)
+margin = Rect2(11, 46, 22, 66)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_4"]
+atlas = ExtResource("death")
+region = Rect2(357, 199, 119, 60)
+margin = Rect2(12, 56, 25, 76)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_right_0"]
+atlas = ExtResource("death")
+region = Rect2(298, 1, 103, 98)
+margin = Rect2(20, 18, 41, 38)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_right_1"]
+atlas = ExtResource("death")
+region = Rect2(1, 108, 113, 89)
+margin = Rect2(15, 27, 31, 47)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_right_2"]
+atlas = ExtResource("death")
+region = Rect2(337, 108, 121, 82)
+margin = Rect2(11, 34, 23, 54)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_right_3"]
+atlas = ExtResource("death")
+region = Rect2(1, 199, 126, 67)
+margin = Rect2(9, 49, 18, 69)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_down_right_4"]
+atlas = ExtResource("death")
+region = Rect2(242, 199, 113, 63)
+margin = Rect2(15, 53, 31, 73)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_right_0"]
+atlas = ExtResource("death")
+region = Rect2(717, 1, 108, 92)
+margin = Rect2(18, 24, 36, 44)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_right_1"]
+atlas = ExtResource("death")
+region = Rect2(506, 1, 106, 93)
+margin = Rect2(19, 23, 38, 43)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_right_2"]
+atlas = ExtResource("death")
+region = Rect2(460, 108, 118, 77)
+margin = Rect2(13, 39, 26, 59)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_right_3"]
+atlas = ExtResource("death")
+region = Rect2(478, 199, 123, 57)
+margin = Rect2(10, 59, 21, 79)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_right_4"]
+atlas = ExtResource("death")
+region = Rect2(833, 199, 119, 52)
+margin = Rect2(12, 64, 25, 84)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_right_0"]
+atlas = ExtResource("death")
+region = Rect2(403, 1, 101, 96)
+margin = Rect2(21, 20, 43, 40)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_right_1"]
+atlas = ExtResource("death")
+region = Rect2(614, 1, 101, 93)
+margin = Rect2(21, 23, 43, 43)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_right_2"]
+atlas = ExtResource("death")
+region = Rect2(580, 108, 108, 77)
+margin = Rect2(18, 39, 36, 59)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_right_3"]
+atlas = ExtResource("death")
+region = Rect2(814, 108, 113, 68)
+margin = Rect2(15, 48, 31, 68)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_right_4"]
+atlas = ExtResource("death")
+region = Rect2(603, 199, 113, 57)
+margin = Rect2(15, 59, 31, 79)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_0"]
+atlas = ExtResource("death")
+region = Rect2(1, 1, 93, 105)
+margin = Rect2(25, 11, 51, 31)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_1"]
+atlas = ExtResource("death")
+region = Rect2(96, 1, 94, 105)
+margin = Rect2(25, 11, 50, 31)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_2"]
+atlas = ExtResource("death")
+region = Rect2(827, 1, 102, 92)
+margin = Rect2(21, 24, 42, 44)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_3"]
+atlas = ExtResource("death")
+region = Rect2(129, 199, 111, 64)
+margin = Rect2(16, 52, 33, 72)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="death_up_4"]
+atlas = ExtResource("death")
+region = Rect2(718, 199, 113, 57)
+margin = Rect2(15, 59, 31, 79)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.8529411765)
+metadata/v13_draw_scale = 1
+
+[sub_resource type="AtlasTexture" id="skill_cell_0"]
+atlas = ExtResource("skills")
+region = Rect2(412, 108, 99, 95)
+margin = Rect2(62, 61, 125, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_1"]
+atlas = ExtResource("skills")
+region = Rect2(103, 1, 100, 101)
+margin = Rect2(60, 58, 124, 123)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_2"]
+atlas = ExtResource("skills")
+region = Rect2(1, 1, 100, 105)
+margin = Rect2(63, 54, 124, 119)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_3"]
+atlas = ExtResource("skills")
+region = Rect2(513, 108, 102, 95)
+margin = Rect2(61, 58, 122, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_4"]
+atlas = ExtResource("skills")
+region = Rect2(426, 206, 100, 93)
+margin = Rect2(61, 64, 124, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_5"]
+atlas = ExtResource("skills")
+region = Rect2(692, 1, 98, 97)
+margin = Rect2(63, 61, 126, 127)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_6"]
+atlas = ExtResource("skills")
+region = Rect2(1, 108, 110, 96)
+margin = Rect2(54, 62, 114, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_7"]
+atlas = ExtResource("skills")
+region = Rect2(455, 1, 117, 98)
+margin = Rect2(47, 60, 107, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_8"]
+atlas = ExtResource("skills")
+region = Rect2(205, 1, 123, 100)
+margin = Rect2(42, 58, 101, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_9"]
+atlas = ExtResource("skills")
+region = Rect2(653, 397, 102, 79)
+margin = Rect2(69, 79, 122, 145)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_10"]
+atlas = ExtResource("skills")
+region = Rect2(1, 397, 99, 86)
+margin = Rect2(68, 72, 125, 138)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_11"]
+atlas = ExtResource("skills")
+region = Rect2(108, 302, 102, 91)
+margin = Rect2(63, 67, 122, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_12"]
+atlas = ExtResource("skills")
+region = Rect2(528, 206, 105, 93)
+margin = Rect2(56, 65, 119, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_13"]
+atlas = ExtResource("skills")
+region = Rect2(1, 206, 107, 94)
+margin = Rect2(50, 64, 117, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_14"]
+atlas = ExtResource("skills")
+region = Rect2(617, 108, 107, 95)
+margin = Rect2(46, 63, 117, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_15"]
+atlas = ExtResource("skills")
+region = Rect2(861, 397, 123, 76)
+margin = Rect2(66, 82, 101, 148)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_16"]
+atlas = ExtResource("skills")
+region = Rect2(416, 397, 116, 83)
+margin = Rect2(65, 75, 108, 141)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_17"]
+atlas = ExtResource("skills")
+region = Rect2(507, 302, 109, 89)
+margin = Rect2(62, 69, 115, 135)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_18"]
+atlas = ExtResource("skills")
+region = Rect2(635, 206, 93, 93)
+margin = Rect2(66, 65, 131, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_19"]
+atlas = ExtResource("skills")
+region = Rect2(730, 206, 96, 93)
+margin = Rect2(63, 65, 128, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_20"]
+atlas = ExtResource("skills")
+region = Rect2(110, 206, 101, 94)
+margin = Rect2(59, 64, 123, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_21"]
+atlas = ExtResource("skills")
+region = Rect2(203, 397, 104, 85)
+margin = Rect2(66, 73, 120, 139)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_22"]
+atlas = ExtResource("skills")
+region = Rect2(618, 302, 97, 89)
+margin = Rect2(66, 69, 127, 135)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_23"]
+atlas = ExtResource("skills")
+region = Rect2(212, 302, 93, 91)
+margin = Rect2(66, 67, 131, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_24"]
+atlas = ExtResource("skills")
+region = Rect2(113, 108, 96, 96)
+margin = Rect2(63, 62, 128, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_25"]
+atlas = ExtResource("skills")
+region = Rect2(792, 1, 106, 97)
+margin = Rect2(58, 61, 118, 127)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_26"]
+atlas = ExtResource("skills")
+region = Rect2(900, 1, 112, 97)
+margin = Rect2(55, 61, 112, 127)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_27"]
+atlas = ExtResource("skills")
+region = Rect2(726, 108, 85, 95)
+margin = Rect2(69, 63, 139, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_28"]
+atlas = ExtResource("skills")
+region = Rect2(813, 108, 85, 95)
+margin = Rect2(69, 63, 139, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_29"]
+atlas = ExtResource("skills")
+region = Rect2(211, 108, 87, 96)
+margin = Rect2(68, 62, 137, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_30"]
+atlas = ExtResource("skills")
+region = Rect2(828, 206, 94, 93)
+margin = Rect2(64, 65, 130, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_31"]
+atlas = ExtResource("skills")
+region = Rect2(924, 206, 97, 93)
+margin = Rect2(64, 65, 127, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_32"]
+atlas = ExtResource("skills")
+region = Rect2(213, 206, 102, 94)
+margin = Rect2(63, 64, 122, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_33"]
+atlas = ExtResource("skills")
+region = Rect2(309, 397, 105, 85)
+margin = Rect2(53, 73, 119, 139)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_34"]
+atlas = ExtResource("skills")
+region = Rect2(828, 302, 98, 88)
+margin = Rect2(60, 70, 126, 136)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_35"]
+atlas = ExtResource("skills")
+region = Rect2(307, 302, 94, 91)
+margin = Rect2(64, 67, 130, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_36"]
+atlas = ExtResource("skills")
+region = Rect2(1, 302, 105, 93)
+margin = Rect2(63, 65, 119, 131)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_37"]
+atlas = ExtResource("skills")
+region = Rect2(317, 206, 107, 94)
+margin = Rect2(67, 64, 117, 130)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_38"]
+atlas = ExtResource("skills")
+region = Rect2(900, 108, 107, 95)
+margin = Rect2(71, 63, 117, 129)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_39"]
+atlas = ExtResource("skills")
+region = Rect2(1, 485, 123, 76)
+margin = Rect2(35, 82, 101, 148)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_40"]
+atlas = ExtResource("skills")
+region = Rect2(534, 397, 117, 83)
+margin = Rect2(43, 75, 107, 141)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_41"]
+atlas = ExtResource("skills")
+region = Rect2(717, 302, 109, 89)
+margin = Rect2(53, 69, 115, 135)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_42"]
+atlas = ExtResource("skills")
+region = Rect2(300, 108, 110, 96)
+margin = Rect2(59, 62, 114, 128)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_43"]
+atlas = ExtResource("skills")
+region = Rect2(574, 1, 116, 98)
+margin = Rect2(59, 60, 108, 126)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_44"]
+atlas = ExtResource("skills")
+region = Rect2(330, 1, 123, 100)
+margin = Rect2(58, 58, 101, 124)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_45"]
+atlas = ExtResource("skills")
+region = Rect2(757, 397, 102, 79)
+margin = Rect2(52, 79, 122, 145)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_46"]
+atlas = ExtResource("skills")
+region = Rect2(102, 397, 99, 86)
+margin = Rect2(56, 72, 125, 138)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[sub_resource type="AtlasTexture" id="skill_cell_47"]
+atlas = ExtResource("skills")
+region = Rect2(403, 302, 102, 91)
+margin = Rect2(58, 67, 122, 133)
+filter_clip = true
+metadata/v13_anchor = Vector2(0.5, 0.7053571429)
+metadata/v13_draw_scale = 0.99
+
+[resource]
+animations = [
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_0")}, {"duration": 1, "texture": SubResource("idle_down_1")}, {"duration": 1, "texture": SubResource("idle_down_2")}, {"duration": 1, "texture": SubResource("idle_down_3")}, {"duration": 1, "texture": SubResource("idle_down_4")}, {"duration": 1, "texture": SubResource("idle_down_5")}, {"duration": 1, "texture": SubResource("idle_down_6")}, {"duration": 1, "texture": SubResource("idle_down_7")}], "loop": true, "name": &"idle_down", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_down_0")}, {"duration": 1, "texture": SubResource("walk_down_1")}, {"duration": 1, "texture": SubResource("walk_down_2")}, {"duration": 1, "texture": SubResource("walk_down_3")}, {"duration": 1, "texture": SubResource("walk_down_4")}, {"duration": 1, "texture": SubResource("walk_down_5")}, {"duration": 1, "texture": SubResource("walk_down_6")}, {"duration": 1, "texture": SubResource("walk_down_7")}], "loop": true, "name": &"walk_down", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_down_0")}, {"duration": 1.066666667, "texture": SubResource("attack_down_1")}, {"duration": 1.066666667, "texture": SubResource("attack_down_2")}, {"duration": 0.96, "texture": SubResource("attack_down_3")}, {"duration": 0.96, "texture": SubResource("attack_down_4")}, {"duration": 0.96, "texture": SubResource("attack_down_5")}, {"duration": 0.96, "texture": SubResource("attack_down_6")}, {"duration": 0.96, "texture": SubResource("attack_down_7")}], "loop": false, "name": &"attack_down", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_right_0")}, {"duration": 1, "texture": SubResource("idle_down_right_1")}, {"duration": 1, "texture": SubResource("idle_down_right_2")}, {"duration": 1, "texture": SubResource("idle_down_right_3")}, {"duration": 1, "texture": SubResource("idle_down_right_4")}, {"duration": 1, "texture": SubResource("idle_down_right_5")}, {"duration": 1, "texture": SubResource("idle_down_right_6")}, {"duration": 1, "texture": SubResource("idle_down_right_7")}], "loop": true, "name": &"idle_down_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_down_right_0")}, {"duration": 1, "texture": SubResource("walk_down_right_1")}, {"duration": 1, "texture": SubResource("walk_down_right_2")}, {"duration": 1, "texture": SubResource("walk_down_right_3")}, {"duration": 1, "texture": SubResource("walk_down_right_4")}, {"duration": 1, "texture": SubResource("walk_down_right_5")}, {"duration": 1, "texture": SubResource("walk_down_right_6")}, {"duration": 1, "texture": SubResource("walk_down_right_7")}], "loop": true, "name": &"walk_down_right", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_down_right_0")}, {"duration": 1.066666667, "texture": SubResource("attack_down_right_1")}, {"duration": 1.066666667, "texture": SubResource("attack_down_right_2")}, {"duration": 0.96, "texture": SubResource("attack_down_right_3")}, {"duration": 0.96, "texture": SubResource("attack_down_right_4")}, {"duration": 0.96, "texture": SubResource("attack_down_right_5")}, {"duration": 0.96, "texture": SubResource("attack_down_right_6")}, {"duration": 0.96, "texture": SubResource("attack_down_right_7")}], "loop": false, "name": &"attack_down_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_right_0")}, {"duration": 1, "texture": SubResource("idle_right_1")}, {"duration": 1, "texture": SubResource("idle_right_2")}, {"duration": 1, "texture": SubResource("idle_right_3")}, {"duration": 1, "texture": SubResource("idle_right_4")}, {"duration": 1, "texture": SubResource("idle_right_5")}, {"duration": 1, "texture": SubResource("idle_right_6")}, {"duration": 1, "texture": SubResource("idle_right_7")}], "loop": true, "name": &"idle_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_right_0")}, {"duration": 1, "texture": SubResource("walk_right_1")}, {"duration": 1, "texture": SubResource("walk_right_2")}, {"duration": 1, "texture": SubResource("walk_right_3")}, {"duration": 1, "texture": SubResource("walk_right_4")}, {"duration": 1, "texture": SubResource("walk_right_5")}, {"duration": 1, "texture": SubResource("walk_right_6")}, {"duration": 1, "texture": SubResource("walk_right_7")}], "loop": true, "name": &"walk_right", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_right_0")}, {"duration": 1.066666667, "texture": SubResource("attack_right_1")}, {"duration": 1.066666667, "texture": SubResource("attack_right_2")}, {"duration": 0.96, "texture": SubResource("attack_right_3")}, {"duration": 0.96, "texture": SubResource("attack_right_4")}, {"duration": 0.96, "texture": SubResource("attack_right_5")}, {"duration": 0.96, "texture": SubResource("attack_right_6")}, {"duration": 0.96, "texture": SubResource("attack_right_7")}], "loop": false, "name": &"attack_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_right_0")}, {"duration": 1, "texture": SubResource("idle_up_right_1")}, {"duration": 1, "texture": SubResource("idle_up_right_2")}, {"duration": 1, "texture": SubResource("idle_up_right_3")}, {"duration": 1, "texture": SubResource("idle_up_right_4")}, {"duration": 1, "texture": SubResource("idle_up_right_5")}, {"duration": 1, "texture": SubResource("idle_up_right_6")}, {"duration": 1, "texture": SubResource("idle_up_right_7")}], "loop": true, "name": &"idle_up_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_up_right_0")}, {"duration": 1, "texture": SubResource("walk_up_right_1")}, {"duration": 1, "texture": SubResource("walk_up_right_2")}, {"duration": 1, "texture": SubResource("walk_up_right_3")}, {"duration": 1, "texture": SubResource("walk_up_right_4")}, {"duration": 1, "texture": SubResource("walk_up_right_5")}, {"duration": 1, "texture": SubResource("walk_up_right_6")}, {"duration": 1, "texture": SubResource("walk_up_right_7")}], "loop": true, "name": &"walk_up_right", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_up_right_0")}, {"duration": 1.066666667, "texture": SubResource("attack_up_right_1")}, {"duration": 1.066666667, "texture": SubResource("attack_up_right_2")}, {"duration": 0.96, "texture": SubResource("attack_up_right_3")}, {"duration": 0.96, "texture": SubResource("attack_up_right_4")}, {"duration": 0.96, "texture": SubResource("attack_up_right_5")}, {"duration": 0.96, "texture": SubResource("attack_up_right_6")}, {"duration": 0.96, "texture": SubResource("attack_up_right_7")}], "loop": false, "name": &"attack_up_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_0")}, {"duration": 1, "texture": SubResource("idle_up_1")}, {"duration": 1, "texture": SubResource("idle_up_2")}, {"duration": 1, "texture": SubResource("idle_up_3")}, {"duration": 1, "texture": SubResource("idle_up_4")}, {"duration": 1, "texture": SubResource("idle_up_5")}, {"duration": 1, "texture": SubResource("idle_up_6")}, {"duration": 1, "texture": SubResource("idle_up_7")}], "loop": true, "name": &"idle_up", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_up_0")}, {"duration": 1, "texture": SubResource("walk_up_1")}, {"duration": 1, "texture": SubResource("walk_up_2")}, {"duration": 1, "texture": SubResource("walk_up_3")}, {"duration": 1, "texture": SubResource("walk_up_4")}, {"duration": 1, "texture": SubResource("walk_up_5")}, {"duration": 1, "texture": SubResource("walk_up_6")}, {"duration": 1, "texture": SubResource("walk_up_7")}], "loop": true, "name": &"walk_up", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_up_0")}, {"duration": 1.066666667, "texture": SubResource("attack_up_1")}, {"duration": 1.066666667, "texture": SubResource("attack_up_2")}, {"duration": 0.96, "texture": SubResource("attack_up_3")}, {"duration": 0.96, "texture": SubResource("attack_up_4")}, {"duration": 0.96, "texture": SubResource("attack_up_5")}, {"duration": 0.96, "texture": SubResource("attack_up_6")}, {"duration": 0.96, "texture": SubResource("attack_up_7")}], "loop": false, "name": &"attack_up", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_left_0")}, {"duration": 1, "texture": SubResource("idle_up_left_1")}, {"duration": 1, "texture": SubResource("idle_up_left_2")}, {"duration": 1, "texture": SubResource("idle_up_left_3")}, {"duration": 1, "texture": SubResource("idle_up_left_4")}, {"duration": 1, "texture": SubResource("idle_up_left_5")}, {"duration": 1, "texture": SubResource("idle_up_left_6")}, {"duration": 1, "texture": SubResource("idle_up_left_7")}], "loop": true, "name": &"idle_up_left", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_up_left_0")}, {"duration": 1, "texture": SubResource("walk_up_left_1")}, {"duration": 1, "texture": SubResource("walk_up_left_2")}, {"duration": 1, "texture": SubResource("walk_up_left_3")}, {"duration": 1, "texture": SubResource("walk_up_left_4")}, {"duration": 1, "texture": SubResource("walk_up_left_5")}, {"duration": 1, "texture": SubResource("walk_up_left_6")}, {"duration": 1, "texture": SubResource("walk_up_left_7")}], "loop": true, "name": &"walk_up_left", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_up_left_0")}, {"duration": 1.066666667, "texture": SubResource("attack_up_left_1")}, {"duration": 1.066666667, "texture": SubResource("attack_up_left_2")}, {"duration": 0.96, "texture": SubResource("attack_up_left_3")}, {"duration": 0.96, "texture": SubResource("attack_up_left_4")}, {"duration": 0.96, "texture": SubResource("attack_up_left_5")}, {"duration": 0.96, "texture": SubResource("attack_up_left_6")}, {"duration": 0.96, "texture": SubResource("attack_up_left_7")}], "loop": false, "name": &"attack_up_left", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_left_0")}, {"duration": 1, "texture": SubResource("idle_left_1")}, {"duration": 1, "texture": SubResource("idle_left_2")}, {"duration": 1, "texture": SubResource("idle_left_3")}, {"duration": 1, "texture": SubResource("idle_left_4")}, {"duration": 1, "texture": SubResource("idle_left_5")}, {"duration": 1, "texture": SubResource("idle_left_6")}, {"duration": 1, "texture": SubResource("idle_left_7")}], "loop": true, "name": &"idle_left", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_left_0")}, {"duration": 1, "texture": SubResource("walk_left_1")}, {"duration": 1, "texture": SubResource("walk_left_2")}, {"duration": 1, "texture": SubResource("walk_left_3")}, {"duration": 1, "texture": SubResource("walk_left_4")}, {"duration": 1, "texture": SubResource("walk_left_5")}, {"duration": 1, "texture": SubResource("walk_left_6")}, {"duration": 1, "texture": SubResource("walk_left_7")}], "loop": true, "name": &"walk_left", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_left_0")}, {"duration": 1.066666667, "texture": SubResource("attack_left_1")}, {"duration": 1.066666667, "texture": SubResource("attack_left_2")}, {"duration": 0.96, "texture": SubResource("attack_left_3")}, {"duration": 0.96, "texture": SubResource("attack_left_4")}, {"duration": 0.96, "texture": SubResource("attack_left_5")}, {"duration": 0.96, "texture": SubResource("attack_left_6")}, {"duration": 0.96, "texture": SubResource("attack_left_7")}], "loop": false, "name": &"attack_left", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_left_0")}, {"duration": 1, "texture": SubResource("idle_down_left_1")}, {"duration": 1, "texture": SubResource("idle_down_left_2")}, {"duration": 1, "texture": SubResource("idle_down_left_3")}, {"duration": 1, "texture": SubResource("idle_down_left_4")}, {"duration": 1, "texture": SubResource("idle_down_left_5")}, {"duration": 1, "texture": SubResource("idle_down_left_6")}, {"duration": 1, "texture": SubResource("idle_down_left_7")}], "loop": true, "name": &"idle_down_left", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("walk_down_left_0")}, {"duration": 1, "texture": SubResource("walk_down_left_1")}, {"duration": 1, "texture": SubResource("walk_down_left_2")}, {"duration": 1, "texture": SubResource("walk_down_left_3")}, {"duration": 1, "texture": SubResource("walk_down_left_4")}, {"duration": 1, "texture": SubResource("walk_down_left_5")}, {"duration": 1, "texture": SubResource("walk_down_left_6")}, {"duration": 1, "texture": SubResource("walk_down_left_7")}], "loop": true, "name": &"walk_down_left", "speed": 16},
+{"frames": [{"duration": 1.066666667, "texture": SubResource("attack_down_left_0")}, {"duration": 1.066666667, "texture": SubResource("attack_down_left_1")}, {"duration": 1.066666667, "texture": SubResource("attack_down_left_2")}, {"duration": 0.96, "texture": SubResource("attack_down_left_3")}, {"duration": 0.96, "texture": SubResource("attack_down_left_4")}, {"duration": 0.96, "texture": SubResource("attack_down_left_5")}, {"duration": 0.96, "texture": SubResource("attack_down_left_6")}, {"duration": 0.96, "texture": SubResource("attack_down_left_7")}], "loop": false, "name": &"attack_down_left", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("death_down_0")}, {"duration": 1, "texture": SubResource("death_down_1")}, {"duration": 1, "texture": SubResource("death_down_2")}, {"duration": 1, "texture": SubResource("death_down_3")}, {"duration": 1, "texture": SubResource("death_down_4")}], "loop": false, "name": &"death_down", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("death_down_right_0")}, {"duration": 1, "texture": SubResource("death_down_right_1")}, {"duration": 1, "texture": SubResource("death_down_right_2")}, {"duration": 1, "texture": SubResource("death_down_right_3")}, {"duration": 1, "texture": SubResource("death_down_right_4")}], "loop": false, "name": &"death_down_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("death_right_0")}, {"duration": 1, "texture": SubResource("death_right_1")}, {"duration": 1, "texture": SubResource("death_right_2")}, {"duration": 1, "texture": SubResource("death_right_3")}, {"duration": 1, "texture": SubResource("death_right_4")}], "loop": false, "name": &"death_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("death_up_right_0")}, {"duration": 1, "texture": SubResource("death_up_right_1")}, {"duration": 1, "texture": SubResource("death_up_right_2")}, {"duration": 1, "texture": SubResource("death_up_right_3")}, {"duration": 1, "texture": SubResource("death_up_right_4")}], "loop": false, "name": &"death_up_right", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("death_up_0")}, {"duration": 1, "texture": SubResource("death_up_1")}, {"duration": 1, "texture": SubResource("death_up_2")}, {"duration": 1, "texture": SubResource("death_up_3")}, {"duration": 1, "texture": SubResource("death_up_4")}], "loop": false, "name": &"death_up", "speed": 8},
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_0")}, {"duration": 1, "texture": SubResource("skill_cell_0")}, {"duration": 1, "texture": SubResource("skill_cell_1")}, {"duration": 1, "texture": SubResource("skill_cell_2")}, {"duration": 1, "texture": SubResource("skill_cell_3")}, {"duration": 1, "texture": SubResource("skill_cell_4")}, {"duration": 1, "texture": SubResource("skill_cell_5")}, {"duration": 1, "texture": SubResource("idle_down_0")}], "loop": false, "name": &"skill_吞沙引潮_down", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_right_0")}, {"duration": 1, "texture": SubResource("skill_cell_6")}, {"duration": 1, "texture": SubResource("skill_cell_7")}, {"duration": 1, "texture": SubResource("skill_cell_8")}, {"duration": 1, "texture": SubResource("skill_cell_9")}, {"duration": 1, "texture": SubResource("skill_cell_10")}, {"duration": 1, "texture": SubResource("skill_cell_11")}, {"duration": 1, "texture": SubResource("idle_down_right_0")}], "loop": false, "name": &"skill_吞沙引潮_down_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_right_0")}, {"duration": 1, "texture": SubResource("skill_cell_12")}, {"duration": 1, "texture": SubResource("skill_cell_13")}, {"duration": 1, "texture": SubResource("skill_cell_14")}, {"duration": 1, "texture": SubResource("skill_cell_15")}, {"duration": 1, "texture": SubResource("skill_cell_16")}, {"duration": 1, "texture": SubResource("skill_cell_17")}, {"duration": 1, "texture": SubResource("idle_right_0")}], "loop": false, "name": &"skill_吞沙引潮_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_right_0")}, {"duration": 1, "texture": SubResource("skill_cell_18")}, {"duration": 1, "texture": SubResource("skill_cell_19")}, {"duration": 1, "texture": SubResource("skill_cell_20")}, {"duration": 1, "texture": SubResource("skill_cell_21")}, {"duration": 1, "texture": SubResource("skill_cell_22")}, {"duration": 1, "texture": SubResource("skill_cell_23")}, {"duration": 1, "texture": SubResource("idle_up_right_0")}], "loop": false, "name": &"skill_吞沙引潮_up_right", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_0")}, {"duration": 1, "texture": SubResource("skill_cell_24")}, {"duration": 1, "texture": SubResource("skill_cell_25")}, {"duration": 1, "texture": SubResource("skill_cell_26")}, {"duration": 1, "texture": SubResource("skill_cell_27")}, {"duration": 1, "texture": SubResource("skill_cell_28")}, {"duration": 1, "texture": SubResource("skill_cell_29")}, {"duration": 1, "texture": SubResource("idle_up_0")}], "loop": false, "name": &"skill_吞沙引潮_up", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_up_left_0")}, {"duration": 1, "texture": SubResource("skill_cell_30")}, {"duration": 1, "texture": SubResource("skill_cell_31")}, {"duration": 1, "texture": SubResource("skill_cell_32")}, {"duration": 1, "texture": SubResource("skill_cell_33")}, {"duration": 1, "texture": SubResource("skill_cell_34")}, {"duration": 1, "texture": SubResource("skill_cell_35")}, {"duration": 1, "texture": SubResource("idle_up_left_0")}], "loop": false, "name": &"skill_吞沙引潮_up_left", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_left_0")}, {"duration": 1, "texture": SubResource("skill_cell_36")}, {"duration": 1, "texture": SubResource("skill_cell_37")}, {"duration": 1, "texture": SubResource("skill_cell_38")}, {"duration": 1, "texture": SubResource("skill_cell_39")}, {"duration": 1, "texture": SubResource("skill_cell_40")}, {"duration": 1, "texture": SubResource("skill_cell_41")}, {"duration": 1, "texture": SubResource("idle_left_0")}], "loop": false, "name": &"skill_吞沙引潮_left", "speed": 16},
+{"frames": [{"duration": 1, "texture": SubResource("idle_down_left_0")}, {"duration": 1, "texture": SubResource("skill_cell_42")}, {"duration": 1, "texture": SubResource("skill_cell_43")}, {"duration": 1, "texture": SubResource("skill_cell_44")}, {"duration": 1, "texture": SubResource("skill_cell_45")}, {"duration": 1, "texture": SubResource("skill_cell_46")}, {"duration": 1, "texture": SubResource("skill_cell_47")}, {"duration": 1, "texture": SubResource("idle_down_left_0")}], "loop": false, "name": &"skill_吞沙引潮_down_left", "speed": 16}
+]
+metadata/impact_frames = {"attack_down": 3, "attack_down_left": 3, "attack_down_right": 3, "attack_left": 3, "attack_right": 3, "attack_up": 3, "attack_up_left": 3, "attack_up_right": 3}
+metadata/enemy_motion_refresh = true
+metadata/enemy_skill_motion = true

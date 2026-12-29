@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/penguin_ice.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "企鹅"
+unit_id = "penguin"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/penguin/portrait.tres"
+sprite_frames_path = "res://assets/animals/penguin/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/penguin/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/penguin/tier3_frames.tres"
+max_health = Array[int]([44, 79, 139])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 1.0
+armor = 8
+attack_range = 5
+ranged_attack = ExtResource("6")
+magic_resist = 15
+starting_mana = 0
+max_mana = 60
+ability_power = 100
+sprite_content_extent = 64.01626016260164
+tier2_content_extent = 68.08064516129032
+tier3_content_extent = 73.40530612244898
+sprite_anchor = Vector2(0.5, 0.8520833333333333)
+body_size = 1
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.0702, 0.117, 0.1989])
+
+magic_skill_ratio = Array[float]([0.078, 0.13, 0.221])

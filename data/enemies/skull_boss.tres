@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/skull_bone_eruption.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/skull_bone_shard.tscn" id="5"]
+
+[resource]
+script = ExtResource("1")
+name = "骸骨君王"
+rarity = 4
+skin_texture_path = "res://assets/units/core/enemies/skull_boss/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/skull_boss/tier1_frames.tres"
+visual_scale = 2.0
+team = 1
+footprint = Vector2i(2, 2)
+is_boss = true
+stationary = true
+max_health = Array[int]([950, 950, 950])
+attack_damage = Array[int]([20, 20, 20])
+max_mana = 0
+starting_mana = 0
+ability_power = 28
+attack_speed = 0.8
+attack_range = 2
+ranged_attack = ExtResource("5")
+armor = 12
+magic_resist = 12
+sprite_content_extent = 112.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+body_size = 2
+
+metadata/enemy_balance_v2 = true

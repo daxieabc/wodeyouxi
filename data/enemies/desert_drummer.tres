@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/mummy_arrow.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "流沙鼓手"
+unit_id = "desert_drummer"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/desert_drummer/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/desert_drummer/tier1_frames.tres"
+max_health = Array[int]([61, 100, 161])
+attack_damage = Array[int]([6, 9, 14])
+attack_speed = 0.8
+armor = 4
+magic_resist = 10
+attack_range = 3
+body_size = 1
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 95.0
+sprite_anchor = Vector2(0.5, 0.8515625)
+
+metadata/enemy_balance_v2 = true

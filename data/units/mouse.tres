@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/mouse_pebble.tscn" id="6"]
+
+[resource]
+script = ExtResource("1")
+name = "老鼠"
+unit_id = "mouse"
+rarity = 0
+gold_cost = 1
+skin_texture_path = "res://assets/animals/mouse/portrait.tres"
+sprite_frames_path = "res://assets/animals/mouse/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/mouse/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/mouse/tier3_frames.tres"
+max_health = Array[int]([27, 49, 85])
+attack_damage = Array[int]([5, 8, 14])
+attack_speed = 1.05
+armor = 1
+attack_range = 3
+ranged_attack = ExtResource("6")
+magic_resist = 2
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+sprite_content_extent = 84.0
+tier2_content_extent = 69.0
+tier3_content_extent = 68.0
+sprite_anchor = Vector2(0.5, 0.8525)
+body_size = 0
+visual_scale = 1.0

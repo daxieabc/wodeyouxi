@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Item" load_steps=5 format=3]
+
+; Compatibility path for old external save references. Contains only the replacement item.
+[ext_resource type="Script" path="res://data/items/item.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/equipment/base/reed_vest.svg" id="2"]
+[ext_resource type="Script" path="res://components/modifier_value.gd" id="3"]
+
+[sub_resource type="Resource" id="Modifier_0"]
+script = ExtResource("3")
+type = 0
+percent_value = 0.15
+
+[resource]
+script = ExtResource("1")
+name = "苇编护甲"
+id = &"reed_vest"
+grade = 0
+description = "标准装备 · 最大生命 +15%。适合前排。"
+sprite_texture = ExtResource("2")
+modifiers = Dictionary[int, ExtResource("3")]({
+0: SubResource("Modifier_0")
+})

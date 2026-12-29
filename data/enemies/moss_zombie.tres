@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "苔皮尸"
+unit_id = "moss_zombie"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/moss_zombie/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/moss_zombie/tier1_frames.tres"
+team = 1
+max_health = Array[int]([36, 59, 95])
+attack_damage = Array[int]([3, 5, 8])
+attack_speed = 0.75
+armor = 8
+magic_resist = 2
+attack_range = 1
+sprite_content_extent = 110.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+body_size = 1
+
+metadata/enemy_balance_v2 = true

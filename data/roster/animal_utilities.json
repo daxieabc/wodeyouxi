@@ -1,0 +1,66 @@
+[
+  {
+    "id": "pig",
+    "traits": [
+      {
+        "kind": "utility",
+        "mode": "victory_income",
+        "name": "生财",
+        "description": "上阵获胜后获得1/1/2金币，无需存活。同名不叠加，取最高星；每房间仅领取一次。",
+        "values": [
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "raccoon",
+    "traits": [
+      {
+        "kind": "utility",
+        "mode": "bounty",
+        "name": "赏金",
+        "description": "亲手击杀正式敌人积累1金币，获胜后领取；同名共享每房间2/3/4金币上限，取最高星。临时随从、幽体和重复击杀不计。",
+        "values": [
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crow",
+    "traits": [
+      {
+        "kind": "utility",
+        "mode": "salvage",
+        "name": "拾荒",
+        "description": "亲手击杀精英房的精英敌人并获胜，获得1件随机基础装备。同名不叠加，每房间仅领取一次。",
+        "values": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crab",
+    "traits": [
+      {
+        "kind": "utility",
+        "mode": "forge",
+        "name": "锻造",
+        "description": "上阵获胜推进1次队伍锻造进度；每4/4/3次获得1件随机基础装备，然后重新积累。同名每战只推进一次，取最高星；重试不重复推进。",
+        "values": [
+          4,
+          4,
+          3
+        ]
+      }
+    ]
+  }
+]

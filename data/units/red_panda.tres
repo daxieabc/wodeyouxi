@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[resource]
+script = ExtResource("stats")
+name = "小熊猫"
+unit_id = "red_panda"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/red_panda/portrait.tres"
+sprite_frames_path = "res://assets/animals/red_panda/tier1_frames.tres"
+visual_scale = 1.0
+max_health = Array[int]([64, 115, 202])
+attack_damage = Array[int]([9, 15, 27])
+attack_speed = 1.15
+armor = 10
+magic_resist = 8
+attack_range = 1
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+tier2_frames_path = "res://assets/animals/red_panda/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/red_panda/tier3_frames.tres"
+sprite_content_extent = 75.06847109724806
+tier2_content_extent = 71.97260273972603
+tier3_content_extent = 76.07142857142857
+sprite_anchor = Vector2(0.5, 0.8521739130434783)
+body_size = 1

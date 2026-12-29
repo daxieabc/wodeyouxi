@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://dhl7tle8lgews"]
+
+[ext_resource type="Script" uid="uid://bscxsscnolfop" path="res://scenes/bench_item/bench_item.gd" id="1_po2yw"]
+[ext_resource type="Script" uid="uid://d322rsxkkib3n" path="res://components/drag_and_drop.gd" id="4_7dexp"]
+[ext_resource type="Resource" uid="uid://hlytcy68u6yc" path="res://data/items/item_db.tres" id="5_itemdb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bsoew"]
+size = Vector2(36, 36)
+
+[node name="BenchItem" type="Area2D"]
+collision_layer = 16
+collision_mask = 17
+monitorable = true
+script = ExtResource("1_po2yw")
+item_db = ExtResource("5_itemdb")
+
+[node name="ItemSprite" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_bsoew")
+
+[node name="DragAndDrop" type="Node" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("4_7dexp")
+target = NodePath("..")
+use_pointer_events = true
+metadata/_custom_type_script = "uid://d322rsxkkib3n"

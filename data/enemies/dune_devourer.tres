@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/mummy_arrow.tscn" id="projectile"]
+[ext_resource type="PackedScene" path="res://scenes/_abilities/skull_bone_eruption.tscn" id="ability"]
+
+[resource]
+script = ExtResource("1")
+name = "吞沙巨口"
+unit_id = "dune_devourer"
+rarity = 4
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/dune_devourer/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/dune_devourer/tier1_frames.tres"
+max_health = Array[int]([1450, 1450, 1450])
+attack_damage = Array[int]([27, 27, 27])
+attack_speed = 0.7
+armor = 14
+magic_resist = 16
+attack_range = 3
+body_size = 2
+ranged_attack = ExtResource("projectile")
+is_boss = true
+stationary = true
+footprint = Vector2i(2, 2)
+visual_scale = 2.0
+max_mana = 0
+starting_mana = 0
+ability_power = 31
+sprite_content_extent = 112.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true

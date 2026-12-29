@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "大猩猩"
+unit_id = "gorilla"
+rarity = 3
+gold_cost = 4
+skin_texture_path = "res://assets/animals/gorilla/portrait.tres"
+sprite_frames_path = "res://assets/animals/gorilla/tier1_frames.tres"
+max_health = Array[int]([100, 181, 315])
+attack_damage = Array[int]([15, 25, 44])
+attack_speed = 0.9
+armor = 17
+magic_resist = 12
+attack_range = 1
+starting_mana = 0
+max_mana = 60
+ability_power = 0
+tier2_frames_path = "res://assets/animals/gorilla/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/gorilla/tier3_frames.tres"
+sprite_content_extent = 72.0369211514393
+tier2_content_extent = 70.0
+tier3_content_extent = 73.43462017434621
+sprite_anchor = Vector2(0.5, 0.8520833333333333)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/goblin_stone.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "哥布林投弹手"
+unit_id = "goblin_bomber"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/goblin_bomber/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/goblin_bomber/tier1_frames.tres"
+max_health = Array[int]([33, 54, 87])
+attack_damage = Array[int]([6, 10, 15])
+attack_speed = 0.7
+armor = 2
+magic_resist = 8
+attack_range = 4
+body_size = 0
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 96.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+
+metadata/enemy_balance_v2 = true

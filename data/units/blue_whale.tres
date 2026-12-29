@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_water.tscn" id="projectile"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "蓝鲸"
+unit_id = "blue_whale"
+rarity = 4
+gold_cost = 5
+skin_texture_path = "res://assets/animals/blue_whale/portrait.tres"
+sprite_frames_path = "res://assets/animals/blue_whale/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/blue_whale/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/blue_whale/tier3_frames.tres"
+body_size = 2
+max_health = Array[int]([150, 270, 473])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 0.8
+attack_range = 4
+armor = 10
+magic_resist = 14
+ability_power = 100
+max_mana = 100
+starting_mana = 0
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 81.0
+tier2_content_extent = 81.0
+tier3_content_extent = 81.49693251533742
+sprite_anchor = Vector2(0.5, 0.85)
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.18, 0.297, 0.513])
+
+magic_skill_ratio = Array[float]([0.2, 0.33, 0.57])

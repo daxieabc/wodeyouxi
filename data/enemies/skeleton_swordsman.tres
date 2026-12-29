@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "骸骨剑士"
+unit_id = "skeleton_swordsman"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/skeleton_swordsman/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/skeleton_swordsman/tier1_frames.tres"
+max_health = Array[int]([90, 148, 238])
+attack_damage = Array[int]([12, 19, 30])
+attack_speed = 1.1
+armor = 4
+magic_resist = 3
+attack_range = 1
+body_size = 1
+sprite_content_extent = 105.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+
+metadata/enemy_balance_v2 = true

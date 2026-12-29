@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "虎鲸"
+unit_id = "orca"
+rarity = 4
+gold_cost = 5
+skin_texture_path = "res://assets/animals/orca/portrait.tres"
+sprite_frames_path = "res://assets/animals/orca/tier1_frames.tres"
+max_health = Array[int]([116, 209, 365])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 1.25
+armor = 14
+magic_resist = 12
+attack_range = 1
+starting_mana = 0
+max_mana = 90
+ability_power = 100
+tier2_frames_path = "res://assets/animals/orca/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/orca/tier3_frames.tres"
+sprite_content_extent = 155.0
+tier2_content_extent = 155.0
+tier3_content_extent = 154.9871794871795
+sprite_anchor = Vector2(0.5, 0.8489583333333334)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.207, 0.342, 0.594])
+
+magic_skill_ratio = Array[float]([0.23, 0.38, 0.66])

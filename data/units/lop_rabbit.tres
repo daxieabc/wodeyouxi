@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_carrot.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("stats")
+name = "垂耳兔"
+unit_id = "lop_rabbit"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/lop_rabbit/portrait.tres"
+sprite_frames_path = "res://assets/animals/lop_rabbit/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/lop_rabbit/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/lop_rabbit/tier3_frames.tres"
+body_size = 0
+max_health = Array[int]([38, 68, 119])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 0.9
+attack_range = 1
+armor = 2
+magic_resist = 4
+ability_power = 100
+max_mana = 0
+starting_mana = 0
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 69.05102040816327
+tier2_content_extent = 69.08851960464864
+tier3_content_extent = 69.68316831683168
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+visual_scale = 1.0
+
+magic_attack_ratio = Array[float]([0.034, 0.0595, 0.102])
+
+magic_skill_ratio = Array[float]([0.04, 0.07, 0.12])

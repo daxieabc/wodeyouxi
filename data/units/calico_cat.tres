@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[resource]
+script = ExtResource("stats")
+name = "三花猫"
+unit_id = "calico_cat"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/calico_cat/portrait.tres"
+sprite_frames_path = "res://assets/animals/calico_cat/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/calico_cat/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/calico_cat/tier3_frames.tres"
+body_size = 1
+max_health = Array[int]([43, 78, 136])
+attack_damage = Array[int]([8, 13, 22])
+attack_speed = 1.15
+attack_range = 1
+armor = 3
+magic_resist = 2
+ability_power = 0
+max_mana = 0
+starting_mana = 0
+sprite_content_extent = 75.9795802609189
+tier2_content_extent = 70.2463054187192
+tier3_content_extent = 72.59550561797752
+sprite_anchor = Vector2(0.5, 0.8464285714285714)
+visual_scale = 1.0

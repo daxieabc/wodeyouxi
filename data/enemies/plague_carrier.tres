@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/goblin_spark.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "疫病行囊者"
+unit_id = "plague_carrier"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/plague_carrier/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/plague_carrier/tier1_frames.tres"
+max_health = Array[int]([84, 138, 222])
+attack_damage = Array[int]([9, 15, 24])
+attack_speed = 0.85
+armor = 3
+magic_resist = 12
+attack_range = 3
+body_size = 1
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 100.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+
+metadata/enemy_balance_v2 = true

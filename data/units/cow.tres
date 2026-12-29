@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_leaf.tscn" id="animal_basic_projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "奶牛"
+unit_id = "cow"
+rarity = 3
+gold_cost = 4
+skin_texture_path = "res://assets/animals/cow/portrait.tres"
+sprite_frames_path = "res://assets/animals/cow/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/cow/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/cow/tier3_frames.tres"
+max_health = Array[int]([109, 196, 343])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 0.8
+armor = 21
+attack_range = 2
+magic_resist = 14
+starting_mana = 10
+max_mana = 90
+ability_power = 100
+sprite_content_extent = 67.0
+tier2_content_extent = 68.0
+tier3_content_extent = 70.0
+sprite_anchor = Vector2(0.5, 0.8482142857142857)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+ranged_attack = ExtResource("animal_basic_projectile")
+
+magic_attack_ratio = Array[float]([0.106857, 0.173643, 0.300536])
+
+magic_skill_ratio = Array[float]([0.125714, 0.204286, 0.353571])

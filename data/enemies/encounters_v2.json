@@ -1,0 +1,1753 @@
+{
+  "forest": {
+    "easy": [
+      {
+        "id": "forest_stragglers",
+        "opening_scale": {"health": 0.65, "damage": 0.65},
+        "name": "林间游尸",
+        "core": [
+          "zombie",
+          "moss_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_moss",
+        "opening_scale": {"health": 0.65, "damage": 0.65},
+        "name": "苔衣守路者",
+        "core": [
+          "moss_zombie",
+          "claw_zombie",
+          "zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_goblin_scouts",
+        "opening_scale": {"health": 0.55, "damage": 0.65},
+        "name": "哥布林斥候",
+        "core": [
+          "goblin_raider",
+          "goblin_slinger",
+          "goblin_raider"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "hard": [
+      {
+        "id": "forest_guided_volley",
+        "name": "火罐投手护卫",
+        "core": [
+          "goblin_raider",
+          "moss_zombie",
+          "goblin_bomber"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_guided_healer",
+        "name": "草药师护卫",
+        "core": [
+          "goblin_raider",
+          "moss_zombie",
+          "goblin_herbalist"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "goblin_herbalist"
+        },
+        "variant_preview": "第2名护卫替换为哥布林巫医，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "forest_goblin_ritual",
+        "name": "林地祭仪",
+        "core": [
+          "goblin_raider",
+          "moss_zombie",
+          "goblin_shaman"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_order_line",
+        "name": "战鼓分组阵",
+        "core": [
+          "goblin_raider",
+          "goblin_slinger",
+          "goblin_drummer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "goblin_drummer"
+        },
+        "variant_preview": "第2名护卫替换为哥布林战鼓手，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "forest_spores",
+        "name": "孢子封印阵",
+        "core": [
+          "moss_zombie",
+          "claw_zombie",
+          "fungal_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_diggers",
+        "name": "掘墓回魂阵",
+        "core": [
+          "moss_zombie",
+          "zombie_spitter",
+          "grave_digger"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_root_guard",
+        "name": "枯根破甲阵",
+        "core": [
+          "moss_zombie",
+          "goblin_raider",
+          "rootling"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "rootling"
+        },
+        "variant_preview": "第2名护卫替换为枯根行者，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "forest_blight_guard",
+        "name": "毒伞枯萎阵",
+        "core": [
+          "moss_zombie",
+          "goblin_slinger",
+          "mushroom_spitter"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "mushroom_spitter"
+        },
+        "variant_preview": "第2名护卫替换为毒伞喷吐者，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "forest_ward_guard",
+        "name": "树桩护盾阵",
+        "core": [
+          "claw_zombie",
+          "goblin_archer",
+          "rotten_stump"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "rotten_stump"
+        },
+        "variant_preview": "第2名护卫替换为腐朽树桩，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      }
+    ],
+    "elite": [
+      {
+        "id": "forest_elite_hammer",
+        "name": "重锤拦路",
+        "core": [
+          "zombie_brute",
+          "claw_zombie",
+          "claw_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_elite_bark",
+        "name": "树皮壁垒",
+        "core": [
+          "bark_guard",
+          "bark_guard",
+          "goblin_slinger",
+          "goblin_slinger"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_elite_thorns",
+        "name": "倒钩猎场",
+        "core": [
+          "thorn_zombie",
+          "claw_zombie",
+          "claw_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_elite_orders",
+        "name": "轮番强攻",
+        "core": [
+          "goblin_warlord",
+          "goblin_raider",
+          "goblin_raider",
+          "goblin_slinger",
+          "goblin_slinger"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_elite_roots",
+        "name": "枯根复苏",
+        "core": [
+          "ancient_treant",
+          "rootling",
+          "rootling"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "boss": [
+      {
+        "id": "forest_boss_skull_boss",
+        "name": "骸骨君王",
+        "core": [
+          "skull_boss",
+          "bark_guard",
+          "bark_guard"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_boss_briar_matriarch",
+        "name": "荆冠母株",
+        "core": [
+          "briar_matriarch"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "forest_boss_goblin_king",
+        "name": "林地哥布林王",
+        "core": [
+          "goblin_king",
+          "goblin_raider",
+          "goblin_raider",
+          "goblin_herbalist"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": "",
+        "health_overrides": {
+            "goblin_raider": 105,
+            "goblin_herbalist": 62
+        }
+      }
+    ]
+  },
+  "desert": {
+    "easy": [
+      {
+        "id": "desert_march",
+        "name": "风沙行军",
+        "core": [
+          "mummy",
+          "mummy",
+          "mummy_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_urn_caravan",
+        "name": "陶罐小队",
+        "core": [
+          "mummy",
+          "sickle_zombie",
+          "urn_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "hard": [
+      {
+        "id": "desert_order_line",
+        "name": "沙海分组阵",
+        "core": [
+          "mummy",
+          "mummy_archer",
+          "desert_drummer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "desert_drummer"
+        },
+        "variant_preview": "第2名护卫替换为流沙鼓手，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "desert_tomb_column",
+        "name": "墓道护盾阵",
+        "core": [
+          "mummy",
+          "mummy_archer",
+          "clay_sentinel"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "clay_sentinel"
+        },
+        "variant_preview": "第2名护卫替换为陶土哨兵，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "desert_scarab_phalanx",
+        "name": "圣甲虫反伤阵",
+        "core": [
+          "scarab_guard",
+          "mummy",
+          "sand_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_blight_line",
+        "name": "沙咒枯萎阵",
+        "core": [
+          "mummy",
+          "mummy_archer",
+          "mummy_alchemist"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "mummy_alchemist"
+        },
+        "variant_preview": "第2名护卫替换为木乃伊炼金师，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "desert_slow_line",
+        "name": "舞沙迟缓阵",
+        "core": [
+          "mummy",
+          "sand_archer",
+          "mummy_dancer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_sunder_line",
+        "name": "沙文破甲阵",
+        "core": [
+          "mummy",
+          "sand_bandit",
+          "mummy_scribe"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "mummy_scribe"
+        },
+        "variant_preview": "第2名护卫替换为木乃伊抄写者，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "desert_healer_line",
+        "name": "沙医疗愈阵",
+        "core": [
+          "mummy",
+          "desert_marksman",
+          "sand_medic"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "sand_medic"
+        },
+        "variant_preview": "第2名护卫替换为沙漠巫医，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      }
+    ],
+    "elite": [
+      {
+        "id": "desert_elite_scorpions",
+        "name": "蝎尾封甲",
+        "core": [
+          "scorpion_zombie",
+          "sickle_zombie",
+          "sickle_zombie",
+          "sand_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_elite_tomb",
+        "name": "墓盾反锋",
+        "core": [
+          "tomb_guard",
+          "mummy",
+          "mummy_archer",
+          "mummy_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_elite_reaver",
+        "name": "沙暴劫掠",
+        "core": [
+          "dune_reaver",
+          "sand_bandit",
+          "sand_bandit",
+          "mummy_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_elite_summons",
+        "name": "蚀能虫祭",
+        "core": [
+          "scarab_hierophant",
+          "mummy",
+          "mummy"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_elite_glass",
+        "name": "琉砂枯萎",
+        "core": [
+          "glass_colossus",
+          "sandstone_golem",
+          "sandstone_golem"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "boss": [
+      {
+        "id": "desert_boss_sand_priest",
+        "name": "沙葬祭司",
+        "core": [
+          "sand_priest",
+          "mummy",
+          "mummy",
+          "mummy_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_boss_dune_devourer",
+        "name": "吞沙巨口",
+        "core": [
+          "dune_devourer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "desert_boss_scarab_pharaoh",
+        "name": "甲虫法老",
+        "core": [
+          "scarab_pharaoh",
+          "scarab_guard",
+          "scarab_guard"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ]
+  },
+  "graveyard": {
+    "easy": [
+      {
+        "id": "grave_watch",
+        "name": "墓园夜巡",
+        "core": [
+          "chain_zombie",
+          "chain_zombie",
+          "bone_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_embers",
+        "name": "余烬游荡者",
+        "core": [
+          "night_stalker",
+          "chain_zombie",
+          "cinder_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "hard": [
+      {
+        "id": "grave_soul_line",
+        "name": "提灯役魂阵",
+        "core": [
+          "chain_zombie",
+          "bone_archer",
+          "lantern_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_revive_line",
+        "name": "墓仪回魂阵",
+        "core": [
+          "skeleton_swordsman",
+          "bone_archer",
+          "grave_acolyte"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_link_line",
+        "name": "白骨魂链阵",
+        "core": [
+          "haunted_armor",
+          "bone_archer",
+          "bone_chanter"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "bone_chanter"
+        },
+        "variant_preview": "第2名护卫替换为白骨颂唱者，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "grave_drum_line",
+        "name": "催魂引导阵",
+        "core": [
+          "headless_guard",
+          "bone_archer",
+          "funeral_drummer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "funeral_drummer"
+        },
+        "variant_preview": "第2名护卫替换为葬仪鼓手，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "grave_blight_line",
+        "name": "墓咒枯萎阵",
+        "core": [
+          "chain_zombie",
+          "bone_archer",
+          "grave_hexer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": true,
+        "cooperation": {
+          "replace_index": 1,
+          "replacement_id": "grave_hexer"
+        },
+        "variant_preview": "第2名护卫替换为墓咒巫师，由两名同类支援者共同施放已有机制，敌人总数与基础奖励不变。"
+      },
+      {
+        "id": "grave_burst_line",
+        "name": "余爆墓阵",
+        "core": [
+          "candle_wraith",
+          "candle_wraith",
+          "bone_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_seal_line",
+        "name": "幽狱封印阵",
+        "core": [
+          "chain_zombie",
+          "bone_archer",
+          "spectral_jailer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_blink_line",
+        "name": "幽魂闪现阵",
+        "core": [
+          "chain_zombie",
+          "bone_archer",
+          "grave_wraith"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "elite": [
+      {
+        "id": "grave_elite_coffins",
+        "name": "棺锁猎场",
+        "core": [
+          "coffin_guard",
+          "bone_archer",
+          "bone_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_elite_bells",
+        "name": "丧钟汲取",
+        "core": [
+          "bell_zombie",
+          "headless_guard",
+          "headless_guard"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_elite_revenant",
+        "name": "归魂余爆",
+        "core": [
+          "revenant_knight",
+          "candle_wraith",
+          "candle_wraith",
+          "bone_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_elite_conductor",
+        "name": "墓乐补员",
+        "core": [
+          "crypt_conductor",
+          "skeleton_swordsman",
+          "bone_archer"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "grave_elite_collector",
+        "name": "枯萎收魂",
+        "core": [
+          "soul_collector",
+          "grave_hexer",
+          "skeleton_swordsman",
+          "skeleton_swordsman"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ],
+    "boss": [
+      {
+        "id": "graveyard_boss_plague_king",
+        "name": "疫冕君王",
+        "core": [
+          "plague_king",
+          "chain_zombie",
+          "chain_zombie"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "graveyard_boss_bell_abomination",
+        "name": "沉墓巨钟",
+        "core": [
+          "bell_abomination",
+          "funeral_drummer",
+          "bone_chanter"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      },
+      {
+        "id": "graveyard_boss_pale_archivist",
+        "name": "苍白典狱长",
+        "core": [
+          "pale_archivist",
+          "spectral_jailer",
+          "soul_collector"
+        ],
+        "reinforcements": [],
+        "placements": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "fixed_count": true,
+        "minimum_difficulty": 0,
+        "basic_only": [],
+        "supports_cooperation": false,
+        "cooperation": {},
+        "variant_preview": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_white_feather.tscn" id="projectile"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "丹顶鹤"
+unit_id = "red_crowned_crane"
+rarity = 4
+gold_cost = 5
+skin_texture_path = "res://assets/animals/red_crowned_crane/portrait.tres"
+sprite_frames_path = "res://assets/animals/red_crowned_crane/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/red_crowned_crane/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/red_crowned_crane/tier3_frames.tres"
+body_size = 2
+max_health = Array[int]([108, 194, 340])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 1.1
+attack_range = 4
+armor = 6
+magic_resist = 14
+ability_power = 100
+max_mana = 100
+starting_mana = 10
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 146.0
+tier2_content_extent = 147.0
+tier3_content_extent = 146.0
+sprite_anchor = Vector2(0.5, 0.8479166666666668)
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.1955, 0.323, 0.5525])
+
+magic_skill_ratio = Array[float]([0.23, 0.38, 0.65])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "圣甲虫卫士"
+unit_id = "scarab_guard"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/scarab_guard/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/scarab_guard/tier1_frames.tres"
+team = 1
+max_health = Array[int]([109, 180, 289])
+attack_damage = Array[int]([8, 13, 21])
+attack_speed = 0.65
+armor = 28
+magic_resist = 2
+attack_range = 1
+sprite_content_extent = 99.0
+sprite_anchor = Vector2(0.5, 0.85)
+body_size = 2
+
+metadata/enemy_balance_v2 = true

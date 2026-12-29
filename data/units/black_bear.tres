@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "黑熊"
+unit_id = "black_bear"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/black_bear/portrait.tres"
+sprite_frames_path = "res://assets/animals/black_bear/tier1_frames.tres"
+max_health = Array[int]([68, 122, 214])
+attack_damage = Array[int]([7, 12, 20])
+attack_speed = 0.8
+armor = 14
+magic_resist = 8
+attack_range = 1
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+tier2_frames_path = "res://assets/animals/black_bear/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/black_bear/tier3_frames.tres"
+sprite_content_extent = 73.54887218045113
+tier2_content_extent = 74.0
+tier3_content_extent = 74.56488549618321
+sprite_anchor = Vector2(0.5, 0.8521739130434783)
+body_size = 2
+visual_scale = 1.0

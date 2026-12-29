@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/goblin_stone.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "泥沼黏怪"
+unit_id = "bog_slime"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/bog_slime/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/bog_slime/tier1_frames.tres"
+max_health = Array[int]([38, 63, 101])
+attack_damage = Array[int]([5, 8, 12])
+attack_speed = 0.85
+armor = 4
+magic_resist = 8
+attack_range = 3
+body_size = 0
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 105.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true

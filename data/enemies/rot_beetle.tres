@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[resource]
+script = ExtResource("1")
+name = "腐壳甲虫"
+unit_id = "rot_beetle"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/rot_beetle/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/rot_beetle/tier1_frames.tres"
+max_health = Array[int]([51, 84, 135])
+attack_damage = Array[int]([5, 8, 12])
+attack_speed = 0.7
+armor = 17
+magic_resist = 8
+attack_range = 1
+body_size = 0
+sprite_content_extent = 108.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true

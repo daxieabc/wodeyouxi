@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://components/projectile.gd" id="1"]
+[ext_resource type="Script" path="res://components/hitbox.gd" id="2"]
+
+[sub_resource type="CircleShape2D" id="Shape"]
+radius = 7.0
+
+[node name="SkullBoneShard" type="Node2D"]
+script = ExtResource("1")
+speed = 350
+
+[node name="Bone" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-14, -5, -8, -8, -4, -4, 15, -2, 21, 0, 15, 3, -4, 4, -8, 8, -14, 5, -11, 0)
+color = Color(0.77, 0.72, 0.55, 1)
+
+[node name="Edge" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-8, -3, 16, -1, 5, 1, -8, 2)
+color = Color(0.95, 0.92, 0.76, 1)
+
+[node name="HitBox" type="Area2D" parent="."]
+script = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+shape = SubResource("Shape")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]

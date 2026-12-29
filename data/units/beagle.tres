@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "比格犬"
+unit_id = "beagle"
+rarity = 0
+gold_cost = 1
+skin_texture_path = "res://assets/animals/beagle/portrait.tres"
+sprite_frames_path = "res://assets/animals/beagle/tier1_frames.tres"
+max_health = Array[int]([29, 53, 93])
+attack_damage = Array[int]([6, 11, 18])
+attack_speed = 1.05
+armor = 3
+magic_resist = 2
+attack_range = 1
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+tier2_frames_path = "res://assets/animals/beagle/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/beagle/tier3_frames.tres"
+sprite_content_extent = 74.0
+tier2_content_extent = 73.59836065573771
+tier3_content_extent = 75.60975609756098
+sprite_anchor = Vector2(0.5, 0.85125)
+body_size = 1
+visual_scale = 1.0

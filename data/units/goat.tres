@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "山羊"
+unit_id = "goat"
+rarity = 0
+gold_cost = 1
+skin_texture_path = "res://assets/animals/goat/portrait.tres"
+sprite_frames_path = "res://assets/animals/goat/tier1_frames.tres"
+max_health = Array[int]([46, 83, 145])
+attack_damage = Array[int]([6, 10, 17])
+attack_speed = 0.85
+armor = 8
+magic_resist = 4
+attack_range = 1
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+tier2_frames_path = "res://assets/animals/goat/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/goat/tier3_frames.tres"
+sprite_content_extent = 69.35099337748345
+tier2_content_extent = 70.37086092715232
+tier3_content_extent = 69.90789473684211
+sprite_anchor = Vector2(0.5, 0.8520833333333333)
+body_size = 1
+visual_scale = 1.0

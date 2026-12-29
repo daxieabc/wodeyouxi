@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/skull_bone_shard.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "墓乐指挥者"
+unit_id = "crypt_conductor"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/crypt_conductor/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/crypt_conductor/tier1_frames.tres"
+max_health = Array[int]([170, 281, 451])
+attack_damage = Array[int]([11, 18, 27])
+attack_speed = 0.8
+armor = 9
+magic_resist = 14
+attack_range = 3
+body_size = 2
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 113.0
+sprite_anchor = Vector2(0.5, 0.85)
+
+metadata/enemy_balance_v2 = true

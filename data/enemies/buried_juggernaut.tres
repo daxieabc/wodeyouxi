@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[resource]
+script = ExtResource("1")
+name = "埋沙重装尸"
+unit_id = "buried_juggernaut"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/buried_juggernaut/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/buried_juggernaut/tier1_frames.tres"
+max_health = Array[int]([93, 154, 246])
+attack_damage = Array[int]([13, 21, 32])
+attack_speed = 0.6
+armor = 16
+magic_resist = 5
+attack_range = 1
+body_size = 2
+sprite_content_extent = 107.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true

@@ -1,0 +1,123 @@
+[gd_scene load_steps=8 format=3 uid="uid://dnq4447o78hwx"]
+
+[ext_resource type="PackedScene" uid="uid://cuwuwco4sf0y6" path="res://scenes/map/map.tscn" id="1_7xwwf"]
+[ext_resource type="Script" uid="uid://bmwbx1cah14qb" path="res://scenes/run/run.gd" id="1_wdonh"]
+[ext_resource type="Script" uid="uid://b8frnkw12h0fl" path="res://scenes/run/pause_menu.gd" id="3_wdonh"]
+[ext_resource type="Texture2D" path="res://assets/ui/pause_menu/folded_note.png" id="4_note"]
+[ext_resource type="Texture2D" path="res://assets/ui/main_menu/trail_signs.png" id="5_crest"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_note"]
+content_margin_left = 26.0
+content_margin_top = 32.0
+content_margin_right = 26.0
+content_margin_bottom = 63.0
+texture = ExtResource("4_note")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_crest"]
+atlas = ExtResource("5_crest")
+region = Rect2(570, 607, 392, 283)
+
+[node name="Run" type="Node2D"]
+script = ExtResource("1_wdonh")
+
+[node name="Map" parent="." instance=ExtResource("1_7xwwf")]
+
+[node name="CurrentView" type="Node" parent="."]
+
+[node name="PauseMenu" type="CanvasLayer" parent="."]
+process_mode = 3
+layer = 20
+visible = false
+script = ExtResource("3_wdonh")
+
+[node name="ColorRect" type="ColorRect" parent="PauseMenu"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.116, 0.157, 0.169, 0.65)
+
+[node name="Center" type="CenterContainer" parent="PauseMenu"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Paper" type="PanelContainer" parent="PauseMenu/Center"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(396, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_note")
+
+[node name="Content" type="VBoxContainer" parent="PauseMenu/Center/Paper"]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="Crest" type="TextureRect" parent="PauseMenu/Center/Paper/Content"]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 66)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_crest")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="PauseMenu/Center/Paper/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 51)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.251, 0.231, 0.2, 1)
+text = "已暂停"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveStatus" type="Label" parent="PauseMenu/Center/Paper/Content"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ResumeHint" type="Label" parent="PauseMenu/Center/Paper/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.302, 0.282, 0.239, 1)
+theme_override_constants/line_spacing = 4
+text = "战斗中读档会回到本场备战，购买与损耗保留。"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ActionInset" type="MarginContainer" parent="PauseMenu/Center/Paper/Content"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 22
+
+[node name="Actions" type="VBoxContainer" parent="PauseMenu/Center/Paper/Content/ActionInset"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackToGameButton" type="Button" parent="PauseMenu/Center/Paper/Content/ActionInset/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+text = "回到游戏"
+
+[node name="SettingsButton" type="Button" parent="PauseMenu/Center/Paper/Content/ActionInset/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+text = "游戏设置"
+
+[node name="SaveAndQuitButton" type="Button" parent="PauseMenu/Center/Paper/Content/ActionInset/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+text = "返回主菜单"

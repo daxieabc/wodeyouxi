@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Item" load_steps=5 format=3]
+
+; Compatibility path for old external save references. Contains only the replacement item.
+[ext_resource type="Script" path="res://data/items/item.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/equipment/base/iron_fang.svg" id="2"]
+[ext_resource type="Script" path="res://components/modifier_value.gd" id="3"]
+
+[sub_resource type="Resource" id="Modifier_0"]
+script = ExtResource("3")
+type = 0
+percent_value = 0.12
+
+[resource]
+script = ExtResource("1")
+name = "磨刃护爪"
+id = &"iron_fang"
+grade = 0
+description = "标准装备 · 攻击力 +12%。适合前期即战力。"
+sprite_texture = ExtResource("2")
+modifiers = Dictionary[int, ExtResource("3")]({
+3: SubResource("Modifier_0")
+})

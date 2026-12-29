@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_water.tscn" id="projectile"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "海豚"
+unit_id = "dolphin"
+rarity = 2
+gold_cost = 3
+skin_texture_path = "res://assets/animals/dolphin/portrait.tres"
+sprite_frames_path = "res://assets/animals/dolphin/tier1_frames.tres"
+visual_scale = 1.0
+max_health = Array[int]([62, 112, 196])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 1.0
+armor = 5
+magic_resist = 12
+attack_range = 3
+ranged_attack = ExtResource("projectile")
+starting_mana = 10
+max_mana = 80
+ability_power = 100
+tier2_frames_path = "res://assets/animals/dolphin/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/dolphin/tier3_frames.tres"
+sprite_content_extent = 145.05109489051097
+tier2_content_extent = 145.04347826086956
+tier3_content_extent = 150.0
+sprite_anchor = Vector2(0.5, 0.8479166666666668)
+body_size = 2
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.085, 0.1445, 0.255])
+
+magic_skill_ratio = Array[float]([0.1, 0.17, 0.3])

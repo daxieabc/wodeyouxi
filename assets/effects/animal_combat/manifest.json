@@ -1,0 +1,3010 @@
+{
+  "version": 2,
+  "art_style": "pixel_gouache_storybook",
+  "directions": [
+    "right",
+    "down_right",
+    "down",
+    "down_left",
+    "left",
+    "up_left",
+    "up",
+    "up_right"
+  ],
+  "effects": {
+    "claw_swipe": {
+      "resource": "res://assets/effects/animal_combat/claw_swipe.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.3,
+      "loop": false,
+      "atlas": "claw_swipe.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 26.666666666666668,
+      "bounds": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "b643404dfa5d61662f49ea3c6230316e6ebb8f1dfedf15fb3b1fa8af49970d6f",
+      "bytes": 37025
+    },
+    "hit_spark": {
+      "resource": "res://assets/effects/animal_combat/hit_spark.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "hit_spark.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "983b8be7353d8f0279ebdbd90a7e484e12bdcba67f5ff48abf851f6cdad09291",
+      "bytes": 15424
+    },
+    "blunt_hit": {
+      "resource": "res://assets/effects/animal_combat/blunt_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.3125,
+      "loop": false,
+      "atlas": "blunt_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 25.6,
+      "bounds": [
+        8,
+        12,
+        41,
+        35
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "66b63e65d6e5b3c59e48088864676a858c8c3e2430a2687097b516186fe9e467",
+      "bytes": 2167
+    },
+    "frost_hit": {
+      "resource": "res://assets/effects/animal_combat/frost_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.375,
+      "loop": false,
+      "atlas": "frost_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 21.333333333333332,
+      "bounds": [
+        14,
+        11,
+        38,
+        37
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "da19f96bb2a5f44bf1a7ab6c3a8a0f190d10655535da0453b4599ef68d20cf6d",
+      "bytes": 1836
+    },
+    "heal_ring": {
+      "resource": "res://assets/effects/animal_combat/heal_ring.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 0.7692,
+      "loop": false,
+      "atlas": "heal_ring.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 10.400416016640666,
+      "bounds": [
+        17,
+        9,
+        73,
+        69
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "a1166015ddbe25e4ca299688c477a82c4386ca0225f708ed354df8816ce97535",
+      "bytes": 6704,
+      "ground_radius": 31
+    },
+    "water_orb": {
+      "resource": "res://assets/effects/animal_combat/water_orb.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "water_orb.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "6060de21adc690f88be2a24d1ad1e67d7356e7fa06af35aade2646a744c057f3",
+      "bytes": 6998
+    },
+    "bite": {
+      "resource": "res://assets/effects/animal_combat/bite.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "bite.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "38db4d40ba0847ebec9aa1bc394f1cd83d12654c6f1b100ead3d52754a9b3a98",
+      "bytes": 22820
+    },
+    "small_bite": {
+      "resource": "res://assets/effects/animal_combat/small_bite.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "small_bite.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "69cbffd01dbbcbfe427d2eb9ac21af15244120bf9bcdde2e138ccbd0e597e08d",
+      "bytes": 18058
+    },
+    "wide_bite": {
+      "resource": "res://assets/effects/animal_combat/wide_bite.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "wide_bite.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "6fcc1c8a896c34070f627f8d52ea95c729ff70163c486ebb560aabf76a0d2875",
+      "bytes": 27579
+    },
+    "pincer": {
+      "resource": "res://assets/effects/animal_combat/pincer.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "pincer.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "4c8b8f62bc573ca608b0eb7db7a8afd1b4d31af46193ef7242b70cccf5aa49b2",
+      "bytes": 17621
+    },
+    "double_pincer": {
+      "resource": "res://assets/effects/animal_combat/double_pincer.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "double_pincer.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "79cd6c9cbcda2cc2b6bebbc6a19b497c11aef641fdc8aed4680401de9ff71ea6",
+      "bytes": 24772
+    },
+    "short_thrust": {
+      "resource": "res://assets/effects/animal_combat/short_thrust.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "short_thrust.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "0a18fe96fc065369c779f86d40e5f3101cd2034bed89685b9b97ebc2163e1a82",
+      "bytes": 12456
+    },
+    "throw_release": {
+      "resource": "res://assets/effects/animal_combat/throw_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "throw_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "1677c1dfbf1e3d6a3b141abd7a2c8299d988361dfb2c0c4c86823f15d2015e66",
+      "bytes": 12300
+    },
+    "magic_release": {
+      "resource": "res://assets/effects/animal_combat/magic_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "magic_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "1b3e9c2d6c9782c9b83dcf95f1ce940d4240aea965f845999a790df6ecf3173f",
+      "bytes": 19200
+    },
+    "leaf_release": {
+      "resource": "res://assets/effects/animal_combat/leaf_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "leaf_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "34e66d9d53468007990cc0defe87bef670fcd341c6b2da0bdd7b64e1a03b8b9a",
+      "bytes": 14927
+    },
+    "water_release": {
+      "resource": "res://assets/effects/animal_combat/water_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "water_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "afa2402623437d25ddb118bfb8f90f43ac7f745705e6f74a041a09d2be32272f",
+      "bytes": 14172
+    },
+    "frost_release": {
+      "resource": "res://assets/effects/animal_combat/frost_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "frost_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "ee76b44a7eea1a364977c3f05c2c6e2a630f864c513e9019c6cce7c7a145740f",
+      "bytes": 13988
+    },
+    "tongue_release": {
+      "resource": "res://assets/effects/animal_combat/tongue_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "tongue_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "f8edcaf765b0246e4a01de6d74d37d593f425b48f15fe8f975329435f948285d",
+      "bytes": 7980
+    },
+    "voice_release": {
+      "resource": "res://assets/effects/animal_combat/voice_release.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "voice_release.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "f925a21bd01b99b4b09e4ff3e42c1038b8a630aa2bb65fe3c4962601ab41479c",
+      "bytes": 20876
+    },
+    "roar": {
+      "resource": "res://assets/effects/animal_combat/roar.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.4667,
+      "loop": false,
+      "atlas": "roar.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 17.141632740518535,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "cc7eb00a80cf9376fabb7f1cb706b8afe4a231c6ffec82697dfa346d3f759e00",
+      "bytes": 51176
+    },
+    "feather_fan": {
+      "resource": "res://assets/effects/animal_combat/feather_fan.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.3333,
+      "loop": false,
+      "atlas": "feather_fan.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 24.002400240024002,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "c1d60c707cb4a9d4d6945705cfeb66d998d38c6792937fa0369eff4aaaf8b543",
+      "bytes": 32650
+    },
+    "palm_sweep": {
+      "resource": "res://assets/effects/animal_combat/palm_sweep.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "palm_sweep.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "10ad49a59210eabf7b0fe5ae576babbb9ee4dc369856f432de43ca7821cf3022",
+      "bytes": 35119
+    },
+    "velvet_orb": {
+      "resource": "res://assets/effects/animal_combat/velvet_orb.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "velvet_orb.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        4,
+        4,
+        37,
+        37
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "418dae042f8464b5a1ad5819e2c57a1c56f40e86bd8a0320a61b5a80f3b1e016",
+      "bytes": 8483
+    },
+    "voice_orb": {
+      "resource": "res://assets/effects/animal_combat/voice_orb.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "voice_orb.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "e3aa448e16f0d2131ec5bd6dc60c5a3ef19f9ba8a6c47ea358521d5e02be0461",
+      "bytes": 6998
+    },
+    "frost_shard": {
+      "resource": "res://assets/effects/animal_combat/frost_shard.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "frost_shard.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "5015bac44363b299d7d760db1b17a66070817f20f3e139b214a11a49b4861044",
+      "bytes": 4171
+    },
+    "snowball": {
+      "resource": "res://assets/effects/animal_combat/snowball.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "snowball.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        5,
+        5,
+        36,
+        36
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "322ae6a467e5536b440d8d228b1c9eb50bb8a2f936ba964a73dd0111ad14493f",
+      "bytes": 4877
+    },
+    "crow_feather": {
+      "resource": "res://assets/effects/animal_combat/crow_feather.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "crow_feather.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        7,
+        7,
+        34,
+        34
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "51314891f6efeba506cf706dd3cf65c9847a643fdcab371d758a7ba41bf5b4b1",
+      "bytes": 6701
+    },
+    "rooster_feather": {
+      "resource": "res://assets/effects/animal_combat/rooster_feather.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "rooster_feather.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        7,
+        7,
+        34,
+        34
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "2aaeed261534d865ea99b4840f2e27f47596caa3ec122ecdd72382d4c8a620bc",
+      "bytes": 7096
+    },
+    "green_feather": {
+      "resource": "res://assets/effects/animal_combat/green_feather.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "green_feather.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        6,
+        6,
+        35,
+        35
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "17cd5e403fa2051d02080567ec263d3855c6db316a6568e0575226eabf4437bb",
+      "bytes": 7465
+    },
+    "moon_feather": {
+      "resource": "res://assets/effects/animal_combat/moon_feather.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "moon_feather.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "7f75579b674129feb2bd27743343f33e580fd88933a6945f61957debc4cfdf38",
+      "bytes": 8355
+    },
+    "white_feather": {
+      "resource": "res://assets/effects/animal_combat/white_feather.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "white_feather.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "4d0d3c9b81bfeedd77d781290e4661b825fe52cb49d00c498cae3b0430bdbd96",
+      "bytes": 8725
+    },
+    "pebble": {
+      "resource": "res://assets/effects/animal_combat/pebble.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "pebble.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        6,
+        6,
+        35,
+        35
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "90fcb303f12e8962daf8cb3e1474147eeb7d87cebd27e66b7f0613f98059d3f5",
+      "bytes": 3564
+    },
+    "acorn": {
+      "resource": "res://assets/effects/animal_combat/acorn.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "acorn.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        8,
+        8,
+        33,
+        33
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "5acb956c2fdaaac1b50ee57bac537e3c085e4e7be5483c0227b796d48ec5e84a",
+      "bytes": 3938
+    },
+    "wood_chip": {
+      "resource": "res://assets/effects/animal_combat/wood_chip.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "wood_chip.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "c1d45e2e7f092a57e363835faa654354d062a4139b617ee8c955e12c99fe4875",
+      "bytes": 4125
+    },
+    "seed_pod": {
+      "resource": "res://assets/effects/animal_combat/seed_pod.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "seed_pod.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        8,
+        8,
+        33,
+        33
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "e75ddc0a0d7e79b58bbddcbee24134fae8525b567d0b1b84c76851899b44b02f",
+      "bytes": 3712
+    },
+    "leaf_water_orb": {
+      "resource": "res://assets/effects/animal_combat/leaf_water_orb.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "leaf_water_orb.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "e04323bf5dfb9e5a5b0fc7569203e32b550cedb8bed40e02e61e7dba9e3af445",
+      "bytes": 7674
+    },
+    "leaf_bolt": {
+      "resource": "res://assets/effects/animal_combat/leaf_bolt.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "leaf_bolt.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        6,
+        6,
+        35,
+        35
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "28914375b6250e7f484b96d54714c3d6705f0943db2457aacba2cabbb1c93d4b",
+      "bytes": 6014
+    },
+    "gold_leaf": {
+      "resource": "res://assets/effects/animal_combat/gold_leaf.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "gold_leaf.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        6,
+        6,
+        35,
+        35
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "8ad5d7286f29c8d829681494a64a4c7e0aa99704168ea0692c3afe61e6916248",
+      "bytes": 6523
+    },
+    "saliva": {
+      "resource": "res://assets/effects/animal_combat/saliva.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "saliva.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "c35f131730686bfeed772cb13449541e0b1e1bfe2973725bf813f13e334d6bf4",
+      "bytes": 5057
+    },
+    "earth_clod": {
+      "resource": "res://assets/effects/animal_combat/earth_clod.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "earth_clod.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "115b77d144f7f6013aff7a2d916240c69957656d4561563808a60ee413609f0e",
+      "bytes": 5105
+    },
+    "milk_drop": {
+      "resource": "res://assets/effects/animal_combat/milk_drop.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "milk_drop.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "90add6d145b76c7935bb8f790ff6af2404dd1c2b4cb577967b7c85e2c7aa25e9",
+      "bytes": 4346
+    },
+    "tongue_tip": {
+      "resource": "res://assets/effects/animal_combat/tongue_tip.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "tongue_tip.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        7,
+        7,
+        34,
+        34
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "5b452d38a83f6cd0da53215d2b26f1d8f5cfad3bc6376f5281386154f48e197d",
+      "bytes": 5705
+    },
+    "water_drop": {
+      "resource": "res://assets/effects/animal_combat/water_drop.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "water_drop.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "8307e3f1e843d091b2b2fb867f8967747faaf4a20536bd7610d1289182f05928",
+      "bytes": 4336
+    },
+    "sonic_drop": {
+      "resource": "res://assets/effects/animal_combat/sonic_drop.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "sonic_drop.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "40f0c1d477f8bb9aa6e6631b33b5f0abd05fe60fe69b1ecbd00958c668b42c15",
+      "bytes": 5129
+    },
+    "quill": {
+      "resource": "res://assets/effects/animal_combat/quill.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "quill.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "a1bb147437fb613113ca7f1106fd7799c0cc044267ae03383dcf70f4d0777304",
+      "bytes": 4199
+    },
+    "sand_orb": {
+      "resource": "res://assets/effects/animal_combat/sand_orb.tres",
+      "directional": true,
+      "pivot": [
+        20,
+        20
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "sand_orb.png",
+      "frame_size": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        3,
+        3,
+        38,
+        38
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "e96d287070655ec7c9fa8ac07694cd1635b6f3c4179b5bc8d9c5ecae8427fa2a",
+      "bytes": 4864
+    },
+    "water_wave": {
+      "resource": "res://assets/effects/animal_combat/water_wave.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.6667,
+      "loop": true,
+      "atlas": "water_wave.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 11.999400029998501,
+      "bounds": [
+        12,
+        12,
+        53,
+        53
+      ],
+      "ground": false,
+      "category": "payload",
+      "sha256": "47c5d1575e279428ad5f31dcab2946b07eb79d636999b81f2459479a472e4e32",
+      "bytes": 13934
+    },
+    "water_hit": {
+      "resource": "res://assets/effects/animal_combat/water_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "water_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        8,
+        5,
+        41,
+        34
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "43fbfb5e0d82ddf18cae83dcffd08149f37e5217d48df0d81d0bb22f88698688",
+      "bytes": 2392
+    },
+    "leaf_hit": {
+      "resource": "res://assets/effects/animal_combat/leaf_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "leaf_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        6,
+        8,
+        39,
+        35
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "bf17f6267b5c01011c14cea92d9bba63dd626c6369c7df754e089383b3c48720",
+      "bytes": 2170
+    },
+    "wood_hit": {
+      "resource": "res://assets/effects/animal_combat/wood_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "wood_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        7,
+        10,
+        42,
+        35
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "1fcd318823eb433bfabd280e12f7684a57d735622d97e5e6054fde4debfcfc38",
+      "bytes": 2422
+    },
+    "sand_hit": {
+      "resource": "res://assets/effects/animal_combat/sand_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "sand_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        6,
+        10,
+        43,
+        35
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "fc264ca934965300a670e206b53f249fc7d8c6945dccc78c6da7ed6b5d70e10f",
+      "bytes": 3306
+    },
+    "magic_hit": {
+      "resource": "res://assets/effects/animal_combat/magic_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "magic_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        8,
+        7,
+        41,
+        35
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "625a052080029e4cbf65dbc7718a55c83b15864057aa681de92204fa007b93fd",
+      "bytes": 2523
+    },
+    "voice_hit": {
+      "resource": "res://assets/effects/animal_combat/voice_hit.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "voice_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "1c7f2dc7e1bdb09703e936030e78f77390fbbef672c4ead8f03ff8001583c32a",
+      "bytes": 20163
+    },
+    "feather_hit": {
+      "resource": "res://assets/effects/animal_combat/feather_hit.tres",
+      "directional": false,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "feather_hit.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        6,
+        10,
+        39,
+        36
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "3ff3d3b9f49190936b5a2d464c9f8e2bbbe7a1974f37647662002f63c0f47f69",
+      "bytes": 2251
+    },
+    "shield_break": {
+      "resource": "res://assets/effects/animal_combat/shield_break.tres",
+      "directional": false,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "shield_break.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        7,
+        14,
+        56,
+        50
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "8bf3fdf07349a80f2f273f32768e9e2d55cc8ecae3cdff482375b6b8d617a266",
+      "bytes": 4441
+    },
+    "landing_dust": {
+      "resource": "res://assets/effects/animal_combat/landing_dust.tres",
+      "directional": false,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.4,
+      "loop": false,
+      "atlas": "landing_dust.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 20.0,
+      "bounds": [
+        5,
+        14,
+        59,
+        46
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "66f637cb9c503741773639774d2792b4182596c63a8342c5e31f0f4ee5697add",
+      "bytes": 3767,
+      "ground_radius": 26
+    },
+    "ground_wave": {
+      "resource": "res://assets/effects/animal_combat/ground_wave.tres",
+      "directional": false,
+      "pivot": [
+        48,
+        48
+      ],
+      "duration": 0.5333,
+      "loop": false,
+      "atlas": "ground_wave.png",
+      "frame_size": [
+        96,
+        96
+      ],
+      "frames": 8,
+      "fps": 15.000937558597412,
+      "bounds": [
+        4,
+        28,
+        93,
+        73
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "32ddc4459b583e34124b79cd4edf684e1c1e27206bb654723bf6c262b9108ead",
+      "bytes": 5812,
+      "ground_radius": 38
+    },
+    "tide_burst": {
+      "resource": "res://assets/effects/animal_combat/tide_burst.tres",
+      "directional": false,
+      "pivot": [
+        64,
+        64
+      ],
+      "duration": 0.7692,
+      "loop": false,
+      "atlas": "tide_burst.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "fps": 10.400416016640666,
+      "bounds": [
+        6,
+        15,
+        120,
+        98
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "34d392eb49856716491f69e15b3da453eba3c428354e5ac35707f4177e3e4319",
+      "bytes": 11477,
+      "ground_radius": 51
+    },
+    "speed_lines": {
+      "resource": "res://assets/effects/animal_combat/speed_lines.tres",
+      "directional": true,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.4286,
+      "loop": false,
+      "atlas": "speed_lines.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 18.665422305179657,
+      "bounds": [
+        10,
+        10,
+        54,
+        54
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "2b606d79e21dd4aec5d9444867d958c2f794c30d9dd255ebf58723ad90192e0b",
+      "bytes": 26102
+    },
+    "thorn_retort": {
+      "resource": "res://assets/effects/animal_combat/thorn_retort.tres",
+      "directional": true,
+      "pivot": [
+        24,
+        24
+      ],
+      "duration": 0.25,
+      "loop": false,
+      "atlas": "thorn_retort.png",
+      "frame_size": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "fps": 32.0,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "ground": false,
+      "category": "release",
+      "sha256": "a9fa12e2763fbd1fe8f0f17b5c79d41203ca59da346ee425960084518213dbe9",
+      "bytes": 18923
+    },
+    "heal_cast": {
+      "resource": "res://assets/effects/animal_combat/heal_cast.tres",
+      "directional": false,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.5,
+      "loop": false,
+      "atlas": "heal_cast.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 16.0,
+      "bounds": [
+        16,
+        6,
+        47,
+        37
+      ],
+      "ground": false,
+      "category": "impact",
+      "sha256": "db0242c7b891c5ea1fb9318d370f3eb1a47f09eb9c689c90a6b3569b518b8819",
+      "bytes": 2293
+    },
+    "grass_heal": {
+      "resource": "res://assets/effects/animal_combat/grass_heal.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 0.75,
+      "loop": false,
+      "atlas": "grass_heal.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 10.666666666666666,
+      "bounds": [
+        15,
+        7,
+        67,
+        63
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "6e9c9cdd41934a865b1d2f1fde4199de7a7111995a05520b8744d958f9bdeab7",
+      "bytes": 5685,
+      "ground_radius": 27
+    },
+    "water_heal": {
+      "resource": "res://assets/effects/animal_combat/water_heal.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 0.75,
+      "loop": false,
+      "atlas": "water_heal.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 10.666666666666666,
+      "bounds": [
+        16,
+        8,
+        65,
+        61
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "656f18d2134aa9bf5aa97d73092b7be57a7216f78da5c69ce6020840d58a7631",
+      "bytes": 5505,
+      "ground_radius": 27
+    },
+    "milk_heal": {
+      "resource": "res://assets/effects/animal_combat/milk_heal.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 0.75,
+      "loop": false,
+      "atlas": "milk_heal.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 10.666666666666666,
+      "bounds": [
+        16,
+        8,
+        66,
+        62
+      ],
+      "ground": true,
+      "category": "impact",
+      "sha256": "1767a267b2310c3874491d7bd182b9886f2b8778b6b347b8815f19bfae1d963d",
+      "bytes": 6135,
+      "ground_radius": 27
+    },
+    "grass_aura": {
+      "resource": "res://assets/effects/animal_combat/grass_aura.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "grass_aura.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        14,
+        23,
+        66,
+        55
+      ],
+      "ground": true,
+      "category": "aura",
+      "sha256": "2f9d83dd68c27b7fefe91b71ccce0db531582e9d90d944148a59b2909218a012",
+      "bytes": 4555,
+      "ground_radius": 27
+    },
+    "water_aura": {
+      "resource": "res://assets/effects/animal_combat/water_aura.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "water_aura.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        16,
+        26,
+        65,
+        55
+      ],
+      "ground": true,
+      "category": "aura",
+      "sha256": "5a8b3f643b59866d167d493d1d7a6ddb70e67c38b24448c46111da2588586206",
+      "bytes": 4603,
+      "ground_radius": 27
+    },
+    "milk_aura": {
+      "resource": "res://assets/effects/animal_combat/milk_aura.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "milk_aura.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        16,
+        22,
+        65,
+        56
+      ],
+      "ground": true,
+      "category": "aura",
+      "sha256": "75a1e7bb307f008f5f4dfc31ec9cfcf040935f09dfd985f443a0e5b8054a7760",
+      "bytes": 4932,
+      "ground_radius": 27
+    },
+    "feather_aura": {
+      "resource": "res://assets/effects/animal_combat/feather_aura.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "feather_aura.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        16,
+        23,
+        65,
+        56
+      ],
+      "ground": true,
+      "category": "aura",
+      "sha256": "4a35407a41dbef8a8d75dc923502286f11ef1465650ba892a9ef3683c84f9381",
+      "bytes": 5499,
+      "ground_radius": 27
+    },
+    "bamboo_shield": {
+      "resource": "res://assets/effects/animal_combat/bamboo_shield.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "bamboo_shield.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        86,
+        86
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "8cc2af82383c6ab244da5ff78b54c7b1d4e6cfea5a663686800d843b090288a1",
+      "bytes": 6419,
+      "body_radius": 25
+    },
+    "earth_shield": {
+      "resource": "res://assets/effects/animal_combat/earth_shield.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "earth_shield.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        5,
+        5,
+        84,
+        84
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "9c46467a6ddb7c2760bba495a51d5231366ca3bef314731e9009523ba003cdf1",
+      "bytes": 6580,
+      "body_radius": 25
+    },
+    "ice_shield": {
+      "resource": "res://assets/effects/animal_combat/ice_shield.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "ice_shield.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        5,
+        4,
+        84,
+        86
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "7e6378e701de9644cc16a2e3945e1ef6917e14595c2ffc45b59dc9f040c484c1",
+      "bytes": 5218,
+      "body_radius": 25
+    },
+    "wood_shield": {
+      "resource": "res://assets/effects/animal_combat/wood_shield.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "wood_shield.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        6,
+        6,
+        83,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "4c0c580d9694375cdd4dc8f0422c7ab52c431f86795c89ae0e53992ea3aeee53",
+      "bytes": 7781,
+      "body_radius": 25
+    },
+    "leaf_shield": {
+      "resource": "res://assets/effects/animal_combat/leaf_shield.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "leaf_shield.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        6,
+        6,
+        83,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "6847676228104941590844dea239db61f7add01d9c92e6f557032991d15ea84f",
+      "bytes": 5126,
+      "body_radius": 25
+    },
+    "guard_arc": {
+      "resource": "res://assets/effects/animal_combat/guard_arc.tres",
+      "directional": true,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "guard_arc.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        2,
+        2,
+        87,
+        87
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "b13f90ba9a94632835ad661e9b65fdabc789616ac613253c8c55f9ba20857f27",
+      "bytes": 34134,
+      "body_radius": 25
+    },
+    "sand_guard": {
+      "resource": "res://assets/effects/animal_combat/sand_guard.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "sand_guard.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        7,
+        7,
+        83,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "3c01979583ba86b49543b27d4f07adc37f366d6cd9d64ecae87bf50740b2c349",
+      "bytes": 6379,
+      "body_radius": 25
+    },
+    "wool_guard": {
+      "resource": "res://assets/effects/animal_combat/wool_guard.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "wool_guard.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        6,
+        20,
+        82,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "57f7557bddde6978154c3f9d40234dc03aab4e16dc56a4fee5169413b1156bd5",
+      "bytes": 6688,
+      "body_radius": 25
+    },
+    "shell_guard": {
+      "resource": "res://assets/effects/animal_combat/shell_guard.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "shell_guard.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        6,
+        6,
+        83,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "56cd618ec172a2493f0bef79d12b6c04541d357e6136908f726d58eee2080548",
+      "bytes": 6921,
+      "body_radius": 25
+    },
+    "embrace_arc": {
+      "resource": "res://assets/effects/animal_combat/embrace_arc.tres",
+      "directional": false,
+      "pivot": [
+        44,
+        44
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "embrace_arc.png",
+      "frame_size": [
+        88,
+        88
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        8,
+        7,
+        80,
+        83
+      ],
+      "ground": false,
+      "category": "shield",
+      "sha256": "084df46ca51c621f7fc551ab0fc114a4864dfe948d5497aae09a955f5589bca1",
+      "bytes": 6147,
+      "body_radius": 25
+    },
+    "frost_zone": {
+      "resource": "res://assets/effects/animal_combat/frost_zone.tres",
+      "directional": false,
+      "pivot": [
+        64,
+        64
+      ],
+      "duration": 1.3333,
+      "loop": true,
+      "atlas": "frost_zone.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "fps": 6.000150003750094,
+      "bounds": [
+        21,
+        35,
+        109,
+        90
+      ],
+      "ground": true,
+      "category": "zone",
+      "sha256": "33ac7b549bbbde0402871a35ede58aca87f5ef0242fd3936af38f2baea9b59c5",
+      "bytes": 7928,
+      "ground_radius": 43
+    },
+    "grass_zone": {
+      "resource": "res://assets/effects/animal_combat/grass_zone.tres",
+      "directional": false,
+      "pivot": [
+        64,
+        64
+      ],
+      "duration": 1.3333,
+      "loop": true,
+      "atlas": "grass_zone.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "fps": 6.000150003750094,
+      "bounds": [
+        21,
+        34,
+        108,
+        90
+      ],
+      "ground": true,
+      "category": "zone",
+      "sha256": "76315b4207ae4edf79e7a14bfc1357c3dfffdb552cccad844b786019646744ba",
+      "bytes": 8658,
+      "ground_radius": 43
+    },
+    "water_zone": {
+      "resource": "res://assets/effects/animal_combat/water_zone.tres",
+      "directional": false,
+      "pivot": [
+        64,
+        64
+      ],
+      "duration": 1.3333,
+      "loop": true,
+      "atlas": "water_zone.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "fps": 6.000150003750094,
+      "bounds": [
+        21,
+        39,
+        108,
+        90
+      ],
+      "ground": true,
+      "category": "zone",
+      "sha256": "40f4a1a98177d17fab9deac28a5dbac2b812ec390b2d731433c9e5e4022c7d1c",
+      "bytes": 8810,
+      "ground_radius": 43
+    },
+    "haste_sign": {
+      "resource": "res://assets/effects/animal_combat/haste_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "haste_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "beff97b23a6a26ea3e9b799c63c3936e3d0ea8a91198b34b1e803b080930c79a",
+      "bytes": 588
+    },
+    "guard_sign": {
+      "resource": "res://assets/effects/animal_combat/guard_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "guard_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "9a5f155fc9969394b621df10e30a58f0e8fef50dbfdac6ae13d2b197d53f9ed4",
+      "bytes": 709
+    },
+    "command_sign": {
+      "resource": "res://assets/effects/animal_combat/command_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "command_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "6fb654f76df582c88df687f30a8a63d335dfbc14ebcb8c4af00aa7108decfaf4",
+      "bytes": 656
+    },
+    "hunt_mark": {
+      "resource": "res://assets/effects/animal_combat/hunt_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "hunt_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "2585cc7ebdf474bc4cb1ea92c7640712e6043db3bb2a4ece10ce1ffe2c0e8f04",
+      "bytes": 593
+    },
+    "fang_mark": {
+      "resource": "res://assets/effects/animal_combat/fang_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "fang_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "7f4052631e5080fcbdf02da216edc2666fa5c52b24446849b67386a6b17be30a",
+      "bytes": 546
+    },
+    "petal_mark": {
+      "resource": "res://assets/effects/animal_combat/petal_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "petal_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "be365f9d4a5bf43fbc121a25e2b3ce1b4cd64b078302a43b47bc94139c08f03b",
+      "bytes": 753
+    },
+    "growth_sign": {
+      "resource": "res://assets/effects/animal_combat/growth_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "growth_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "6a2d9c28d467076aa801cbdf4e46a742bcef1096f247b71d2e31d625174aa7e6",
+      "bytes": 705
+    },
+    "armor_break_sign": {
+      "resource": "res://assets/effects/animal_combat/armor_break_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "armor_break_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "27aa05160d4ee56d033e95a9f0952f07e905ca08847bb4ead1fd6b55c61f9ed6",
+      "bytes": 796
+    },
+    "magic_break_sign": {
+      "resource": "res://assets/effects/animal_combat/magic_break_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "magic_break_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "2604f3dca5f7955de63c003435ec9cd3330dbaa23755548dd4e3dda89a938670",
+      "bytes": 723
+    },
+    "slow_sign": {
+      "resource": "res://assets/effects/animal_combat/slow_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "slow_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "eac7fc2180cd9925eded33da4487c51ff9ce23c044897dad3b2bbdb07fd43813",
+      "bytes": 654
+    },
+    "wither_feather_sign": {
+      "resource": "res://assets/effects/animal_combat/wither_feather_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "wither_feather_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "17d1af012a76f016c3fe7282832122cebf8a2a1ba9fbf9567c1fcfaf20b97f1e",
+      "bytes": 689
+    },
+    "silence_sign": {
+      "resource": "res://assets/effects/animal_combat/silence_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "silence_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "31dd70b66e56ada62e549730211c21c33726d8c7c78be401eb01de421537b7b1",
+      "bytes": 680
+    },
+    "charge_sign": {
+      "resource": "res://assets/effects/animal_combat/charge_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "charge_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "d76baee5bd261b4382e7ef6ae0bcb61eb074222bda71d4a1829b76624897e119",
+      "bytes": 683
+    },
+    "feather_blessing": {
+      "resource": "res://assets/effects/animal_combat/feather_blessing.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "feather_blessing.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "b91ede8f8dea3fbc60d69264e20f99af37bf4b0364c810f69aa286c322861583",
+      "bytes": 667
+    },
+    "armor_sign": {
+      "resource": "res://assets/effects/animal_combat/armor_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "armor_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "76b47b5e8907f46877e7dc094f5e333d34d2b6c43adccec212b9716835c9bb87",
+      "bytes": 662
+    },
+    "resist_sign": {
+      "resource": "res://assets/effects/animal_combat/resist_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "resist_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "1c6f0919459fdce6741f4a4d847c1f506ef389734e3e4f78ed58f7fc845ce945",
+      "bytes": 720
+    },
+    "anchor_sign": {
+      "resource": "res://assets/effects/animal_combat/anchor_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "anchor_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "5cd1ff6b02ae1fc56c228f022482a56ab14cef96452a0ec7f2e6f72c1599fe79",
+      "bytes": 587
+    },
+    "grass_blessing": {
+      "resource": "res://assets/effects/animal_combat/grass_blessing.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "grass_blessing.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "5b595053474bfc91e45fb1cca1dc0a15872ea2ba0c45a90002941fecf80f8b7e",
+      "bytes": 711
+    },
+    "disarm_sign": {
+      "resource": "res://assets/effects/animal_combat/disarm_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "disarm_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "3c1d06d236655a56476aac2e0f37e784042d9c2eae3a364b2675bc4cc5bba038",
+      "bytes": 735
+    },
+    "milk_mark": {
+      "resource": "res://assets/effects/animal_combat/milk_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "milk_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "d3af5fb66f41f5eff9e4b6e37d13b9b63a44bb7fa5a021a639454a4b23803b01",
+      "bytes": 581
+    },
+    "grapple_mark": {
+      "resource": "res://assets/effects/animal_combat/grapple_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "grapple_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        30,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "92c6b3a756b92b40af718ddb81dbdceae45c2b237796d7c937497748c1455339",
+      "bytes": 712
+    },
+    "leaf_assist": {
+      "resource": "res://assets/effects/animal_combat/leaf_assist.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "leaf_assist.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        30,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "bb9eb81399df9478cdeb2b21b04daf480799435dd789745e9a516a4b45285842",
+      "bytes": 697
+    },
+    "cleanse_sign": {
+      "resource": "res://assets/effects/animal_combat/cleanse_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "cleanse_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "6cc67f74e445098c8d2e63daab72404b7ca1efce8f48123b6e88aa0fb98da3de",
+      "bytes": 634
+    },
+    "tide_mark": {
+      "resource": "res://assets/effects/animal_combat/tide_mark.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "tide_mark.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "08cef6c9239353bfd2d4d79366f58ab7ea1f25d6c83ab18b2d7e92d7c3a2c638",
+      "bytes": 679
+    },
+    "weakness_sign": {
+      "resource": "res://assets/effects/animal_combat/weakness_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "weakness_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        30,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "5186578368a242991a14cfdf918454588ffbb1e81620dbb08cc4c2ed82464bfd",
+      "bytes": 679
+    },
+    "taunt_sign": {
+      "resource": "res://assets/effects/animal_combat/taunt_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 1,
+      "loop": true,
+      "atlas": "taunt_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 8.0,
+      "bounds": [
+        3,
+        3,
+        30,
+        29
+      ],
+      "ground": false,
+      "category": "status",
+      "sha256": "455e8da37dc52c319a9e8d9a719354e4950715eb8642397ef124c70597d30076",
+      "bytes": 672
+    },
+    "coin_sign": {
+      "resource": "res://assets/effects/animal_combat/coin_sign.tres",
+      "directional": false,
+      "pivot": [
+        16,
+        16
+      ],
+      "duration": 0.8,
+      "loop": false,
+      "atlas": "coin_sign.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "fps": 10.0,
+      "bounds": [
+        5,
+        1,
+        28,
+        30
+      ],
+      "ground": false,
+      "category": "settlement",
+      "sha256": "4e8080f1dd39790b4b538784b1f57855114e2e948a41c2a7fb75fbcc48941b99",
+      "bytes": 1224
+    },
+    "moon_charge": {
+      "resource": "res://assets/effects/animal_combat/moon_charge.tres",
+      "directional": false,
+      "pivot": [
+        32,
+        32
+      ],
+      "duration": 0.8,
+      "loop": true,
+      "atlas": "moon_charge.png",
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 10.0,
+      "bounds": [
+        5,
+        5,
+        60,
+        60
+      ],
+      "ground": false,
+      "category": "charge",
+      "sha256": "544cd5c422e81c0f4965fff4174ad8801fd7991bcbd7a631ee525dcfc347551d",
+      "bytes": 3098
+    },
+    "sonic_charge": {
+      "resource": "res://assets/effects/animal_combat/sonic_charge.tres",
+      "directional": false,
+      "pivot": [
+        40,
+        40
+      ],
+      "duration": 0.8,
+      "loop": true,
+      "atlas": "sonic_charge.png",
+      "frame_size": [
+        80,
+        80
+      ],
+      "frames": 8,
+      "fps": 10.0,
+      "bounds": [
+        3,
+        12,
+        78,
+        69
+      ],
+      "ground": false,
+      "category": "charge",
+      "sha256": "61ae22d12bfed026d9e2e15a06751c7e8391708188d19df5452ff426e46861e4",
+      "bytes": 3024
+    }
+  }
+}

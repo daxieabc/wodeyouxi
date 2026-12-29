@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_leaf.tscn" id="animal_basic_projectile"]
+
+[resource]
+script = ExtResource("stats")
+name = "刺猬"
+unit_id = "hedgehog"
+rarity = 0
+gold_cost = 1
+skin_texture_path = "res://assets/animals/hedgehog/portrait.tres"
+sprite_frames_path = "res://assets/animals/hedgehog/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/hedgehog/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/hedgehog/tier3_frames.tres"
+body_size = 0
+max_health = Array[int]([38, 68, 120])
+attack_damage = Array[int]([5, 8, 14])
+attack_speed = 0.85
+attack_range = 2
+armor = 8
+magic_resist = 2
+ability_power = 0
+max_mana = 0
+starting_mana = 0
+sprite_content_extent = 67.0
+tier2_content_extent = 69.0
+tier3_content_extent = 68.85
+sprite_anchor = Vector2(0.5, 0.8535714285714285)
+visual_scale = 1.0
+
+ranged_attack = ExtResource("animal_basic_projectile")

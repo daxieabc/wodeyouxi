@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "犀牛"
+unit_id = "rhino"
+rarity = 2
+gold_cost = 3
+skin_texture_path = "res://assets/animals/rhino/portrait.tres"
+sprite_frames_path = "res://assets/animals/rhino/tier1_frames.tres"
+max_health = Array[int]([88, 159, 277])
+attack_damage = Array[int]([9, 15, 26])
+attack_speed = 0.75
+armor = 27
+magic_resist = 13
+attack_range = 1
+starting_mana = 0
+max_mana = 80
+ability_power = 0
+tier2_frames_path = "res://assets/animals/rhino/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/rhino/tier3_frames.tres"
+sprite_content_extent = 74.05797101449275
+tier2_content_extent = 75.0
+tier3_content_extent = 74.0
+sprite_anchor = Vector2(0.5, 0.8477272727272727)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")

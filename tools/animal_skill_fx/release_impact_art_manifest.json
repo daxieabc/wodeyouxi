@@ -1,0 +1,775 @@
+{
+  "source": "native pixel pigment surfaces",
+  "directions": [
+    "right",
+    "down_right",
+    "down",
+    "down_left",
+    "left",
+    "up_left",
+    "up",
+    "up_right"
+  ],
+  "effects": {
+    "claw_swipe": {
+      "category": "release",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "sha256": "b643404dfa5d61662f49ea3c6230316e6ebb8f1dfedf15fb3b1fa8af49970d6f"
+    },
+    "hit_spark": {
+      "category": "impact",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "sha256": "983b8be7353d8f0279ebdbd90a7e484e12bdcba67f5ff48abf851f6cdad09291"
+    },
+    "blunt_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        8,
+        12,
+        41,
+        35
+      ],
+      "sha256": "66b63e65d6e5b3c59e48088864676a858c8c3e2430a2687097b516186fe9e467"
+    },
+    "frost_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        14,
+        11,
+        38,
+        37
+      ],
+      "sha256": "da19f96bb2a5f44bf1a7ab6c3a8a0f190d10655535da0453b4599ef68d20cf6d"
+    },
+    "heal_ring": {
+      "category": "impact",
+      "frame_size": [
+        88,
+        88
+      ],
+      "pivot": [
+        44,
+        44
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        17,
+        9,
+        73,
+        69
+      ],
+      "sha256": "a1166015ddbe25e4ca299688c477a82c4386ca0225f708ed354df8816ce97535"
+    },
+    "bite": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "sha256": "38db4d40ba0847ebec9aa1bc394f1cd83d12654c6f1b100ead3d52754a9b3a98"
+    },
+    "small_bite": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "sha256": "69cbffd01dbbcbfe427d2eb9ac21af15244120bf9bcdde2e138ccbd0e597e08d"
+    },
+    "wide_bite": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "sha256": "6fcc1c8a896c34070f627f8d52ea95c729ff70163c486ebb560aabf76a0d2875"
+    },
+    "pincer": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "sha256": "4c8b8f62bc573ca608b0eb7db7a8afd1b4d31af46193ef7242b70cccf5aa49b2"
+    },
+    "double_pincer": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "sha256": "79cd6c9cbcda2cc2b6bebbc6a19b497c11aef641fdc8aed4680401de9ff71ea6"
+    },
+    "short_thrust": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "sha256": "0a18fe96fc065369c779f86d40e5f3101cd2034bed89685b9b97ebc2163e1a82"
+    },
+    "throw_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "sha256": "1677c1dfbf1e3d6a3b141abd7a2c8299d988361dfb2c0c4c86823f15d2015e66"
+    },
+    "magic_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "sha256": "1b3e9c2d6c9782c9b83dcf95f1ce940d4240aea965f845999a790df6ecf3173f"
+    },
+    "leaf_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "sha256": "34e66d9d53468007990cc0defe87bef670fcd341c6b2da0bdd7b64e1a03b8b9a"
+    },
+    "water_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "sha256": "afa2402623437d25ddb118bfb8f90f43ac7f745705e6f74a041a09d2be32272f"
+    },
+    "frost_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "sha256": "ee76b44a7eea1a364977c3f05c2c6e2a630f864c513e9019c6cce7c7a145740f"
+    },
+    "tongue_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        8,
+        8,
+        40,
+        40
+      ],
+      "sha256": "f8edcaf765b0246e4a01de6d74d37d593f425b48f15fe8f975329435f948285d"
+    },
+    "voice_release": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "sha256": "f925a21bd01b99b4b09e4ff3e42c1038b8a630aa2bb65fe3c4962601ab41479c"
+    },
+    "roar": {
+      "category": "release",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "sha256": "cc7eb00a80cf9376fabb7f1cb706b8afe4a231c6ffec82697dfa346d3f759e00"
+    },
+    "feather_fan": {
+      "category": "release",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "sha256": "c1d60c707cb4a9d4d6945705cfeb66d998d38c6792937fa0369eff4aaaf8b543"
+    },
+    "palm_sweep": {
+      "category": "release",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        57,
+        57
+      ],
+      "sha256": "10ad49a59210eabf7b0fe5ae576babbb9ee4dc369856f432de43ca7821cf3022"
+    },
+    "water_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        8,
+        5,
+        41,
+        34
+      ],
+      "sha256": "43fbfb5e0d82ddf18cae83dcffd08149f37e5217d48df0d81d0bb22f88698688"
+    },
+    "leaf_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        6,
+        8,
+        39,
+        35
+      ],
+      "sha256": "bf17f6267b5c01011c14cea92d9bba63dd626c6369c7df754e089383b3c48720"
+    },
+    "wood_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        7,
+        10,
+        42,
+        35
+      ],
+      "sha256": "1fcd318823eb433bfabd280e12f7684a57d735622d97e5e6054fde4debfcfc38"
+    },
+    "sand_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        6,
+        10,
+        43,
+        35
+      ],
+      "sha256": "fc264ca934965300a670e206b53f249fc7d8c6945dccc78c6da7ed6b5d70e10f"
+    },
+    "magic_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        8,
+        7,
+        41,
+        35
+      ],
+      "sha256": "625a052080029e4cbf65dbc7718a55c83b15864057aa681de92204fa007b93fd"
+    },
+    "voice_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "sha256": "1c7f2dc7e1bdb09703e936030e78f77390fbbef672c4ead8f03ff8001583c32a"
+    },
+    "feather_hit": {
+      "category": "impact",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        6,
+        10,
+        39,
+        36
+      ],
+      "sha256": "3ff3d3b9f49190936b5a2d464c9f8e2bbbe7a1974f37647662002f63c0f47f69"
+    },
+    "shield_break": {
+      "category": "impact",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        7,
+        14,
+        56,
+        50
+      ],
+      "sha256": "8bf3fdf07349a80f2f273f32768e9e2d55cc8ecae3cdff482375b6b8d617a266"
+    },
+    "landing_dust": {
+      "category": "impact",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        5,
+        14,
+        59,
+        46
+      ],
+      "sha256": "66f637cb9c503741773639774d2792b4182596c63a8342c5e31f0f4ee5697add"
+    },
+    "ground_wave": {
+      "category": "impact",
+      "frame_size": [
+        96,
+        96
+      ],
+      "pivot": [
+        48,
+        48
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        4,
+        28,
+        93,
+        73
+      ],
+      "sha256": "32ddc4459b583e34124b79cd4edf684e1c1e27206bb654723bf6c262b9108ead"
+    },
+    "tide_burst": {
+      "category": "impact",
+      "frame_size": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        6,
+        15,
+        120,
+        98
+      ],
+      "sha256": "34d392eb49856716491f69e15b3da453eba3c428354e5ac35707f4177e3e4319"
+    },
+    "speed_lines": {
+      "category": "release",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        10,
+        10,
+        54,
+        54
+      ],
+      "sha256": "2b606d79e21dd4aec5d9444867d958c2f794c30d9dd255ebf58723ad90192e0b"
+    },
+    "thorn_retort": {
+      "category": "release",
+      "frame_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        24
+      ],
+      "frames": 8,
+      "rows": 8,
+      "bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "sha256": "a9fa12e2763fbd1fe8f0f17b5c79d41203ca59da346ee425960084518213dbe9"
+    },
+    "heal_cast": {
+      "category": "impact",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        16,
+        6,
+        47,
+        37
+      ],
+      "sha256": "db0242c7b891c5ea1fb9318d370f3eb1a47f09eb9c689c90a6b3569b518b8819"
+    },
+    "grass_heal": {
+      "category": "impact",
+      "frame_size": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        15,
+        7,
+        67,
+        63
+      ],
+      "sha256": "6e9c9cdd41934a865b1d2f1fde4199de7a7111995a05520b8744d958f9bdeab7"
+    },
+    "water_heal": {
+      "category": "impact",
+      "frame_size": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        16,
+        8,
+        65,
+        61
+      ],
+      "sha256": "656f18d2134aa9bf5aa97d73092b7be57a7216f78da5c69ce6020840d58a7631"
+    },
+    "milk_heal": {
+      "category": "impact",
+      "frame_size": [
+        80,
+        80
+      ],
+      "pivot": [
+        40,
+        40
+      ],
+      "frames": 8,
+      "rows": 1,
+      "bounds": [
+        16,
+        8,
+        66,
+        62
+      ],
+      "sha256": "1767a267b2310c3874491d7bd182b9886f2b8778b6b347b8815f19bfae1d963d"
+    }
+  }
+}

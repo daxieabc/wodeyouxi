@@ -1,0 +1,3209 @@
+[
+  {
+    "id": "moss_zombie",
+    "name": "苔皮尸",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      36,
+      59,
+      95
+    ],
+    "ad": [
+      3,
+      5,
+      8
+    ],
+    "attack_speed": 0.75,
+    "armor": 8,
+    "magic_resist": 2,
+    "attack_range": 1,
+    "encounter_cost": 1,
+    "description": "披着苔衣的林地游尸，护甲略高、攻速较慢。",
+    "skill": "近身挥爪；没有回血或再生技能。",
+    "tags": [
+      "森林",
+      "普通",
+      "近战"
+    ],
+    "sheet": 1,
+    "sheet_character": 0
+  },
+  {
+    "id": "fungal_zombie",
+    "name": "菌囊尸",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      30,
+      50,
+      80
+    ],
+    "ad": [
+      5,
+      8,
+      13
+    ],
+    "attack_speed": 0.85,
+    "armor": 2,
+    "magic_resist": 6,
+    "attack_range": 3,
+    "encounter_cost": 1,
+    "description": "背负菌囊的驼背僵尸，保持三格射程攻击。",
+    "skill": "远程喷吐弹丸，命中造成普攻伤害；没有中毒或持续伤害。",
+    "tags": [
+      "森林",
+      "普通",
+      "远程"
+    ],
+    "sheet": 1,
+    "sheet_character": 1
+  },
+  {
+    "id": "claw_zombie",
+    "name": "枯爪尸",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      28,
+      46,
+      74
+    ],
+    "ad": [
+      4,
+      6,
+      10
+    ],
+    "attack_speed": 1.05,
+    "armor": 2,
+    "magic_resist": 1,
+    "attack_range": 1,
+    "encounter_cost": 1,
+    "description": "枯瘦尸体长着细长钩爪，用更快的攻击频率威胁前排。",
+    "skill": "近身连续挥爪；没有突进或额外流血。",
+    "tags": [
+      "森林",
+      "普通",
+      "近战"
+    ],
+    "sheet": 1,
+    "sheet_character": 2
+  },
+  {
+    "id": "grave_digger",
+    "name": "掘墓尸",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.65,
+    "armor": 6,
+    "magic_resist": 2,
+    "attack_range": 1,
+    "encounter_cost": 1,
+    "description": "拿着锈铲的僵尸，攻击缓慢但单次伤害略高。",
+    "skill": "近身锈铲重击；铲击不附加眩晕。",
+    "tags": [
+      "森林",
+      "普通",
+      "近战"
+    ],
+    "sheet": 1,
+    "sheet_character": 3
+  },
+  {
+    "id": "bark_guard",
+    "name": "腐木盾尸",
+    "chapter": 0,
+    "role": "精英",
+    "hp": [
+      75,
+      124,
+      199
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.65,
+    "armor": 20,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.45,
+    "description": "用破树干作盾的尸卫，承担前排承伤。",
+    "skill": "较高护甲与生命；近身挥击，没有额外格挡技能。",
+    "tags": [
+      "森林",
+      "精英",
+      "近战"
+    ],
+    "sheet": 2,
+    "sheet_character": 0
+  },
+  {
+    "id": "thorn_zombie",
+    "name": "棘背尸",
+    "chapter": 0,
+    "role": "精英",
+    "hp": [
+      56,
+      92,
+      148
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.8,
+    "armor": 9,
+    "magic_resist": 9,
+    "attack_range": 2,
+    "encounter_cost": 1.45,
+    "description": "背生棘枝的林地尸怪，以短距离棘刺攻击。",
+    "skill": "发射两格射程的棘刺弹丸；没有反伤或缠绕。",
+    "tags": [
+      "森林",
+      "精英",
+      "远程"
+    ],
+    "sheet": 2,
+    "sheet_character": 1
+  },
+  {
+    "id": "mummy",
+    "name": "裹布尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      43,
+      71,
+      114
+    ],
+    "ad": [
+      5,
+      8,
+      13
+    ],
+    "attack_speed": 0.85,
+    "armor": 8,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1,
+    "description": "裹着旧布的干尸，生命与双抗均衡。",
+    "skill": "近身挥击；没有复活或吸血。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "近战"
+    ],
+    "sheet": 2,
+    "sheet_character": 2
+  },
+  {
+    "id": "sickle_zombie",
+    "name": "镰臂尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      33,
+      54,
+      87
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.95,
+    "armor": 3,
+    "magic_resist": 2,
+    "attack_range": 1,
+    "encounter_cost": 1,
+    "description": "前臂绑着弯镰的瘦高尸兵，脆弱但攻击较强。",
+    "skill": "近身镰刀挥击；没有斩杀或流血。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "近战"
+    ],
+    "sheet": 2,
+    "sheet_character": 3
+  },
+  {
+    "id": "urn_zombie",
+    "name": "陶罐尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      37,
+      61,
+      98
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.9,
+    "armor": 5,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1,
+    "description": "背负开裂陶罐的干尸，从罐口掷出酸液。",
+    "skill": "三格射程弹丸；没有死亡爆炸或毒伤。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "远程"
+    ],
+    "sheet": 3,
+    "sheet_character": 0
+  },
+  {
+    "id": "sand_archer",
+    "name": "沙弩尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      30,
+      50,
+      80
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 2,
+    "magic_resist": 4,
+    "attack_range": 5,
+    "encounter_cost": 1.15,
+    "description": "端着破弩的尸兵，射程很远但非常脆弱。",
+    "skill": "五格射程骨矢普攻；没有穿透或多重箭。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "远程"
+    ],
+    "sheet": 3,
+    "sheet_character": 1
+  },
+  {
+    "id": "scorpion_zombie",
+    "name": "蝎尾尸",
+    "chapter": 1,
+    "role": "精英",
+    "hp": [
+      62,
+      102,
+      164
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.95,
+    "armor": 10,
+    "magic_resist": 8,
+    "attack_range": 2,
+    "encounter_cost": 1.45,
+    "description": "弓背尸怪拖着分节蝎尾，以短射程尾刺攻击。",
+    "skill": "两格射程尾刺弹丸；没有中毒或控制。",
+    "tags": [
+      "沙漠",
+      "精英",
+      "远程"
+    ],
+    "sheet": 3,
+    "sheet_character": 2
+  },
+  {
+    "id": "tomb_guard",
+    "name": "墓卫尸",
+    "chapter": 1,
+    "role": "精英",
+    "hp": [
+      82,
+      135,
+      217
+    ],
+    "ad": [
+      9,
+      14,
+      23
+    ],
+    "attack_speed": 0.65,
+    "armor": 24,
+    "magic_resist": 9,
+    "attack_range": 1,
+    "encounter_cost": 1.6,
+    "description": "戴青铜面罩的大型墓卫，厚重盾牌与斧头形成坚实前排。",
+    "skill": "较高护甲生命与近身重击；没有嘲讽。",
+    "tags": [
+      "沙漠",
+      "精英",
+      "近战"
+    ],
+    "sheet": 3,
+    "sheet_character": 3
+  },
+  {
+    "id": "sand_priest",
+    "name": "沙葬祭司",
+    "chapter": 1,
+    "role": "首领",
+    "hp": [
+      1250,
+      2063,
+      3313
+    ],
+    "ad": [
+      26,
+      42,
+      65
+    ],
+    "attack_speed": 0.85,
+    "armor": 10,
+    "magic_resist": 18,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "沙漠终点的干尸祭司，金色破面具、长角冠和沙色祭袍；占据2×2格，固定原地。",
+    "skill": "发射骨片。法力满时施放骨刺爆发：最多标记三处动物当前位置，1秒后对范围内动物造成技能强度对应伤害；同轮不重复命中。",
+    "tags": [
+      "沙漠",
+      "首领",
+      "远程"
+    ],
+    "sheet": 4,
+    "sheet_character": 0
+  },
+  {
+    "id": "chain_zombie",
+    "name": "锁链尸",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      50,
+      83,
+      133
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.75,
+    "armor": 12,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.05,
+    "description": "缠着粗铁链的尸体，用铁链敲击近处目标。",
+    "skill": "近身挥击；没有拉拽或束缚。",
+    "tags": [
+      "墓地",
+      "普通",
+      "近战"
+    ],
+    "sheet": 4,
+    "sheet_character": 1
+  },
+  {
+    "id": "lantern_zombie",
+    "name": "提灯尸",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      35,
+      58,
+      93
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 1.0,
+    "armor": 3,
+    "magic_resist": 16,
+    "attack_range": 4,
+    "encounter_cost": 1.05,
+    "description": "拎着绿焰提灯的长袍僵尸，在后排投射幽光。",
+    "skill": "四格射程弹丸普攻；没有召唤或治疗。",
+    "tags": [
+      "墓地",
+      "普通",
+      "远程"
+    ],
+    "sheet": 4,
+    "sheet_character": 2
+  },
+  {
+    "id": "coffin_guard",
+    "name": "棺甲尸",
+    "chapter": 2,
+    "role": "精英",
+    "hp": [
+      88,
+      145,
+      233
+    ],
+    "ad": [
+      10,
+      16,
+      25
+    ],
+    "attack_speed": 0.6,
+    "armor": 28,
+    "magic_resist": 10,
+    "attack_range": 1,
+    "encounter_cost": 1.6,
+    "description": "将棺板和铁钉捆成重甲的尸卫，体型宽厚、攻击缓慢。",
+    "skill": "高护甲生命与近身重击；没有不死或减伤光环。",
+    "tags": [
+      "墓地",
+      "精英",
+      "近战"
+    ],
+    "sheet": 4,
+    "sheet_character": 3
+  },
+  {
+    "id": "night_stalker",
+    "name": "夜巡尸",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      36,
+      59,
+      95
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 1.2,
+    "armor": 3,
+    "magic_resist": 7,
+    "attack_range": 1,
+    "encounter_cost": 1.05,
+    "description": "戴残破风帽的细瘦尸怪，双爪攻击节奏快。",
+    "skill": "快速近身普攻；没有隐身或绕后跳跃。",
+    "tags": [
+      "墓地",
+      "普通",
+      "近战"
+    ],
+    "sheet": 5,
+    "sheet_character": 0
+  },
+  {
+    "id": "bell_zombie",
+    "name": "丧钟尸",
+    "chapter": 2,
+    "role": "精英",
+    "hp": [
+      72,
+      119,
+      191
+    ],
+    "ad": [
+      9,
+      14,
+      23
+    ],
+    "attack_speed": 0.75,
+    "armor": 15,
+    "magic_resist": 15,
+    "attack_range": 2,
+    "encounter_cost": 1.5,
+    "description": "将破钟扣在肩上的高大尸怪，敲击时放出短距离碎片。",
+    "skill": "两格射程弹丸普攻；没有沉默、眩晕或恐惧。",
+    "tags": [
+      "墓地",
+      "精英",
+      "远程"
+    ],
+    "sheet": 5,
+    "sheet_character": 1
+  },
+  {
+    "id": "cinder_zombie",
+    "name": "怨火尸",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      33,
+      54,
+      87
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.9,
+    "armor": 2,
+    "magic_resist": 18,
+    "attack_range": 4,
+    "encounter_cost": 1.1,
+    "description": "灰烬躯干里燃着橙红余火，肩上拖着破碎裹尸布。",
+    "skill": "四格射程炽热弹丸普攻；没有灼烧或范围爆炸。",
+    "tags": [
+      "墓地",
+      "普通",
+      "远程"
+    ],
+    "sheet": 5,
+    "sheet_character": 2
+  },
+  {
+    "id": "plague_king",
+    "name": "疫冕君王",
+    "chapter": 2,
+    "role": "首领",
+    "hp": [
+      1450,
+      2393,
+      3843
+    ],
+    "ad": [
+      28,
+      45,
+      70
+    ],
+    "attack_speed": 0.9,
+    "armor": 16,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "墓地终点的腐败王者，尖刺铁冠与开裂王袍，巨大骨手持权杖；占据2×2格，固定原地。",
+    "skill": "发射骨片。法力满时施放骨刺爆发：最多标记三处动物当前位置，1秒后对范围内动物造成技能强度对应伤害；同轮不重复命中。",
+    "tags": [
+      "墓地",
+      "首领",
+      "远程"
+    ],
+    "sheet": 5,
+    "sheet_character": 3
+  },
+  {
+    "id": "goblin_raider",
+    "name": "哥布林斥候",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      30,
+      50,
+      80
+    ],
+    "ad": [
+      5,
+      8,
+      13
+    ],
+    "attack_speed": 1.25,
+    "armor": 3,
+    "magic_resist": 1,
+    "attack_range": 1,
+    "encounter_cost": 0.95,
+    "description": "躲在林地小径的持刀哥布林，以快速连击威胁脆弱前排。",
+    "skill": "近战快速刺击；攻击节奏快，但生命和护甲较低。",
+    "tags": [
+      "森林",
+      "哥布林",
+      "近战"
+    ]
+  },
+  {
+    "id": "goblin_slinger",
+    "name": "哥布林投石手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      24,
+      40,
+      64
+    ],
+    "ad": [
+      6,
+      10,
+      16
+    ],
+    "attack_speed": 0.8,
+    "armor": 1,
+    "magic_resist": 2,
+    "attack_range": 3,
+    "encounter_cost": 1.05,
+    "description": "在斥候身后投掷石块的哥布林，依靠同伴保护脆弱身躯。",
+    "skill": "在三格射程内用投石索发射石块，造成物理普攻伤害。",
+    "tags": [
+      "森林",
+      "哥布林",
+      "远程"
+    ],
+    "projectile": "goblin_stone"
+  },
+  {
+    "id": "goblin_shaman",
+    "name": "哥布林萨满",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      4,
+      7,
+      10
+    ],
+    "attack_speed": 0.8,
+    "armor": 3,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 1.35,
+    "description": "藏在哥布林队伍后方的治疗者。优先击倒它能削弱整支敌队的续战能力。",
+    "skill": "普攻发射灵光弹；法力满后治疗五格内生命比例最低的受伤友军（可包括自己），回复目标最大生命的18%。",
+    "tags": [
+      "森林",
+      "哥布林",
+      "治疗"
+    ],
+    "projectile": "goblin_spark"
+  },
+  {
+    "id": "scarab_guard",
+    "name": "圣甲虫卫士",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      75,
+      124,
+      199
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.65,
+    "armor": 28,
+    "magic_resist": 2,
+    "attack_range": 1,
+    "encounter_cost": 1.45,
+    "description": "在沙漠古墓巡游的巨型圣甲虫，以坚硬甲壳掩护后排木乃伊。",
+    "skill": "以巨颚近战攻击；拥有高护甲，魔抗较低。",
+    "tags": [
+      "沙漠",
+      "甲虫",
+      "重甲"
+    ]
+  },
+  {
+    "id": "mummy_archer",
+    "name": "木乃伊弓手",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      34,
+      56,
+      90
+    ],
+    "ad": [
+      8,
+      13,
+      21
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 4,
+    "encounter_cost": 1.15,
+    "description": "守卫陵墓长廊的裹布弓手，在更远的距离射击动物队伍。",
+    "skill": "在四格射程内射出古旧箭矢，造成物理普攻伤害。",
+    "tags": [
+      "沙漠",
+      "木乃伊",
+      "远程"
+    ],
+    "projectile": "mummy_arrow"
+  },
+  {
+    "id": "grave_wraith",
+    "name": "墓地幽魂",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      50,
+      83,
+      133
+    ],
+    "ad": [
+      11,
+      18,
+      29
+    ],
+    "attack_speed": 1.1,
+    "armor": 1,
+    "magic_resist": 25,
+    "attack_range": 1,
+    "encounter_cost": 1.3,
+    "description": "披着破碎紫袍的墓园幽魂，挥动锈镰逼近动物。",
+    "skill": "近战镰击；高魔抗、低护甲，物理攻击更有效。",
+    "tags": [
+      "墓地",
+      "幽魂",
+      "近战"
+    ]
+  },
+  {
+    "id": "goblin_spearman",
+    "name": "哥布林长矛手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      37,
+      61,
+      98
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "森林的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "森林",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "goblin_archer",
+    "name": "哥布林猎弓手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      30,
+      50,
+      80
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 0.8,
+    "armor": 2,
+    "magic_resist": 4,
+    "attack_range": 5,
+    "encounter_cost": 1.15,
+    "description": "森林的普通射手敌人。",
+    "skill": "五格射程的远程射手；生命较低，适合优先突入后排击倒。",
+    "tags": [
+      "森林",
+      "普通",
+      "射手"
+    ],
+    "combat_role": "marksman"
+  },
+  {
+    "id": "goblin_bomber",
+    "name": "哥布林投弹手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      33,
+      54,
+      87
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.7,
+    "armor": 2,
+    "magic_resist": 8,
+    "attack_range": 4,
+    "encounter_cost": 1.15,
+    "description": "森林的普通轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "goblin_drummer",
+    "name": "哥布林战鼓手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      4,
+      6,
+      10
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "森林",
+      "普通",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "goblin_trapper",
+    "name": "哥布林捕兽手",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "goblin_herbalist",
+    "name": "哥布林巫医",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      35,
+      58,
+      93
+    ],
+    "ad": [
+      4,
+      6,
+      10
+    ],
+    "attack_speed": 0.75,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通疗愈敌人。",
+    "skill": "疗愈：开战5秒后预警1秒，恢复最受伤友军18%最大生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "疗愈"
+    ],
+    "combat_role": "mend"
+  },
+  {
+    "id": "goblin_shieldbearer",
+    "name": "哥布林盾兵",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      52,
+      86,
+      138
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "森林的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "rootling",
+    "name": "枯根行者",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      40,
+      66,
+      106
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 6,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "森林的普通破甲敌人。",
+    "skill": "破甲：开战5秒后预警1秒，使最近动物护甲降低30%，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "破甲"
+    ],
+    "combat_role": "sunder"
+  },
+  {
+    "id": "mushroom_spitter",
+    "name": "毒伞喷吐者",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      34,
+      56,
+      90
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "briar_crawler",
+    "name": "荆棘爬行者",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      37,
+      61,
+      98
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "森林的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "森林",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "sporeling",
+    "name": "游走菌团",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      30,
+      50,
+      80
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "森林的普通余爆敌人。",
+    "skill": "余爆：阵亡后原地留下1秒预警，对半径72内动物造成150%攻击力的魔法伤害；每场一次，走出标记可躲避。幽体不触发。",
+    "tags": [
+      "森林",
+      "普通",
+      "余爆"
+    ],
+    "combat_role": "death_burst"
+  },
+  {
+    "id": "thorn_vine",
+    "name": "绞杀藤妖",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "rotten_stump",
+    "name": "腐朽树桩",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      52,
+      86,
+      138
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "森林的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "bog_slime",
+    "name": "泥沼黏怪",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "venom_slime",
+    "name": "毒液黏怪",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      34,
+      56,
+      90
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "forest_wisp",
+    "name": "迷林妖火",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "森林的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "marsh_leech",
+    "name": "沼泽巨蛭",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "森林的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "thorn_mantis",
+    "name": "荆刀螳怪",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      40,
+      66,
+      106
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 6,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "森林的普通破甲敌人。",
+    "skill": "破甲：开战5秒后预警1秒，使最近动物护甲降低30%，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "破甲"
+    ],
+    "combat_role": "sunder"
+  },
+  {
+    "id": "rot_beetle",
+    "name": "腐壳甲虫",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      51,
+      84,
+      135
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.7,
+    "armor": 17,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "森林的普通反伤敌人。",
+    "skill": "反伤：返还实际生命损失的18%，每次最多18点真实伤害；不反射反伤。",
+    "tags": [
+      "森林",
+      "普通",
+      "反伤"
+    ],
+    "combat_role": "reflect"
+  },
+  {
+    "id": "web_spider",
+    "name": "缠丝蛛",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "森林的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "fallen_lumberjack",
+    "name": "迷失伐木工",
+    "chapter": 0,
+    "role": "普通",
+    "hp": [
+      60,
+      99,
+      159
+    ],
+    "ad": [
+      10,
+      16,
+      25
+    ],
+    "attack_speed": 0.6,
+    "armor": 16,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "森林的普通重击敌人。",
+    "skill": "生命与护甲较高，攻击缓慢但单次伤害较高。",
+    "tags": [
+      "森林",
+      "普通",
+      "重击"
+    ],
+    "combat_role": "bruiser"
+  },
+  {
+    "id": "goblin_warlord",
+    "name": "哥布林督军",
+    "chapter": 0,
+    "role": "精英",
+    "hp": [
+      61,
+      101,
+      162
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.8,
+    "armor": 9,
+    "magic_resist": 14,
+    "attack_range": 3,
+    "encounter_cost": 1.5,
+    "description": "森林的精英战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "森林",
+      "精英",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "ancient_treant",
+    "name": "枯林守卫",
+    "chapter": 0,
+    "role": "精英",
+    "hp": [
+      83,
+      137,
+      220
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.7,
+    "armor": 17,
+    "magic_resist": 12,
+    "attack_range": 1,
+    "encounter_cost": 1.5,
+    "description": "森林的精英护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "森林",
+      "精英",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "briar_matriarch",
+    "name": "荆冠母株",
+    "chapter": 0,
+    "role": "首领",
+    "hp": [
+      1120,
+      1848,
+      2968
+    ],
+    "ad": [
+      25,
+      40,
+      62
+    ],
+    "attack_speed": 0.7,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "森林的首领轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "森林",
+      "首领",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "goblin_king",
+    "name": "林地哥布林王",
+    "chapter": 0,
+    "role": "首领",
+    "hp": [
+      1120,
+      1848,
+      2968
+    ],
+    "ad": [
+      25,
+      40,
+      62
+    ],
+    "attack_speed": 0.8,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "森林的首领战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "森林",
+      "首领",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "mummy_spearman",
+    "name": "木乃伊枪兵",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      41,
+      68,
+      109
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "mummy_scribe",
+    "name": "木乃伊抄写者",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      44,
+      73,
+      117
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 6,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通破甲敌人。",
+    "skill": "破甲：开战5秒后预警1秒，使最近动物护甲降低30%，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "破甲"
+    ],
+    "combat_role": "sunder"
+  },
+  {
+    "id": "mummy_alchemist",
+    "name": "木乃伊炼金师",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "mummy_dancer",
+    "name": "旋刃舞尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      41,
+      68,
+      109
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "mummy_shieldbearer",
+    "name": "木乃伊盾卫",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      56,
+      92,
+      148
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "mummy_bannerbearer",
+    "name": "陵旗执掌者",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "sand_bandit",
+    "name": "沙海掠夺者",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      64,
+      106,
+      170
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 0.6,
+    "armor": 16,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通重击敌人。",
+    "skill": "生命与护甲较高，攻击缓慢但单次伤害较高。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "重击"
+    ],
+    "combat_role": "bruiser"
+  },
+  {
+    "id": "desert_marksman",
+    "name": "荒漠神射手",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      34,
+      56,
+      90
+    ],
+    "ad": [
+      10,
+      16,
+      25
+    ],
+    "attack_speed": 0.8,
+    "armor": 2,
+    "magic_resist": 4,
+    "attack_range": 5,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通射手敌人。",
+    "skill": "五格射程的远程射手；生命较低，适合优先突入后排击倒。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "射手"
+    ],
+    "combat_role": "marksman"
+  },
+  {
+    "id": "dune_assassin",
+    "name": "沙丘刺客",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      35,
+      58,
+      93
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 1.05,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通闪现敌人。",
+    "skill": "闪现：开战4秒后预警0.8秒，瞬移到最远动物旁的空地；每11秒一次，每场最多两次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "闪现"
+    ],
+    "combat_role": "blink"
+  },
+  {
+    "id": "desert_drummer",
+    "name": "流沙鼓手",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "sand_medic",
+    "name": "沙漠巫医",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      39,
+      64,
+      103
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.75,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通疗愈敌人。",
+    "skill": "疗愈：开战5秒后预警1秒，恢复最受伤友军18%最大生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "疗愈"
+    ],
+    "combat_role": "mend"
+  },
+  {
+    "id": "dune_beetle",
+    "name": "沙丘铁甲虫",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      55,
+      91,
+      146
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.7,
+    "armor": 17,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通反伤敌人。",
+    "skill": "反伤：返还实际生命损失的18%，每次最多18点真实伤害；不反射反伤。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "反伤"
+    ],
+    "combat_role": "reflect"
+  },
+  {
+    "id": "scarab_swarm",
+    "name": "聚沙虫群",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      41,
+      68,
+      109
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "sand_viper",
+    "name": "沙纹毒蛇",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "dune_worm",
+    "name": "潜沙蠕虫",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      35,
+      58,
+      93
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 1.05,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通闪现敌人。",
+    "skill": "闪现：开战4秒后预警0.8秒，瞬移到最远动物旁的空地；每11秒一次，每场最多两次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "闪现"
+    ],
+    "combat_role": "blink"
+  },
+  {
+    "id": "cactus_spitter",
+    "name": "刺果喷吐者",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      37,
+      61,
+      98
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.7,
+    "armor": 2,
+    "magic_resist": 8,
+    "attack_range": 4,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "sand_slime",
+    "name": "流沙黏怪",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "glass_scorpion",
+    "name": "琉砂毒蝎",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.8,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通封印敌人。",
+    "skill": "封印：开战5秒后预警1秒，封印最高星、同星优先高费用动物1.5秒；每12秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "封印"
+    ],
+    "combat_role": "seal"
+  },
+  {
+    "id": "desert_wisp",
+    "name": "灼风妖火",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "clay_sentinel",
+    "name": "陶土哨兵",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      56,
+      92,
+      148
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "sandstone_golem",
+    "name": "砂岩傀儡",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      64,
+      106,
+      170
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 0.6,
+    "armor": 16,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通重击敌人。",
+    "skill": "生命与护甲较高，攻击缓慢但单次伤害较高。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "重击"
+    ],
+    "combat_role": "bruiser"
+  },
+  {
+    "id": "obsidian_guard",
+    "name": "黑曜石卫",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      55,
+      91,
+      146
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.7,
+    "armor": 17,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通反伤敌人。",
+    "skill": "反伤：返还实际生命损失的18%，每次最多18点真实伤害；不反射反伤。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "反伤"
+    ],
+    "combat_role": "reflect"
+  },
+  {
+    "id": "buried_juggernaut",
+    "name": "埋沙重装尸",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      64,
+      106,
+      170
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 0.6,
+    "armor": 16,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "沙漠的普通重击敌人。",
+    "skill": "生命与护甲较高，攻击缓慢但单次伤害较高。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "重击"
+    ],
+    "combat_role": "bruiser"
+  },
+  {
+    "id": "sun_acolyte",
+    "name": "落日侍从",
+    "chapter": 1,
+    "role": "普通",
+    "hp": [
+      39,
+      64,
+      103
+    ],
+    "ad": [
+      5,
+      8,
+      12
+    ],
+    "attack_speed": 0.75,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "沙漠的普通疗愈敌人。",
+    "skill": "疗愈：开战5秒后预警1秒，恢复最受伤友军18%最大生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "普通",
+      "疗愈"
+    ],
+    "combat_role": "mend"
+  },
+  {
+    "id": "dune_reaver",
+    "name": "沙暴劫掠者",
+    "chapter": 1,
+    "role": "精英",
+    "hp": [
+      56,
+      92,
+      148
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 1.05,
+    "armor": 8,
+    "magic_resist": 9,
+    "attack_range": 1,
+    "encounter_cost": 1.5,
+    "description": "沙漠的精英闪现敌人。",
+    "skill": "闪现：开战4秒后预警0.8秒，瞬移到最远动物旁的空地；每11秒一次，每场最多两次。",
+    "tags": [
+      "沙漠",
+      "精英",
+      "闪现"
+    ],
+    "combat_role": "blink"
+  },
+  {
+    "id": "scarab_hierophant",
+    "name": "圣甲虫高祭",
+    "chapter": 1,
+    "role": "精英",
+    "hp": [
+      66,
+      109,
+      175
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.75,
+    "armor": 10,
+    "magic_resist": 17,
+    "attack_range": 3,
+    "encounter_cost": 1.5,
+    "description": "沙漠的精英回魂敌人。",
+    "skill": "回魂：每场将一名阵亡友军唤回为35%生命、50%攻击的幽体，持续14秒；无掉落且不能再复活。击倒施法者可阻止复活。",
+    "tags": [
+      "沙漠",
+      "精英",
+      "回魂"
+    ],
+    "combat_role": "revive"
+  },
+  {
+    "id": "glass_colossus",
+    "name": "琉砂巨像",
+    "chapter": 1,
+    "role": "精英",
+    "hp": [
+      59,
+      97,
+      156
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 0.7,
+    "armor": 7,
+    "magic_resist": 12,
+    "attack_range": 4,
+    "encounter_cost": 1.5,
+    "description": "沙漠的精英轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。",
+    "tags": [
+      "沙漠",
+      "精英",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "dune_devourer",
+    "name": "吞沙巨口",
+    "chapter": 1,
+    "role": "首领",
+    "hp": [
+      1220,
+      2013,
+      3233
+    ],
+    "ad": [
+      27,
+      43,
+      68
+    ],
+    "attack_speed": 0.7,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "沙漠的首领轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "沙漠",
+      "首领",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "scarab_pharaoh",
+    "name": "甲虫法老",
+    "chapter": 1,
+    "role": "首领",
+    "hp": [
+      1220,
+      2013,
+      3233
+    ],
+    "ad": [
+      27,
+      43,
+      68
+    ],
+    "attack_speed": 0.7,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "沙漠的首领护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "沙漠",
+      "首领",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "skeleton_swordsman",
+    "name": "骸骨剑士",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      45,
+      74,
+      119
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "墓地的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "墓地",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "skeleton_pikeman",
+    "name": "骸骨长枪手",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      48,
+      79,
+      127
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 6,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通破甲敌人。",
+    "skill": "破甲：开战5秒后预警1秒，使最近动物护甲降低30%，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "破甲"
+    ],
+    "combat_role": "sunder"
+  },
+  {
+    "id": "bone_archer",
+    "name": "枯骨猎弓手",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 0.8,
+    "armor": 2,
+    "magic_resist": 4,
+    "attack_range": 5,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通射手敌人。",
+    "skill": "五格射程的远程射手；生命较低，适合优先突入后排击倒。",
+    "tags": [
+      "墓地",
+      "普通",
+      "射手"
+    ],
+    "combat_role": "marksman"
+  },
+  {
+    "id": "bone_crossbowman",
+    "name": "骨弩哨兵",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      11,
+      18,
+      28
+    ],
+    "attack_speed": 0.8,
+    "armor": 2,
+    "magic_resist": 4,
+    "attack_range": 5,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通射手敌人。",
+    "skill": "五格射程的远程射手；生命较低，适合优先突入后排击倒。",
+    "tags": [
+      "墓地",
+      "普通",
+      "射手"
+    ],
+    "combat_role": "marksman"
+  },
+  {
+    "id": "bone_shieldbearer",
+    "name": "骨盾卫士",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      60,
+      99,
+      159
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "grave_bannerbearer",
+    "name": "送葬旗手",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "墓地",
+      "普通",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "crypt_medic",
+    "name": "地窖缝补师",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      43,
+      71,
+      114
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.75,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通疗愈敌人。",
+    "skill": "疗愈：开战5秒后预警1秒，恢复最受伤友军18%最大生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "疗愈"
+    ],
+    "combat_role": "mend"
+  },
+  {
+    "id": "grave_acolyte",
+    "name": "墓园侍僧",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      45,
+      74,
+      119
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.75,
+    "armor": 5,
+    "magic_resist": 13,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通回魂敌人。",
+    "skill": "回魂：每场将一名阵亡友军唤回为35%生命、50%攻击的幽体，持续14秒；无掉落且不能再复活。击倒施法者可阻止复活。",
+    "tags": [
+      "墓地",
+      "普通",
+      "回魂"
+    ],
+    "combat_role": "revive"
+  },
+  {
+    "id": "bone_chanter",
+    "name": "白骨颂唱者",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      60,
+      99,
+      159
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.7,
+    "armor": 12,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通护盾敌人。",
+    "skill": "护盾：开战5秒后预警1秒，为生命比例最低的两名友军提供20%最大生命护盾，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "护盾"
+    ],
+    "combat_role": "ward"
+  },
+  {
+    "id": "grave_hexer",
+    "name": "墓咒巫师",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "ghost_bride",
+    "name": "残纱幽魂",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "spectral_duelist",
+    "name": "幽影决斗者",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      39,
+      64,
+      103
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 1.05,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通闪现敌人。",
+    "skill": "闪现：开战4秒后预警0.8秒，瞬移到最远动物旁的空地；每11秒一次，每场最多两次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "闪现"
+    ],
+    "combat_role": "blink"
+  },
+  {
+    "id": "headless_guard",
+    "name": "无首守卫",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      68,
+      112,
+      180
+    ],
+    "ad": [
+      12,
+      19,
+      30
+    ],
+    "attack_speed": 0.6,
+    "armor": 16,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "墓地的普通重击敌人。",
+    "skill": "生命与护甲较高，攻击缓慢但单次伤害较高。",
+    "tags": [
+      "墓地",
+      "普通",
+      "重击"
+    ],
+    "combat_role": "bruiser"
+  },
+  {
+    "id": "funeral_drummer",
+    "name": "葬仪鼓手",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      6,
+      10,
+      15
+    ],
+    "attack_speed": 0.8,
+    "armor": 4,
+    "magic_resist": 10,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "墓地",
+      "普通",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "soul_jar",
+    "name": "囚魂陶瓮",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      44,
+      73,
+      117
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.75,
+    "armor": 4,
+    "magic_resist": 14,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通役魂敌人。",
+    "skill": "役魂：每场将一名阵亡动物的影子变为敌方幽体，保留30%生命、50%攻击，持续14秒；不带装备、被动或掉落，不改变原棋子。",
+    "tags": [
+      "墓地",
+      "普通",
+      "役魂"
+    ],
+    "combat_role": "reanimate"
+  },
+  {
+    "id": "candle_wraith",
+    "name": "烛影怨灵",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通余爆敌人。",
+    "skill": "余爆：阵亡后原地留下1秒预警，对半径72内动物造成150%攻击力的魔法伤害；每场一次，走出标记可躲避。幽体不触发。",
+    "tags": [
+      "墓地",
+      "普通",
+      "余爆"
+    ],
+    "combat_role": "death_burst"
+  },
+  {
+    "id": "haunted_armor",
+    "name": "游荡空铠",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      59,
+      97,
+      156
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.7,
+    "armor": 17,
+    "magic_resist": 8,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通反伤敌人。",
+    "skill": "反伤：返还实际生命损失的18%，每次最多18点真实伤害；不反射反伤。",
+    "tags": [
+      "墓地",
+      "普通",
+      "反伤"
+    ],
+    "combat_role": "reflect"
+  },
+  {
+    "id": "tomb_spider",
+    "name": "墓穴白蛛",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 4,
+    "magic_resist": 8,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通迟缓敌人。",
+    "skill": "迟缓：开战5秒后预警1秒，使最近动物攻击速度降低30%，持续4秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "迟缓"
+    ],
+    "combat_role": "slow"
+  },
+  {
+    "id": "corpse_hound",
+    "name": "腐骨猎犬",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      45,
+      74,
+      119
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 1.1,
+    "armor": 4,
+    "magic_resist": 3,
+    "attack_range": 1,
+    "encounter_cost": 1.0,
+    "description": "墓地的普通突击敌人。",
+    "skill": "近身连续攻击，以较快攻速牵制前排。",
+    "tags": [
+      "墓地",
+      "普通",
+      "突击"
+    ],
+    "combat_role": "skirmisher"
+  },
+  {
+    "id": "bone_swarm",
+    "name": "攒骨爬群",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      38,
+      63,
+      101
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 5,
+    "attack_range": 1,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通余爆敌人。",
+    "skill": "余爆：阵亡后原地留下1秒预警，对半径72内动物造成150%攻击力的魔法伤害；每场一次，走出标记可躲避。幽体不触发。",
+    "tags": [
+      "墓地",
+      "普通",
+      "余爆"
+    ],
+    "combat_role": "death_burst"
+  },
+  {
+    "id": "grave_slime",
+    "name": "墓泥黏怪",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      48,
+      79,
+      127
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 6,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通破甲敌人。",
+    "skill": "破甲：开战5秒后预警1秒，使最近动物护甲降低30%，持续5秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "破甲"
+    ],
+    "combat_role": "sunder"
+  },
+  {
+    "id": "carrion_watcher",
+    "name": "食腐守望者",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "spectral_jailer",
+    "name": "幽狱看守",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.8,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通封印敌人。",
+    "skill": "封印：开战5秒后预警1秒，封印最高星、同星优先高费用动物1.5秒；每12秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "封印"
+    ],
+    "combat_role": "seal"
+  },
+  {
+    "id": "plague_carrier",
+    "name": "疫病行囊者",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      42,
+      69,
+      111
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 3,
+    "magic_resist": 12,
+    "attack_range": 3,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通枯萎敌人。",
+    "skill": "枯萎：开战5秒后预警1秒，使生命最多的动物所受治疗降低35%，持续6秒；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "枯萎"
+    ],
+    "combat_role": "blight"
+  },
+  {
+    "id": "ash_monk",
+    "name": "灰烬苦修者",
+    "chapter": 2,
+    "role": "普通",
+    "hp": [
+      46,
+      76,
+      122
+    ],
+    "ad": [
+      7,
+      11,
+      18
+    ],
+    "attack_speed": 0.85,
+    "armor": 5,
+    "magic_resist": 10,
+    "attack_range": 2,
+    "encounter_cost": 1.15,
+    "description": "墓地的普通汲取敌人。",
+    "skill": "汲取：开战5秒后预警1秒，对最近动物造成120%攻击力的魔法伤害，并恢复实际伤害量的生命；每10秒一次，每场最多3次。",
+    "tags": [
+      "墓地",
+      "普通",
+      "汲取"
+    ],
+    "combat_role": "drain"
+  },
+  {
+    "id": "revenant_knight",
+    "name": "归魂骑士",
+    "chapter": 2,
+    "role": "精英",
+    "hp": [
+      72,
+      119,
+      191
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.75,
+    "armor": 10,
+    "magic_resist": 17,
+    "attack_range": 3,
+    "encounter_cost": 1.5,
+    "description": "墓地的精英回魂敌人。",
+    "skill": "回魂：每场将一名阵亡友军唤回为35%生命、50%攻击的幽体，持续14秒；无掉落且不能再复活。击倒施法者可阻止复活。",
+    "tags": [
+      "墓地",
+      "精英",
+      "回魂"
+    ],
+    "combat_role": "revive"
+  },
+  {
+    "id": "crypt_conductor",
+    "name": "墓乐指挥者",
+    "chapter": 2,
+    "role": "精英",
+    "hp": [
+      74,
+      122,
+      196
+    ],
+    "ad": [
+      8,
+      13,
+      20
+    ],
+    "attack_speed": 0.8,
+    "armor": 9,
+    "magic_resist": 14,
+    "attack_range": 3,
+    "encounter_cost": 1.5,
+    "description": "墓地的精英战鼓敌人。",
+    "skill": "战鼓：开战5秒后预警1秒，使至多三名友军攻击速度提高25%，持续5秒；每10秒一次，每场最多3次。同类战鼓不叠加。",
+    "tags": [
+      "墓地",
+      "精英",
+      "战鼓"
+    ],
+    "combat_role": "rally"
+  },
+  {
+    "id": "soul_collector",
+    "name": "收魂执役",
+    "chapter": 2,
+    "role": "精英",
+    "hp": [
+      70,
+      116,
+      186
+    ],
+    "ad": [
+      9,
+      14,
+      22
+    ],
+    "attack_speed": 0.75,
+    "armor": 9,
+    "magic_resist": 18,
+    "attack_range": 3,
+    "encounter_cost": 1.5,
+    "description": "墓地的精英役魂敌人。",
+    "skill": "役魂：每场将一名阵亡动物的影子变为敌方幽体，保留30%生命、50%攻击，持续14秒；不带装备、被动或掉落，不改变原棋子。",
+    "tags": [
+      "墓地",
+      "精英",
+      "役魂"
+    ],
+    "combat_role": "reanimate"
+  },
+  {
+    "id": "bell_abomination",
+    "name": "沉墓巨钟",
+    "chapter": 2,
+    "role": "首领",
+    "hp": [
+      1320,
+      2178,
+      3498
+    ],
+    "ad": [
+      29,
+      46,
+      72
+    ],
+    "attack_speed": 0.7,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "墓地的首领轰击敌人。",
+    "skill": "轰击：开战5秒后标记动物当前位置，1秒后对半径64内动物造成120%攻击力的魔法伤害；走出标记可躲避。每10秒一次，每场最多3次。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "墓地",
+      "首领",
+      "轰击"
+    ],
+    "combat_role": "volley"
+  },
+  {
+    "id": "pale_archivist",
+    "name": "苍白典狱长",
+    "chapter": 2,
+    "role": "首领",
+    "hp": [
+      1320,
+      2178,
+      3498
+    ],
+    "ad": [
+      29,
+      46,
+      72
+    ],
+    "attack_speed": 0.8,
+    "armor": 14,
+    "magic_resist": 16,
+    "attack_range": 3,
+    "encounter_cost": 0,
+    "description": "墓地的首领封印敌人。",
+    "skill": "封印：开战5秒后预警1秒，封印最高星、同星优先高费用动物1.5秒；每12秒一次，每场最多3次。\n首领：占据2×2格；法力满时释放骨刺爆发，预警1秒后轰击至多三处位置。护甲反弹12%实际伤害，每次最多18点。",
+    "tags": [
+      "墓地",
+      "首领",
+      "封印"
+    ],
+    "combat_role": "seal"
+  }
+]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3 uid="uid://678m8cfhdr5f"]
+
+[ext_resource type="Script" uid="uid://dqo7hgv055f1w" path="res://data/character/character_stats.gd" id="1_dapln"]
+[ext_resource type="Texture2D" path="res://assets/leaders/portraits_v44/ranger.png" id="1_l8kl0"]
+
+[resource]
+script = ExtResource("1_dapln")
+character_name = "薇拉"
+profession = "游侠"
+backstory = "熟悉山林的信使，凭鸟鸣和足迹辨认道路。异变截断邮路后，她与沿途的动物结伴出发，要把最后一封家书送到沙漠另一端。"
+hero_id = "ranger"
+description = "普攻更强，远程更快"
+passive_description = "全队攻击＋8%\n基础射程>=3的动物攻速＋8%"
+portrait = ExtResource("1_l8kl0")
+init_hp = 3
+init_gold = 10
+metadata/_custom_type_script = "uid://dqo7hgv055f1w"

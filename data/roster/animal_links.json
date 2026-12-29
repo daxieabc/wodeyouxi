@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "orange_cat_husky",
+    "name": "猫狗拍档",
+    "required_ids": [
+      "orange_cat",
+      "husky"
+    ],
+    "beneficiary_ids": [
+      "orange_cat",
+      "husky"
+    ],
+    "effect": "partner_actions",
+    "high_id": "orange_cat",
+    "low_id": "husky",
+    "description": "橘猫三星：哈士奇每4次正常普攻命中后，橘猫攻击速度提高20%，持续4秒（冷却6秒）。\n哈士奇三星：橘猫每4次正常普攻命中后，哈士奇攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "哈士奇每4次正常普攻命中后，橘猫攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "橘猫每4次正常普攻命中后，哈士奇攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "orange_cat",
+        "target_id": "husky",
+        "event": "original_hit",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      },
+      {
+        "source_id": "husky",
+        "target_id": "orange_cat",
+        "event": "original_hit",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      }
+    ]
+  },
+  {
+    "id": "lion_meerkat",
+    "name": "草原哨兵",
+    "required_ids": [
+      "lion",
+      "meerkat"
+    ],
+    "beneficiary_ids": [
+      "lion",
+      "meerkat"
+    ],
+    "effect": "partner_actions",
+    "high_id": "lion",
+    "low_id": "meerkat",
+    "description": "狮子三星：狐獴完成主技能后，狮子攻击速度提高25%，持续4秒（冷却6秒）。\n狐獴三星：狮子完成主技能后，狐獴法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "狐獴完成主技能后，狮子攻击速度提高25%，持续4秒（冷却6秒）。",
+    "low_description": "狮子完成主技能后，狐獴法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "lion",
+        "target_id": "meerkat",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "meerkat",
+        "target_id": "lion",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "polar_bear_penguin",
+    "name": "两极来客",
+    "required_ids": [
+      "polar_bear",
+      "penguin"
+    ],
+    "beneficiary_ids": [
+      "polar_bear",
+      "penguin"
+    ],
+    "effect": "partner_actions",
+    "high_id": "polar_bear",
+    "low_id": "penguin",
+    "description": "北极熊三星：企鹅完成主技能后，北极熊获得自身最大生命12%的护盾，持续4秒（冷却6秒）。\n企鹅三星：北极熊完成主技能后，企鹅法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "企鹅完成主技能后，北极熊获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "low_description": "北极熊完成主技能后，企鹅法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "polar_bear",
+        "target_id": "penguin",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "penguin",
+        "target_id": "polar_bear",
+        "event": "skill_complete",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "elephant_mouse",
+    "name": "大小同阵",
+    "required_ids": [
+      "elephant",
+      "mouse"
+    ],
+    "beneficiary_ids": [
+      "elephant",
+      "mouse"
+    ],
+    "effect": "partner_actions",
+    "high_id": "elephant",
+    "low_id": "mouse",
+    "description": "大象三星：老鼠每4次正常普攻命中后，大象获得自身最大生命12%的护盾，持续4秒（冷却6秒）。\n老鼠三星：大象完成主技能后，老鼠攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "老鼠每4次正常普攻命中后，大象获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "low_description": "大象完成主技能后，老鼠攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "elephant",
+        "target_id": "mouse",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "mouse",
+        "target_id": "elephant",
+        "event": "original_hit",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      }
+    ]
+  },
+  {
+    "id": "red_crowned_crane_turtle",
+    "name": "龟鹤延年",
+    "required_ids": [
+      "red_crowned_crane",
+      "turtle"
+    ],
+    "beneficiary_ids": [
+      "red_crowned_crane",
+      "turtle"
+    ],
+    "effect": "partner_actions",
+    "high_id": "red_crowned_crane",
+    "low_id": "turtle",
+    "description": "丹顶鹤三星：乌龟在场时每8秒，丹顶鹤治疗效果提高20%，持续4秒（冷却6秒）。\n乌龟三星：丹顶鹤实际恢复友军生命后，乌龟获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "high_description": "乌龟在场时每8秒，丹顶鹤治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "丹顶鹤实际恢复友军生命后，乌龟获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "red_crowned_crane",
+        "target_id": "turtle",
+        "event": "effective_heal",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "turtle",
+        "target_id": "red_crowned_crane",
+        "event": "periodic",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      }
+    ]
+  },
+  {
+    "id": "macaque_pig",
+    "name": "西游同游",
+    "required_ids": [
+      "macaque",
+      "pig"
+    ],
+    "beneficiary_ids": [
+      "macaque",
+      "pig"
+    ],
+    "effect": "partner_actions",
+    "high_id": "macaque",
+    "low_id": "pig",
+    "description": "猕猴三星：小猪在场时每8秒，猕猴攻击速度提高20%，持续4秒（冷却6秒）。\n小猪三星：猕猴在场时每8秒，小猪获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "high_description": "小猪在场时每8秒，猕猴攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "猕猴在场时每8秒，小猪获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "macaque",
+        "target_id": "pig",
+        "event": "periodic",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      },
+      {
+        "source_id": "pig",
+        "target_id": "macaque",
+        "event": "periodic",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      }
+    ]
+  },
+  {
+    "id": "cow_manatee",
+    "name": "陆海双牛",
+    "required_ids": [
+      "cow",
+      "manatee"
+    ],
+    "beneficiary_ids": [
+      "cow",
+      "manatee"
+    ],
+    "effect": "partner_actions",
+    "high_id": "cow",
+    "low_id": "manatee",
+    "description": "奶牛三星：海牛实际恢复友军生命后，奶牛治疗效果提高20%，持续4秒（冷却6秒）。\n海牛三星：奶牛实际恢复友军生命后，海牛治疗效果提高20%，持续4秒（冷却6秒）。",
+    "high_description": "海牛实际恢复友军生命后，奶牛治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "奶牛实际恢复友军生命后，海牛治疗效果提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "cow",
+        "target_id": "manatee",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "manatee",
+        "target_id": "cow",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "rabbit_deer",
+    "name": "林间疗愈",
+    "required_ids": [
+      "rabbit",
+      "deer"
+    ],
+    "beneficiary_ids": [
+      "rabbit",
+      "deer"
+    ],
+    "effect": "partner_actions",
+    "high_id": "rabbit",
+    "low_id": "deer",
+    "description": "白兔三星：梅花鹿实际恢复友军生命后，白兔治疗效果提高20%，持续4秒（冷却6秒）。\n梅花鹿三星：白兔实际恢复友军生命后，梅花鹿治疗效果提高20%，持续4秒（冷却6秒）。",
+    "high_description": "梅花鹿实际恢复友军生命后，白兔治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "白兔实际恢复友军生命后，梅花鹿治疗效果提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "rabbit",
+        "target_id": "deer",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "deer",
+        "target_id": "rabbit",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "zebra_ostrich",
+    "name": "草原长跑",
+    "required_ids": [
+      "zebra",
+      "ostrich"
+    ],
+    "beneficiary_ids": [
+      "zebra",
+      "ostrich"
+    ],
+    "effect": "partner_actions",
+    "high_id": "zebra",
+    "low_id": "ostrich",
+    "description": "斑马三星：鸵鸟每4次正常普攻命中后，斑马攻击速度提高20%，持续4秒（冷却6秒）。\n鸵鸟三星：斑马每4次正常普攻命中后，鸵鸟攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "鸵鸟每4次正常普攻命中后，斑马攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "斑马每4次正常普攻命中后，鸵鸟攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "zebra",
+        "target_id": "ostrich",
+        "event": "original_hit",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      },
+      {
+        "source_id": "ostrich",
+        "target_id": "zebra",
+        "event": "original_hit",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      }
+    ]
+  },
+  {
+    "id": "arctic_fox_seal",
+    "name": "冰原相伴",
+    "required_ids": [
+      "arctic_fox",
+      "seal"
+    ],
+    "beneficiary_ids": [
+      "arctic_fox",
+      "seal"
+    ],
+    "effect": "partner_actions",
+    "high_id": "arctic_fox",
+    "low_id": "seal",
+    "description": "北极狐三星：海豹完成主技能后，北极狐法强提高20%，持续4秒（冷却6秒）。\n海豹三星：北极狐完成主技能后，海豹法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "海豹完成主技能后，北极狐法强提高20%，持续4秒（冷却6秒）。",
+    "low_description": "北极狐完成主技能后，海豹法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "arctic_fox",
+        "target_id": "seal",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "seal",
+        "target_id": "arctic_fox",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "sheep_alpaca",
+    "name": "绒毛守护",
+    "required_ids": [
+      "sheep",
+      "alpaca"
+    ],
+    "beneficiary_ids": [
+      "sheep",
+      "alpaca"
+    ],
+    "effect": "partner_actions",
+    "high_id": "sheep",
+    "low_id": "alpaca",
+    "description": "绵羊三星：羊驼在场时每8秒，绵羊获得自身最大生命12%的护盾，持续4秒（冷却6秒）。\n羊驼三星：绵羊在场时每8秒，羊驼法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "羊驼在场时每8秒，绵羊获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "low_description": "绵羊在场时每8秒，羊驼法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "sheep",
+        "target_id": "alpaca",
+        "event": "periodic",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      },
+      {
+        "source_id": "alpaca",
+        "target_id": "sheep",
+        "event": "periodic",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      }
+    ]
+  },
+  {
+    "id": "ragdoll_chinchilla",
+    "name": "毛绒陪伴",
+    "required_ids": [
+      "ragdoll",
+      "chinchilla"
+    ],
+    "beneficiary_ids": [
+      "ragdoll",
+      "chinchilla"
+    ],
+    "effect": "partner_actions",
+    "high_id": "ragdoll",
+    "low_id": "chinchilla",
+    "description": "布偶猫三星：龙猫每4次正常普攻命中后，布偶猫治疗效果提高20%，持续4秒（冷却6秒）。\n龙猫三星：布偶猫实际恢复友军生命后，龙猫获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "high_description": "龙猫每4次正常普攻命中后，布偶猫治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "布偶猫实际恢复友军生命后，龙猫获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "ragdoll",
+        "target_id": "chinchilla",
+        "event": "effective_heal",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "chinchilla",
+        "target_id": "ragdoll",
+        "event": "original_hit",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      }
+    ]
+  },
+  {
+    "id": "raccoon_crab",
+    "name": "巧手双钳",
+    "required_ids": [
+      "raccoon",
+      "crab"
+    ],
+    "beneficiary_ids": [
+      "raccoon",
+      "crab"
+    ],
+    "effect": "partner_actions",
+    "high_id": "raccoon",
+    "low_id": "crab",
+    "description": "浣熊三星：螃蟹完成主技能后，浣熊攻击速度提高20%，持续4秒（冷却6秒）。\n螃蟹三星：浣熊完成主技能后，螃蟹攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "螃蟹完成主技能后，浣熊攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "浣熊完成主技能后，螃蟹攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "raccoon",
+        "target_id": "crab",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "crab",
+        "target_id": "raccoon",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "beaver_otter",
+    "name": "河岸工坊",
+    "required_ids": [
+      "beaver",
+      "otter"
+    ],
+    "beneficiary_ids": [
+      "beaver",
+      "otter"
+    ],
+    "effect": "partner_actions",
+    "high_id": "beaver",
+    "low_id": "otter",
+    "description": "河狸三星：海獭每4次正常普攻命中后，河狸获得自身最大生命12%的护盾，持续4秒（冷却6秒）。\n海獭三星：河狸完成主技能后，海獭攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "海獭每4次正常普攻命中后，河狸获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "low_description": "河狸完成主技能后，海獭攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "beaver",
+        "target_id": "otter",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "otter",
+        "target_id": "beaver",
+        "event": "original_hit",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "every": 4
+      }
+    ]
+  },
+  {
+    "id": "frog_duck",
+    "name": "池塘合唱",
+    "required_ids": [
+      "frog",
+      "duck"
+    ],
+    "beneficiary_ids": [
+      "frog",
+      "duck"
+    ],
+    "effect": "partner_actions",
+    "high_id": "frog",
+    "low_id": "duck",
+    "description": "青蛙三星：小黄鸭完成主技能后，青蛙法强提高20%，持续4秒（冷却6秒）。\n小黄鸭三星：青蛙完成主技能后，小黄鸭法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "小黄鸭完成主技能后，青蛙法强提高20%，持续4秒（冷却6秒）。",
+    "low_description": "青蛙完成主技能后，小黄鸭法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "frog",
+        "target_id": "duck",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "duck",
+        "target_id": "frog",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "parrot_gorilla",
+    "name": "丛林回声",
+    "required_ids": [
+      "parrot",
+      "gorilla"
+    ],
+    "beneficiary_ids": [
+      "parrot",
+      "gorilla"
+    ],
+    "effect": "partner_actions",
+    "high_id": "parrot",
+    "low_id": "gorilla",
+    "description": "鹦鹉三星：大猩猩完成主技能后，鹦鹉攻击速度提高20%，持续4秒（冷却6秒）。\n大猩猩三星：鹦鹉完成主技能后，大猩猩攻击速度提高20%，持续4秒（冷却6秒）。",
+    "high_description": "大猩猩完成主技能后，鹦鹉攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "鹦鹉完成主技能后，大猩猩攻击速度提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "parrot",
+        "target_id": "gorilla",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "gorilla",
+        "target_id": "parrot",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "panda_golden_monkey",
+    "name": "山林国宝",
+    "required_ids": [
+      "panda",
+      "golden_monkey"
+    ],
+    "beneficiary_ids": [
+      "panda",
+      "golden_monkey"
+    ],
+    "effect": "partner_actions",
+    "high_id": "panda",
+    "low_id": "golden_monkey",
+    "description": "熊猫三星：金丝猴在场时每8秒，熊猫获得自身最大生命12%的护盾，持续4秒（冷却6秒）。\n金丝猴三星：熊猫在场时每8秒，金丝猴法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "金丝猴在场时每8秒，熊猫获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "low_description": "熊猫在场时每8秒，金丝猴法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "panda",
+        "target_id": "golden_monkey",
+        "event": "periodic",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      },
+      {
+        "source_id": "golden_monkey",
+        "target_id": "panda",
+        "event": "periodic",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      }
+    ]
+  },
+  {
+    "id": "kangaroo_lop_rabbit",
+    "name": "长耳接力",
+    "required_ids": [
+      "kangaroo",
+      "lop_rabbit"
+    ],
+    "beneficiary_ids": [
+      "kangaroo",
+      "lop_rabbit"
+    ],
+    "effect": "partner_actions",
+    "high_id": "kangaroo",
+    "low_id": "lop_rabbit",
+    "description": "袋鼠三星：垂耳兔实际恢复友军生命后，袋鼠治疗效果提高20%，持续4秒（冷却6秒）。\n垂耳兔三星：袋鼠实际恢复友军生命后，垂耳兔治疗效果提高20%，持续4秒（冷却6秒）。",
+    "high_description": "垂耳兔实际恢复友军生命后，袋鼠治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "袋鼠实际恢复友军生命后，垂耳兔治疗效果提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "kangaroo",
+        "target_id": "lop_rabbit",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "lop_rabbit",
+        "target_id": "kangaroo",
+        "event": "effective_heal",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "black_cat_owl",
+    "name": "夜行守望",
+    "required_ids": [
+      "black_cat",
+      "owl"
+    ],
+    "beneficiary_ids": [
+      "black_cat",
+      "owl"
+    ],
+    "effect": "partner_actions",
+    "high_id": "black_cat",
+    "low_id": "owl",
+    "description": "黑猫三星：猫头鹰完成主技能后，黑猫攻击速度提高20%，持续4秒（冷却6秒）。\n猫头鹰三星：黑猫完成主技能后，猫头鹰法强提高20%，持续4秒（冷却6秒）。",
+    "high_description": "猫头鹰完成主技能后，黑猫攻击速度提高20%，持续4秒（冷却6秒）。",
+    "low_description": "黑猫完成主技能后，猫头鹰法强提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "black_cat",
+        "target_id": "owl",
+        "event": "skill_complete",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "owl",
+        "target_id": "black_cat",
+        "event": "skill_complete",
+        "effect": "haste",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  },
+  {
+    "id": "capybara_sloth",
+    "name": "松弛搭档",
+    "required_ids": [
+      "capybara",
+      "sloth"
+    ],
+    "beneficiary_ids": [
+      "capybara",
+      "sloth"
+    ],
+    "effect": "partner_actions",
+    "high_id": "capybara",
+    "low_id": "sloth",
+    "description": "水豚三星：树懒在场时每8秒，水豚治疗效果提高20%，持续4秒（冷却6秒）。\n树懒三星：水豚实际恢复友军生命后，树懒获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "high_description": "树懒在场时每8秒，水豚治疗效果提高20%，持续4秒（冷却6秒）。",
+    "low_description": "水豚实际恢复友军生命后，树懒获得自身最大生命12%的护盾，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "capybara",
+        "target_id": "sloth",
+        "event": "effective_heal",
+        "effect": "shield",
+        "amounts": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "sloth",
+        "target_id": "capybara",
+        "event": "periodic",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6,
+        "interval": 8
+      }
+    ]
+  },
+  {
+    "id": "blue_whale_dolphin",
+    "name": "鲸歌共鸣",
+    "required_ids": [
+      "blue_whale",
+      "dolphin"
+    ],
+    "beneficiary_ids": [
+      "blue_whale",
+      "dolphin"
+    ],
+    "effect": "partner_actions",
+    "high_id": "blue_whale",
+    "low_id": "dolphin",
+    "description": "蓝鲸三星：海豚实际恢复友军生命后，蓝鲸法强提高20%，持续4秒（冷却6秒）。\n海豚三星：蓝鲸完成主技能后，海豚治疗效果提高20%，持续4秒（冷却6秒）。",
+    "high_description": "海豚实际恢复友军生命后，蓝鲸法强提高20%，持续4秒（冷却6秒）。",
+    "low_description": "蓝鲸完成主技能后，海豚治疗效果提高20%，持续4秒（冷却6秒）。",
+    "cooldown": 6,
+    "actions": [
+      {
+        "source_id": "blue_whale",
+        "target_id": "dolphin",
+        "event": "skill_complete",
+        "effect": "heal_bonus",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      },
+      {
+        "source_id": "dolphin",
+        "target_id": "blue_whale",
+        "event": "effective_heal",
+        "effect": "power",
+        "amounts": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "duration": 4,
+        "cooldown": 6
+      }
+    ]
+  }
+]

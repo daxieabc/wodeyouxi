@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/mummy_arrow.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+name = "木乃伊弓手"
+unit_id = "mummy_archer"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/mummy_archer/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/mummy_archer/tier1_frames.tres"
+team = 1
+max_health = Array[int]([49, 81, 130])
+attack_damage = Array[int]([9, 15, 24])
+attack_speed = 0.8
+armor = 4
+magic_resist = 10
+attack_range = 4
+ranged_attack = ExtResource("4")
+sprite_content_extent = 110.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+body_size = 1
+
+metadata/enemy_balance_v2 = true

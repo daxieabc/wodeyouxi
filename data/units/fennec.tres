@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_magic.tscn" id="projectile"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "耳廓狐"
+unit_id = "fennec"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/fennec/portrait.tres"
+sprite_frames_path = "res://assets/animals/fennec/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/fennec/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/fennec/tier3_frames.tres"
+body_size = 0
+max_health = Array[int]([37, 67, 117])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 1.05
+attack_range = 3
+armor = 2
+magic_resist = 6
+ability_power = 100
+max_mana = 60
+starting_mana = 0
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 72.0
+tier2_content_extent = 72.0
+tier3_content_extent = 73.0
+sprite_anchor = Vector2(0.5, 0.8541666666666666)
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.054, 0.09, 0.153])
+
+magic_skill_ratio = Array[float]([0.06, 0.1, 0.17])

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[resource]
+script = ExtResource("1")
+name = "游走菌团"
+unit_id = "sporeling"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/sporeling/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/sporeling/tier1_frames.tres"
+max_health = Array[int]([30, 50, 80])
+attack_damage = Array[int]([6, 10, 15])
+attack_speed = 0.85
+armor = 3
+magic_resist = 5
+attack_range = 1
+body_size = 0
+sprite_content_extent = 95.0
+sprite_anchor = Vector2(0.5, 0.85)
+
+metadata/enemy_balance_v2 = true

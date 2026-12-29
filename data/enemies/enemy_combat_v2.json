@@ -1,0 +1,2568 @@
+{
+  "zombie": {
+    "name": "普通僵尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.08,
+          "interval": 8.4,
+          "warning": 1,
+          "target": "self"
+        }
+      ]
+    },
+    "description": "疗愈：自身受伤时回复8%最大生命。冷却8.4秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "普通攻击：靠近动物后挥击，造成攻击力对应的伤害。没有主动技能。\n当前没有额外主动或反制技能。"
+  },
+  "zombie_spitter": {
+    "name": "喷吐僵尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.2,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 4
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低20%，持续4秒，可净化。冷却8.4秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "普通攻击：向目标喷出弹丸，弹丸命中后造成攻击力对应的伤害。没有主动技能。\n当前没有额外主动或反制技能。"
+  },
+  "moss_zombie": {
+    "name": "苔皮尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.1,
+          "interval": 8.4,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多1名友军提供10%最大生命的护盾，持续5秒。冷却8.4秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "近身挥爪；没有回血或再生技能。\n当前没有额外主动或反制技能。"
+  },
+  "fungal_zombie": {
+    "name": "菌囊尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "封印"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "seal",
+          "power": 1.5,
+          "interval": 8.4,
+          "warning": 1.0,
+          "duration": 1.5
+        }
+      ]
+    },
+    "description": "封印：使最高星动物停止行动1.5秒，同星优先高费。冷却8.4秒。",
+    "counterplay": "净化或控制施法者，避免只依赖单一输出核心。",
+    "approved_design": "封印：开战5秒后锁定最高星动物，同星优先高费用；预警1秒后停止其行动1.5秒。每12秒一次，未设次数上限。",
+    "damage_multiplier": 1.0
+  },
+  "claw_zombie": {
+    "name": "枯爪尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.15,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 3
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低15%，持续3秒，可净化。冷却8.4秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近身连续挥爪；没有突进或额外流血。\n当前没有额外主动或反制技能。"
+  },
+  "grave_digger": {
+    "name": "掘墓尸",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "回魂"
+    ],
+    "rules": {
+      "revive": 0.35,
+      "soul_cooldown": 8.4
+    },
+    "description": "回魂：将1名阵亡非首领友军唤回为幽体，保留35%生命、50%攻击，仅普攻，存活14秒；不可再复活。冷却8.4秒。",
+    "counterplay": "优先击杀回魂者，保留后续输出。",
+    "approved_design": "回魂：施法者存活且未被沉默时，将1名刚阵亡的非首领敌军唤回为幽体，保留35%最大生命和50%攻击。每场1次，幽体存活14秒，无装备、技能、被动和掉落，不可再复活。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_raider": {
+    "name": "哥布林斥候",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.15,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 3
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低15%，持续3秒，可净化。冷却8.4秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近战快速刺击；攻击节奏快，但生命和护甲较低。常规遭遇没有额外主动或反制技能。\n已确认房间机制，尚未实装：林王房间的两名斥候受通缉令指挥，经正常移动追击指定动物；通缉结束、目标或国王死亡时恢复正常索敌。此为国王的指挥效果，不新增斥候种类。\n已确认第一幕精英房「轮番强攻」：两名斥候接受哥布林督军的近战号令，进行一轮快速连击；仍按正常规则索敌，不获得林王通缉效果。强化数值待定，详见督军行。"
+  },
+  "goblin_slinger": {
+    "name": "哥布林投石手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.15,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 3
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低15%，持续3秒，可净化。冷却8.4秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "在三格射程内用投石索发射石块，造成物理普攻伤害；常规遭遇没有额外主动或反制技能。\n已确认第一幕精英房：在「树皮壁垒」中仅沿用普通攻击；在「轮番强攻」中，两名投石手接受督军的远程号令，准备一轮齐射，仍按正常规则索敌。号令数值待定，详见督军行。"
+  },
+  "goblin_shaman": {
+    "name": "哥布林萨满",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.18,
+          "interval": 7,
+          "warning": 1
+        }
+      ]
+    },
+    "description": "疗愈：为生命比例最低的受伤友军回复18%最大生命，可选自己。冷却7秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "已确认归类调整，尚未同步游戏：原法力治疗统一归入基础机制「疗愈」，仅触发方式不同，不再作为独立机制。\n保留现行触发与数值快照：法力满40时施法，0.27秒后为320像素（约5格）内生命比例最低的受伤友军回复其18%最大生命，可选自己；整次施法0.45秒。初始法力20，普攻每次回10法力。"
+  },
+  "goblin_spearman": {
+    "name": "哥布林长矛手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.2,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 4
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低20%，持续4秒，可净化。冷却8.4秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "goblin_archer": {
+    "name": "哥布林猎弓手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 0.7,
+          "interval": 9.1,
+          "warning": 1,
+          "radius": 40
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成70%攻击的魔法伤害，不追踪移动。冷却9.1秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "五格射程的远程射手；生命较低，适合优先突入后排击倒。\n当前没有额外主动或反制技能。"
+  },
+  "goblin_bomber": {
+    "name": "哥布林投弹手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成120%攻击的魔法伤害，不追踪移动。冷却7秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "轰击：开战5秒后预警1秒，此后每10秒一次，每场最多3次。标记最近动物当时的位置，预警结束后对半径64像素（1格）内的动物造成120%攻击力的魔法伤害；走出标记可躲避。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_drummer": {
+    "name": "哥布林战鼓手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "分组号令"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 1.0,
+          "recipients": 2
+        }
+      ]
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。",
+    "counterplay": "优先击杀或控制发令者。",
+    "approved_design": "已确认基础机制替换，尚未实装；连击、齐射、发令与间隔等数值待定。原通用攻速战鼓改为分组号令，保留本敌人现有普攻。\n分组号令：按固定顺序向己方其他存活近战单位、远程单位分组发令。近战组进行一轮快速连击，远程组准备一轮齐射；两组错开发动，沿用正常索敌，不指定追杀目标。发令可被控制打断，打断则取消本轮；施法者死亡后停止发令，已发出的攻击正常结算。缺失组别不把号令转给另一组，不召回阵亡成员；同类号令不叠加，作用人数与间隔等数值待定。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_trapper": {
+    "name": "哥布林捕兽手",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_herbalist": {
+    "name": "哥布林巫医",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.18,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "疗愈：为生命比例最低的受伤友军回复18%最大生命，可选自己。冷却7秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "常规遭遇沿用现行疗愈：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的1名友军回复其18%最大生命，可选自己。\n已确认林王房间规则，尚未实装，数值待定：治疗对象固定为林地哥布林王，不治疗自身、斥候或其他单位；国王满血时不转移治疗，国王死亡后停止治疗，不复活国王。其他遭遇中的治疗规则不变。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_shieldbearer": {
+    "name": "哥布林盾兵",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多2名友军提供20%最大生命的护盾，持续5秒。冷却7秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "护盾：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的最多2名友军提供其20%最大生命的护盾，持续5秒。预警时锁定目标，不替换阵亡目标。",
+    "damage_multiplier": 1.0
+  },
+  "rootling": {
+    "name": "枯根行者",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低30%，持续5秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "破甲：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物护甲降低30%，持续5秒。",
+    "damage_multiplier": 1.0
+  },
+  "mushroom_spitter": {
+    "name": "毒伞喷吐者",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "briar_crawler": {
+    "name": "荆棘爬行者",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.12,
+      "reflect_cap": 10
+    },
+    "description": "反伤：返还12%实际生命伤害，单次最多10点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "sporeling": {
+    "name": "游走菌团",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "余爆"
+    ],
+    "rules": {
+      "death_burst": 1.5
+    },
+    "description": "余爆：阵亡1秒后爆炸，对附近动物造成150%攻击的魔法伤害。",
+    "counterplay": "远程击杀、分散站位。",
+    "approved_design": "余爆：自身死亡时预警1秒，对死亡位置半径72像素（约1.13格）内的动物造成150%攻击力的魔法伤害。"
+  },
+  "thorn_vine": {
+    "name": "绞杀藤妖",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "rotten_stump": {
+    "name": "腐朽树桩",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多2名友军提供20%最大生命的护盾，持续5秒。冷却7秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "护盾：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的最多2名友军提供其20%最大生命的护盾，持续5秒。预警时锁定目标，不替换阵亡目标。",
+    "damage_multiplier": 1.0
+  },
+  "bog_slime": {
+    "name": "泥沼黏怪",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "venom_slime": {
+    "name": "毒液黏怪",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "forest_wisp": {
+    "name": "迷林妖火",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "marsh_leech": {
+    "name": "沼泽巨蛭",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "thorn_mantis": {
+    "name": "荆刀螳怪",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低30%，持续5秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "破甲：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物护甲降低30%，持续5秒。",
+    "damage_multiplier": 1.0
+  },
+  "rot_beetle": {
+    "name": "腐壳甲虫",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "反伤：向伤害来源返还实际生命损失的18%，每次最多18点真实伤害；最低1点，不反射反伤。"
+  },
+  "web_spider": {
+    "name": "缠丝蛛",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "fallen_lumberjack": {
+    "name": "迷失伐木工",
+    "chapter": 0,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 0.85,
+          "interval": 9.1,
+          "warning": 1,
+          "radius": 48
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成85%攻击的魔法伤害，不追踪移动。冷却9.1秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "生命与护甲较高，攻击缓慢但单次伤害较高。\n当前没有额外主动或反制技能。"
+  },
+  "zombie_brute": {
+    "name": "重装僵尸",
+    "chapter": 0,
+    "role": "精英",
+    "mechanisms": [
+      "轰击",
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1.35,
+          "interval": 8.4,
+          "warning": 1,
+          "radius": 72
+        },
+        {
+          "kind": "ward",
+          "power": 0.16,
+          "interval": 9.8,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成135%攻击的魔法伤害，不追踪移动。冷却8.4秒。\n护盾：为生命比例最低的最多1名友军提供16%最大生命的护盾，持续5秒。冷却9.8秒。",
+    "counterplay": "分散站位，避免前后排聚集；集火打破护盾，避免分散伤害。",
+    "approved_design": "已确认方案，尚未实装；伤害、范围、预警与技能间隔等数值待定。\n第一幕精英房「重锤拦路」：重装僵尸×1、枯爪尸×2。重装居中，枯爪分列两侧，阵容不变。\n轰击：采用通用基础机制，锁定最近动物当时所在位置，预警后对该位置周围圆形范围造成魔法伤害。视觉表现为举锤和落锤；不再单列蓄力重砸，也不额外加入正面方向锁定、特殊收招窗口等规则。\n枯爪尸保留普通快速近战。玩家通过战前部署、承伤与护盾应对，预警帮助理解技能，不要求战斗中手动移动。",
+    "damage_multiplier": 1.0
+  },
+  "bark_guard": {
+    "name": "腐木盾尸",
+    "chapter": 0,
+    "role": "精英",
+    "mechanisms": [
+      "反伤",
+      "护盾"
+    ],
+    "rules": {
+      "reflect": 0.15,
+      "reflect_cap": 14,
+      "ranged_reflect_multiplier": 0.5,
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.16,
+          "interval": 9.8,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "反伤：返还15%实际生命伤害，单次最多14点；护盾吸收不触发。远程反伤为近战的50%。\n护盾：为生命比例最低的最多1名友军提供16%最大生命的护盾，持续5秒。冷却9.8秒。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力；集火打破护盾，避免分散伤害。",
+    "approved_design": "已确认方案，尚未实装；基础数值待定。\n树皮反伤：受到伤害并实际损失生命时，向伤害来源返还真实伤害。近战攻击者承受完整反伤，远程攻击者承受近战反伤的50%；均有单次上限，不反射反伤。按伤害来源单位的近战／远程类型判定，远程单位贴身攻击仍按远程处理。该机制统一用于腐木盾尸；护驾效果由骸骨君王提供。\n第一幕精英房「树皮壁垒」：腐木盾尸×2、哥布林投石手×2。盾尸并排在前，投石手分散在后，以稳定远程攻击施压；不额外加入治疗者或封印敌人。本房没有骸骨君王的护驾效果。远程输出承受较少反伤，近战可依靠护盾、治疗和承伤能力接战。"
+  },
+  "thorn_zombie": {
+    "name": "棘背尸",
+    "chapter": 0,
+    "role": "精英",
+    "mechanisms": [
+      "拉取",
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "pull",
+          "power": 0.8,
+          "interval": 8.4,
+          "warning": 1,
+          "range": 320,
+          "radius": 18
+        },
+        {
+          "kind": "sunder",
+          "power": 0.2,
+          "interval": 9.1,
+          "warning": 1,
+          "duration": 4
+        }
+      ]
+    },
+    "description": "拉取：近身无动物时钩中前方第一只动物并拉近，造成80%攻击的物理伤害；前排可挡钩。冷却8.4秒。\n破甲：最近动物护甲降低20%，持续4秒，可净化。冷却9.1秒。",
+    "counterplay": "用耐打前排承接钩索，保护后排；净化、护盾或轮换承伤目标。",
+    "approved_design": "已确认方案，尚未实装；伤害、射程、预警、牵引与技能间隔等数值待定。倒钩牵引统一归入新增基础机制「拉取」，原倒钩行为保留，使用近战普攻。\n第一幕精英房「倒钩猎场」：棘背尸×1、枯爪尸×2。枯爪尸保留普通攻击与正常索敌。\n拉取：近身没有动物时，周期性选择远处动物，抬起背棘并显示瞄准线；预警后沿锁定方向射出倒钩，命中路径上的第一只动物，前排可以挡钩。目标受到伤害并被拉向棘背尸附近合法空位，落地后立即正常行动；无合法落点时不强制挤占棋子。\n近身已有动物时停止拉取，改为普通近战，避免连续拖拽。战前用坦克挡在核心后排与棘背尸之间，或让副战士承担可能被钩的位置，全程自动接战。",
+    "damage_multiplier": 1.0
+  },
+  "goblin_warlord": {
+    "name": "哥布林督军",
+    "chapter": 0,
+    "role": "精英",
+    "mechanisms": [
+      "分组号令",
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0,
+          "interval": 7,
+          "warning": 1,
+          "recipients": 2
+        },
+        {
+          "kind": "ward",
+          "power": 0.14,
+          "interval": 9.1,
+          "warning": 1,
+          "recipients": 2,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。\n护盾：为生命比例最低的最多2名友军提供14%最大生命的护盾，持续5秒。冷却9.1秒。",
+    "counterplay": "优先击杀或控制发令者；集火打破护盾，避免分散伤害。",
+    "approved_design": "已确认方案，尚未实装；连击、齐射、发令与轮次间隔等数值待定。原轮番号令统一命名为基础机制「分组号令」，并替换原基础战鼓。\n第一幕精英房「轮番强攻」：哥布林督军×1、哥布林斥候×2、哥布林投石手×2。斥候在前，督军居中，投石手在后，阵容不变。\n分组号令：按固定顺序向己方其他存活近战单位、远程单位分组发令。近战组进行一轮快速连击，远程组准备一轮齐射；两组错开发动，沿用正常索敌，不指定追杀目标。发令可被控制打断，打断则取消本轮；施法者死亡后停止发令，已发出的攻击正常结算。缺失组别不把号令转给另一组，不召回阵亡成员；同类号令不叠加，作用人数与间隔等数值待定。\n本房近战组为两名斥候、远程组为两名投石手；击倒某组随从可消除对应攻击高峰，控制督军可打断号令。",
+    "damage_multiplier": 1.0
+  },
+  "ancient_treant": {
+    "name": "枯林守卫",
+    "chapter": 0,
+    "role": "精英",
+    "mechanisms": [
+      "疗愈",
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.15,
+          "interval": 9.1,
+          "warning": 1,
+          "target": "self"
+        },
+        {
+          "kind": "slow",
+          "power": 0.2,
+          "interval": 9.1,
+          "warning": 1,
+          "duration": 4
+        }
+      ]
+    },
+    "description": "疗愈：自身受伤时回复15%最大生命。冷却9.1秒。\n迟缓：最近动物攻速降低20%，持续4秒，可净化。冷却9.1秒。",
+    "counterplay": "集中火力、重伤或打断治疗；净化或配置多个输出核心。",
+    "approved_design": "已确认方案，尚未实装；治疗量、预警与技能间隔等数值待定。\n第一幕精英房「枯根复苏」：枯林守卫×1、枯根行者×2。守卫在前，行者分散在后，阵容不变。房间机制组合为疗愈＋破甲。\n疗愈：采用通用基础机制，周期性施法恢复生命，目标固定为自己，不治疗随从；自身满血时不转给其他单位。扎根、树心发光仅用作治疗表现，不单列扎根复苏技能机制。\n移除持续引导恢复、累计伤害打断阈值与树根失衡规则。枯根行者保留基础破甲，玩家依靠输出、承伤或减疗等现有机制应对。",
+    "damage_multiplier": 1.0
+  },
+  "skull_boss": {
+    "name": "骸骨君王",
+    "chapter": 0,
+    "role": "首领",
+    "mechanisms": [
+      "白骨王权",
+      "王杖重击"
+    ],
+    "rules": {
+      "boss": "skull_boss"
+    },
+    "description": "已实装机制：\n房间阵容：骸骨君王×1、腐木盾尸×2。盾尸分列前方两侧，保留树皮反伤；远程反伤为近战的50%。\n白骨王权：每名指定盾尸存活时，为君王提供一层减伤。盾尸阵亡后，对应保护立即消失。两名盾尸全部阵亡，触发一次王冠破碎：君王短暂停止行动，随后进入孤王状态，缩短重击间隔。\n王杖重击：周期性锁定最近动物当时所在位置，预警后造成中心较重、外圈较轻的物理伤害；同一动物每次只承受一档伤害。替换原骨刺爆发。\n自动战斗：玩家通过战前阵容和站位应对；预警用于读懂技能，数值按正常会命中来平衡。",
+    "approved_design": "已确认方案，尚未实装；数值待定。\n房间阵容：骸骨君王×1、腐木盾尸×2。盾尸分列前方两侧，保留树皮反伤；远程反伤为近战的50%。\n白骨王权：每名指定盾尸存活时，为君王提供一层减伤。盾尸阵亡后，对应保护立即消失。两名盾尸全部阵亡，触发一次王冠破碎：君王短暂停止行动，随后进入孤王状态，缩短重击间隔。\n王杖重击：周期性锁定最近动物当时所在位置，预警后造成中心较重、外圈较轻的物理伤害；同一动物每次只承受一档伤害。替换原骨刺爆发。\n自动战斗：玩家通过战前阵容和站位应对；预警用于读懂技能，数值按正常会命中来平衡。",
+    "boss_params": {
+      "interval": 7.7,
+      "warning": 1.2,
+      "inner_radius": 48.0,
+      "radius": 100.0,
+      "inner_power": 1.55,
+      "outer_power": 0.85,
+      "guard_reduction": 0.12,
+      "crown_break": 2.0,
+      "alone_interval": 5.6
+    },
+    "damage_multiplier": 1.0
+  },
+  "briar_matriarch": {
+    "name": "荆冠母株",
+    "chapter": 0,
+    "role": "首领",
+    "mechanisms": [
+      "荆棘花圃",
+      "孢子盛放"
+    ],
+    "rules": {
+      "boss": "briar_matriarch"
+    },
+    "description": "已实装机制：\n房间阵容：仅荆冠母株，无普通随从。开局预置若干未成熟花苞，备战时可见，自开战后开始成长。\n荆棘花圃：在敌方前沿、可正常接战的位置培育花苞。花苞固定原地、可被动物自动攻击，生长期间不普攻；落点被占用时延后生成。上一批花苞全部消失后，才开始下一轮。\n孢子盛放：成熟前被击破的花苞枯萎，不产生爆发；成功成熟的花苞向全队释放一轮孢子伤害后枯萎。母株死亡时，所有花苞立即枯萎并停止生长与爆发。\n花苞属于临时技能产物，不增加敌人图鉴条目，不提供金币或装备。玩家靠战前部署、自动清场、速杀或持续作战应对；预警仅帮助理解技能。替换原骨刺爆发、轰击与反伤。",
+    "approved_design": "已确认方案，尚未实装；数值与花苞数量待定。\n房间阵容：仅荆冠母株，无普通随从。开局预置若干未成熟花苞，备战时可见，自开战后开始成长。\n荆棘花圃：在敌方前沿、可正常接战的位置培育花苞。花苞固定原地、可被动物自动攻击，生长期间不普攻；落点被占用时延后生成。上一批花苞全部消失后，才开始下一轮。\n孢子盛放：成熟前被击破的花苞枯萎，不产生爆发；成功成熟的花苞向全队释放一轮孢子伤害后枯萎。母株死亡时，所有花苞立即枯萎并停止生长与爆发。\n花苞属于临时技能产物，不增加敌人图鉴条目，不提供金币或装备。玩家靠战前部署、自动清场、速杀或持续作战应对；预警仅帮助理解技能。替换原骨刺爆发、轰击与反伤。",
+    "boss_params": {
+      "interval": 5.6,
+      "buds": 2,
+      "bud_health": 120,
+      "mature": 10.0,
+      "spore_power": 0.7
+    },
+    "damage_multiplier": 1.0
+  },
+  "goblin_king": {
+    "name": "林地哥布林王",
+    "chapter": 0,
+    "role": "首领",
+    "mechanisms": [
+      "通缉令",
+      "胆小的大王"
+    ],
+    "rules": {
+      "boss": "goblin_king"
+    },
+    "description": "已实装机制：\n房间阵容：林地哥布林王、两名斥候、一名巫医。仅本房强化随从生命；巫医仅治疗国王，国王阵亡后停止治疗。\n通缉令：标记累计伤害最高的存活动物，斥候沿正常路线追击，结束后恢复正常索敌；斥候全灭后不再发动。通缉冷却在后撤和喘息期间照常计时，恢复闲置后才发令。\n胆小的大王：近身触发，在敌方区域内沿合法路线边后撤边远程普攻。仅后撤期间免疫控制，仍正常受伤；结束后停攻喘息2秒，立即解除免控。后撤沿用冷却且不限制次数，无可用位置则继续战斗。",
+    "approved_design": "已确认方案，尚未实装；技能伤害、治疗、持续时间、间隔与后撤次数等数值待定。\n房间阵容：林地哥布林王×1、哥布林斥候×2、哥布林巫医×1，移除原盾兵。巫医仅治疗国王，不治疗自身或斥候；国王死亡后停止治疗。\n通缉令：开战后周期性标记本场累计造成伤害最多的存活动物，斥候放弃原目标，经正常移动追击。每轮目标固定；通缉结束、目标或国王死亡后恢复正常索敌。斥候全部死亡后不再发动，不补充斥候。\n胆小的大王：动物近身时停止攻击，在敌方区域内沿可通行路线后撤到远离威胁、可容纳自身的空位。后撤无无敌，可受伤和控制；结束后短暂喘息、不攻击。每场次数有限，两次后撤有间隔，无可用位置则原地继续战斗。\n保留2×2占地与远程普攻，替换原骨刺爆发、战鼓、反伤及固定原地规则。战前预览说明点名与后撤规则，全程自动处理，玩家通过阵容和部署应对。",
+    "boss_params": {
+      "interval": 8.4,
+      "warning": 1.0,
+      "wanted_duration": 5.0,
+      "retreat_interval": 8.4,
+      "retreat_rest": 2.0,
+      "heal": 0.1
+    },
+    "damage_multiplier": 1.0
+  },
+  "mummy": {
+    "name": "裹布尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.15,
+          "interval": 8.4,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多1名友军提供15%最大生命的护盾，持续5秒。冷却8.4秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "近身挥击；没有自身复活或吸血技能。\n已确认房间机制，尚未实装：沙葬祭司房间的两名裹布尸可由黄沙归葬各复苏一次，形成仅保留原普攻的沙躯；其他遭遇沿用原规则。"
+  },
+  "sickle_zombie": {
+    "name": "镰臂尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.25,
+          "interval": 7.7,
+          "warning": 1,
+          "duration": 4
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低25%，持续4秒，可净化。冷却7.7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近身镰刀挥击；没有斩杀或流血。\n当前没有额外主动或反制技能。"
+  },
+  "urn_zombie": {
+    "name": "陶罐尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "余爆"
+    ],
+    "rules": {
+      "death_burst": 1
+    },
+    "description": "余爆：阵亡1秒后爆炸，对附近动物造成100%攻击的魔法伤害。",
+    "counterplay": "远程击杀、分散站位。",
+    "approved_design": "三格射程弹丸；没有死亡爆炸或毒伤。\n当前没有额外主动或反制技能。"
+  },
+  "sand_archer": {
+    "name": "沙弩尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 0.9,
+          "interval": 8.4,
+          "warning": 1,
+          "radius": 48
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成90%攻击的魔法伤害，不追踪移动。冷却8.4秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "五格射程骨矢普攻；没有穿透或多重箭。\n当前没有额外主动或反制技能。"
+  },
+  "scarab_guard": {
+    "name": "圣甲虫卫士",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "现行反伤：向伤害来源返还实际生命损失的18%，每次最多18点真实伤害；最低1点，不反射反伤。\n已确认房间机制，尚未实装：甲虫法老房间的两名卫士保留近战普攻和反伤，并随法老的日月圣甲轮换获得物理或魔法防护；两种额外防护不并存，法老死亡时失效。房间新增防护数值待定，其他遭遇沿用原规则。"
+  },
+  "mummy_archer": {
+    "name": "木乃伊弓手",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.25,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低25%，持续5秒，可净化。冷却8.4秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "在四格射程内射出古旧箭矢，造成物理普攻伤害；没有额外主动或反制技能。\n已确认房间机制，尚未实装：沙葬祭司房间的木乃伊弓手可由黄沙归葬复苏一次，形成仅保留原普攻的沙躯；其他遭遇沿用原规则。"
+  },
+  "mummy_spearman": {
+    "name": "木乃伊枪兵",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.25,
+          "interval": 7.7,
+          "warning": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低25%，持续5秒，可净化。冷却7.7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "mummy_scribe": {
+    "name": "木乃伊抄写者",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低30%，持续5秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "破甲：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物护甲降低30%，持续5秒。",
+    "damage_multiplier": 1.0
+  },
+  "mummy_alchemist": {
+    "name": "木乃伊炼金师",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "mummy_dancer": {
+    "name": "旋刃舞尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0,
+          "interval": 9.1,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却9.1秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "mummy_shieldbearer": {
+    "name": "木乃伊盾卫",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多2名友军提供20%最大生命的护盾，持续5秒。冷却7秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "护盾：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的最多2名友军提供其20%最大生命的护盾，持续5秒。预警时锁定目标，不替换阵亡目标。",
+    "damage_multiplier": 1.0
+  },
+  "mummy_bannerbearer": {
+    "name": "陵旗执掌者",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "分组号令"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 1.0,
+          "recipients": 2
+        }
+      ]
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。",
+    "counterplay": "优先击杀或控制发令者。",
+    "approved_design": "已确认基础机制替换，尚未实装；连击、齐射、发令与间隔等数值待定。原通用攻速战鼓改为分组号令，保留本敌人现有普攻。\n分组号令：按固定顺序向己方其他存活近战单位、远程单位分组发令。近战组进行一轮快速连击，远程组准备一轮齐射；两组错开发动，沿用正常索敌，不指定追杀目标。发令可被控制打断，打断则取消本轮；施法者死亡后停止发令，已发出的攻击正常结算。缺失组别不把号令转给另一组，不召回阵亡成员；同类号令不叠加，作用人数与间隔等数值待定。",
+    "damage_multiplier": 1.0
+  },
+  "sand_bandit": {
+    "name": "沙海掠夺者",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 0.85,
+          "interval": 8.4,
+          "warning": 1
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成85%攻击的魔法伤害，按实际生命伤害等量回血。冷却8.4秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "生命与护甲较高，攻击缓慢但单次伤害较高。\n当前没有额外主动或反制技能。"
+  },
+  "desert_marksman": {
+    "name": "荒漠神射手",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "蚀能"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "siphon",
+          "power": 0.85,
+          "interval": 8.4,
+          "warning": 1,
+          "mana_cap": 12
+        }
+      ]
+    },
+    "description": "蚀能：优先攻击有法力的动物，造成85%攻击的魔法伤害，按实际生命伤害吸取法力，最多12点。冷却8.4秒。",
+    "counterplay": "护盾减伤，避免只依赖一个法力核心。",
+    "approved_design": "五格射程的远程射手；生命较低，适合优先突入后排击倒。\n当前没有额外主动或反制技能。"
+  },
+  "dune_assassin": {
+    "name": "沙丘刺客",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 7.7,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却7.7秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "闪现：开战4秒后预警0.8秒，瞬移到最远动物身旁可站立空位；每11秒一次，每场最多2次。",
+    "damage_multiplier": 1.0
+  },
+  "desert_drummer": {
+    "name": "流沙鼓手",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "分组号令"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 1.0,
+          "recipients": 2
+        }
+      ]
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。",
+    "counterplay": "优先击杀或控制发令者。",
+    "approved_design": "已确认基础机制替换，尚未实装；连击、齐射、发令与间隔等数值待定。原通用攻速战鼓改为分组号令，保留本敌人现有普攻。\n分组号令：按固定顺序向己方其他存活近战单位、远程单位分组发令。近战组进行一轮快速连击，远程组准备一轮齐射；两组错开发动，沿用正常索敌，不指定追杀目标。发令可被控制打断，打断则取消本轮；施法者死亡后停止发令，已发出的攻击正常结算。缺失组别不把号令转给另一组，不召回阵亡成员；同类号令不叠加，作用人数与间隔等数值待定。",
+    "damage_multiplier": 1.0
+  },
+  "sand_medic": {
+    "name": "沙漠巫医",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.18,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "疗愈：为生命比例最低的受伤友军回复18%最大生命，可选自己。冷却7秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "疗愈：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的1名友军回复其18%最大生命，可选自己。",
+    "damage_multiplier": 1.0
+  },
+  "dune_beetle": {
+    "name": "沙丘铁甲虫",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "反伤：向伤害来源返还实际生命损失的18%，每次最多18点真实伤害；最低1点，不反射反伤。"
+  },
+  "scarab_swarm": {
+    "name": "聚沙虫群",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.2,
+          "interval": 8.4,
+          "warning": 1,
+          "duration": 3
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低20%，持续3秒，可净化。冷却8.4秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "sand_viper": {
+    "name": "沙纹毒蛇",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "dune_worm": {
+    "name": "潜沙蠕虫",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 7.7,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却7.7秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "闪现：开战4秒后预警0.8秒，瞬移到最远动物身旁可站立空位；每11秒一次，每场最多2次。",
+    "damage_multiplier": 1.0
+  },
+  "cactus_spitter": {
+    "name": "刺果喷吐者",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成120%攻击的魔法伤害，不追踪移动。冷却7秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "轰击：开战5秒后预警1秒，此后每10秒一次，每场最多3次。标记最近动物当时的位置，预警结束后对半径64像素（1格）内的动物造成120%攻击力的魔法伤害；走出标记可躲避。",
+    "damage_multiplier": 1.0
+  },
+  "sand_slime": {
+    "name": "流沙黏怪",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "glass_scorpion": {
+    "name": "琉砂毒蝎",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "封印"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "seal",
+          "power": 1.5,
+          "interval": 8.4,
+          "warning": 1.0,
+          "duration": 1.5
+        }
+      ]
+    },
+    "description": "封印：使最高星动物停止行动1.5秒，同星优先高费。冷却8.4秒。",
+    "counterplay": "净化或控制施法者，避免只依赖单一输出核心。",
+    "approved_design": "封印：开战5秒后锁定最高星动物，同星优先高费用；预警1秒后停止其行动1.5秒。每12秒一次，每场最多3次。",
+    "damage_multiplier": 1.0
+  },
+  "desert_wisp": {
+    "name": "灼风妖火",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "clay_sentinel": {
+    "name": "陶土哨兵",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多2名友军提供20%最大生命的护盾，持续5秒。冷却7秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "护盾：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的最多2名友军提供其20%最大生命的护盾，持续5秒。预警时锁定目标，不替换阵亡目标。",
+    "damage_multiplier": 1.0
+  },
+  "sandstone_golem": {
+    "name": "砂岩傀儡",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.18,
+          "interval": 8.4,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多1名友军提供18%最大生命的护盾，持续5秒。冷却8.4秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "生命与护甲较高，攻击缓慢但单次伤害较高。\n当前没有额外主动或反制技能。"
+  },
+  "obsidian_guard": {
+    "name": "黑曜石卫",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "反伤：向伤害来源返还实际生命损失的18%，每次最多18点真实伤害；最低1点，不反射反伤。"
+  },
+  "buried_juggernaut": {
+    "name": "埋沙重装尸",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1,
+          "interval": 9.1,
+          "warning": 1,
+          "radius": 56
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成100%攻击的魔法伤害，不追踪移动。冷却9.1秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "生命与护甲较高，攻击缓慢但单次伤害较高。\n当前没有额外主动或反制技能。"
+  },
+  "sun_acolyte": {
+    "name": "落日侍从",
+    "chapter": 1,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.18,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "疗愈：为生命比例最低的受伤友军回复18%最大生命，可选自己。冷却7秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "疗愈：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的1名友军回复其18%最大生命，可选自己。",
+    "damage_multiplier": 1.0
+  },
+  "scorpion_zombie": {
+    "name": "蝎尾尸",
+    "chapter": 1,
+    "role": "精英",
+    "mechanisms": [
+      "封印",
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "seal",
+          "power": 1.6,
+          "interval": 9.8,
+          "warning": 1.0
+        },
+        {
+          "kind": "sunder",
+          "power": 0.25,
+          "interval": 9.8,
+          "warning": 1.0,
+          "duration": 5.0
+        }
+      ]
+    },
+    "description": "封印：使最高星动物停止行动1.6秒，同星优先高费。冷却9.8秒。\n破甲：最近动物护甲降低25%，持续5秒，可净化。冷却9.8秒。",
+    "counterplay": "净化或控制施法者，避免只依赖单一输出核心；净化、护盾或轮换承伤目标。",
+    "approved_design": "已确认方案，尚未实装；伤害、持续时间、施法间隔及其他战斗数值待定。\n房间阵容：蝎尾尸×1、镰臂尸×2、沙弩尸×1；仅蝎尾尸携带封印与破甲，随从仅普攻。\n封印：沿用基础规则，优先最高星动物，同星优先高费用；预警后暂时停止其行动。\n破甲：沿用基础规则，降低最近动物的护甲，让近战镰臂尸与远程沙弩尸共同施加物理压力。\n两种技能错开施放，分别显示封印与破甲标记。蝎尾是技能视觉表现，不增加递进毒伤、处决或其他独立机制。",
+    "damage_multiplier": 1.0
+  },
+  "tomb_guard": {
+    "name": "墓卫尸",
+    "chapter": 1,
+    "role": "精英",
+    "mechanisms": [
+      "护盾",
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18,
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.18,
+          "interval": 9.1,
+          "warning": 1,
+          "recipients": 2,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。\n护盾：为生命比例最低的最多2名友军提供18%最大生命的护盾，持续5秒。冷却9.1秒。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力；集火打破护盾，避免分散伤害。",
+    "approved_design": "已确认方案，尚未实装；伤害、护盾量、持续时间、间隔及其他战斗数值待定。\n房间阵容：墓卫尸×1、裹布尸×1、木乃伊弓手×2；墓卫尸携带护盾与反伤，随从仅普攻。\n护盾：沿用基础规则，预警时选择生命比例最低的受伤友军，可包含自身，提供限时护盾。\n反伤：仅根据墓卫尸实际损失的生命向伤害来源返还伤害；被护盾吸收的部分不触发反伤，有单次上限，不反射反伤。\n护盾阶段支撑阵线，护盾破裂后仍需应对反伤与后排弓手。无方向盾墙、投射物拦截或额外盾牌规则。",
+    "damage_multiplier": 1.0
+  },
+  "dune_reaver": {
+    "name": "沙暴劫掠者",
+    "chapter": 1,
+    "role": "精英",
+    "mechanisms": [
+      "闪现",
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 9.1,
+          "warning": 0.8
+        },
+        {
+          "kind": "slow",
+          "power": 0.25,
+          "interval": 9.1,
+          "warning": 1.0,
+          "duration": 4.0
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却9.1秒。\n迟缓：最近动物攻速降低25%，持续4秒，可净化。冷却9.1秒。",
+    "counterplay": "后排配置护卫，避免孤立主力；净化或配置多个输出核心。",
+    "approved_design": "已确认方案，尚未实装；伤害、迟缓幅度、持续时间、间隔及其他战斗数值待定。\n房间阵容：沙暴劫掠者×1、沙海掠夺者×2、木乃伊弓手×1；劫掠者携带闪现与迟缓，随从仅普攻。\n闪现：预警后跳至最远动物身旁的合法空位，随后按正常索敌与普攻规则作战；使用基础闪现的次数限制。\n迟缓：独立周期性施放，使最近动物的攻击速度下降，不降低移动速度。\n两名掠夺者正面接战，劫掠者干扰后排。没有额外连斩、自动回位或往返突袭循环；不要求玩家战斗中手动移动。",
+    "damage_multiplier": 1.0
+  },
+  "scarab_hierophant": {
+    "name": "圣甲虫高祭",
+    "chapter": 1,
+    "role": "精英",
+    "mechanisms": [
+      "蚀能",
+      "召唤"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "siphon",
+          "power": 1.0,
+          "interval": 7.7,
+          "warning": 1.0,
+          "mana_cap": 18.0
+        }
+      ],
+      "summon": {
+        "ids": [
+          "scarab_swarm"
+        ],
+        "health": 90,
+        "attack": 9,
+        "active_cap": 2,
+        "warning": 1.0,
+        "interval": 12.6
+      }
+    },
+    "description": "蚀能：优先攻击有法力的动物，造成100%攻击的魔法伤害，按实际生命伤害吸取法力，最多18点。冷却7.7秒。\n召唤：召出1只随从（生命90、攻击9），仅普攻，最多在场2只；主人阵亡时消失，无掉落。冷却12.6秒。",
+    "counterplay": "范围伤害清理随从，优先击杀召唤者；护盾减伤，避免只依赖一个法力核心。",
+    "approved_design": "已确认方案，尚未实装；伤害、抽取上限、召唤数量与属性、施法间隔及其他战斗数值待定。替换原回魂。\n开局阵容：圣甲虫高祭×1、裹布尸×2；裹布尸仅普攻。\n蚀能：定时施放，优先选择当前有法力的动物。造成魔法伤害，按实际生命伤害抽走当前法力并回复自身实际抽到的法力；抽取与回复均受各自上限限制，无可抽法力仍结算伤害。\n召唤：满法力时消耗法力，在己方合法空位生成近战虫群；复用聚沙虫群外观，独立配置属性，仅普攻，作为技能产物、不增加图鉴种类。普攻也能积累法力，蚀能只加快召唤，不能成为唯一法力来源。\n沿用基础召唤的同时在场与每场次数限制，无空位或达到上限时暂停生成；召唤物不携带额外被动、不递归施法、不额外掉落，高祭死亡时消失且不触发死亡技能。无回魂、储能光球或引爆规则。",
+    "damage_multiplier": 1.0
+  },
+  "glass_colossus": {
+    "name": "琉砂巨像",
+    "chapter": 1,
+    "role": "精英",
+    "mechanisms": [
+      "轰击",
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1.3,
+          "interval": 9.8,
+          "warning": 1.0,
+          "radius": 72.0
+        },
+        {
+          "kind": "blight",
+          "power": 0.3,
+          "interval": 9.8,
+          "warning": 1.0,
+          "duration": 6.0
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成130%攻击的魔法伤害，不追踪移动。冷却9.8秒。\n枯萎：当前生命最高的动物受到治疗降低30%，持续6秒，可净化。冷却9.8秒。",
+    "counterplay": "分散站位，避免前后排聚集；净化、护盾，优先击杀减疗来源。",
+    "approved_design": "已确认方案，尚未实装；伤害、范围、枯萎幅度、持续时间、间隔及其他战斗数值待定。\n房间阵容：琉砂巨像×1、砂岩傀儡×2；巨像携带轰击与枯萎，傀儡仅普攻。\n轰击：预警时锁定最近动物的位置，之后在标记处造成圆形范围魔法伤害，沿用基础机制。\n枯萎：独立单体技能，选择当前生命最高的动物，降低其受到的治疗。轰击命中的其他动物不会因此一并获得枯萎。\n傀儡维持前排，巨像交替施放范围伤害与治疗压制。不加入反弹、折射、衰减光束或新的附加规则；按自动战斗平衡伤害，不要求手动躲避。",
+    "damage_multiplier": 1.0
+  },
+  "sand_priest": {
+    "name": "沙葬祭司",
+    "chapter": 1,
+    "role": "首领",
+    "mechanisms": [
+      "沙棺封葬",
+      "黄沙归葬"
+    ],
+    "rules": {
+      "boss": "sand_priest"
+    },
+    "description": "已实装机制：\n房间阵容：沙葬祭司×1、裹布尸×2、木乃伊弓手×1；不再添加原房间其他随从。祭司保留固定原地、2×2占地与远程普攻，替换原骨刺爆发、封印、回魂。\n沙棺封葬：高、中、低血量阶段分别随机封葬1、2、3只存活动物，每轮不重复选择，最多同时3座沙棺。按预警开始时的血量确定本轮数量并锁定目标；预警中阵亡者不补选，本轮不随掉血追加目标。保留至少1只未封葬动物用于营救，候选不足则减少数量；刚获救者不在紧接的下一轮候选中。\n沙棺出现在目标原地，被困者暂停攻击和施法，仅承受沙棺持续伤害，仍可接受治疗。其他动物自动优先攻击沙棺，近战和远程都能营救；每座沙棺独立被击破或到时瓦解，立即释放对应动物。上一轮全部解除后才开始下一轮；仅剩1只动物时不发动，若外部队友全部阵亡或祭司死亡，所有沙棺立即解除。\n黄沙归葬：本房随从首次阵亡后留下符文沙堆，祭司读条将其复苏为沙躯，读条时停止普攻，可被控制或沉默打断。每名随从最多复苏一次；沙躯仅保留原普攻，不新增技能、不额外掉落，再次死亡即消散。祭司死亡时停止仪式，所有沙躯崩解。\n封葬与复苏错开施放。沙棺与沙躯属于技能产物，不增加敌人图鉴种类；营救全程自动处理。",
+    "approved_design": "已确认方案，尚未实装；血量分段、伤害、沙棺耐久、持续时间、施法间隔及复苏属性等数值待定。\n房间阵容：沙葬祭司×1、裹布尸×2、木乃伊弓手×1；不再添加原房间其他随从。祭司保留固定原地、2×2占地与远程普攻，替换原骨刺爆发、封印、回魂。\n沙棺封葬：高、中、低血量阶段分别随机封葬1、2、3只存活动物，每轮不重复选择，最多同时3座沙棺。按预警开始时的血量确定本轮数量并锁定目标；预警中阵亡者不补选，本轮不随掉血追加目标。保留至少1只未封葬动物用于营救，候选不足则减少数量；刚获救者不在紧接的下一轮候选中。\n沙棺出现在目标原地，被困者暂停攻击和施法，仅承受沙棺持续伤害，仍可接受治疗。其他动物自动优先攻击沙棺，近战和远程都能营救；每座沙棺独立被击破或到时瓦解，立即释放对应动物。上一轮全部解除后才开始下一轮；仅剩1只动物时不发动，若外部队友全部阵亡或祭司死亡，所有沙棺立即解除。\n黄沙归葬：本房随从首次阵亡后留下符文沙堆，祭司读条将其复苏为沙躯，读条时停止普攻，可被控制或沉默打断。每名随从最多复苏一次；沙躯仅保留原普攻，不新增技能、不额外掉落，再次死亡即消散。祭司死亡时停止仪式，所有沙躯崩解。\n封葬与复苏错开施放。沙棺与沙躯属于技能产物，不增加敌人图鉴种类；营救全程自动处理。",
+    "boss_params": {
+      "interval": 7.7,
+      "warning": 1.2,
+      "high_health": 0.66,
+      "low_health": 0.33,
+      "coffin_health": 95,
+      "coffin_duration": 9.0,
+      "coffin_tick": 0.018,
+      "rebirth_warning": 2.0,
+      "sand_health": 0.4,
+      "sand_attack": 0.5
+    },
+    "damage_multiplier": 1.0
+  },
+  "dune_devourer": {
+    "name": "吞沙巨口",
+    "chapter": 1,
+    "role": "首领",
+    "mechanisms": [
+      "吞沙引潮",
+      "喷沙怒潮"
+    ],
+    "rules": {
+      "boss": "dune_devourer"
+    },
+    "description": "已实装机制：\n房间阵容：仅吞沙巨口×1，无随从；移除本房潜沙蠕虫和刺果喷吐者。保留固定原地、2×2占地及以当前目标为主的普攻，替换原骨刺爆发、轰击、反伤。\n吞沙引潮：周期性停止普攻并吸沙蓄力，开始时朝向当前攻击目标并锁定本轮喷吐方向。前方扇形内的动物被缓慢拉近，仍按正常规则攻击和施法。腹部膨胀并显示失衡条；蓄力期间实际受到的普攻、技能及持续伤害均可累积失衡，条满则呛沙中断，取消本轮喷吐，直接进入较长的腹部暴露状态。每轮失衡重新计算，不跨轮积累。\n喷沙怒潮：蓄力未被打断时，朝锁定方向喷出沙潮，对前方扇形内动物造成伤害并向外推开，之后由动物自动寻路接战；方向不临时追踪动物。喷吐结束后进入喘息，停止攻击、暴露腹部并承受更高伤害。成功打断时暴露更久，未打断也有反击窗口。\n战前可通过前排朝向与侧方部署减少同时波及的动物；高输出队伍争取打断，防守队伍依靠承伤、护盾和治疗撑过喷吐。按可能命中平衡伤害，不要求手动拖动躲避。清晰显示喷吐范围、蓄力和失衡进度。",
+    "approved_design": "已确认方案，尚未实装；伤害、蓄力与喘息时间、失衡阈值、牵引和击退距离、扇形范围及易伤幅度等数值待定。\n房间阵容：仅吞沙巨口×1，无随从；移除本房潜沙蠕虫和刺果喷吐者。保留固定原地、2×2占地及以当前目标为主的普攻，替换原骨刺爆发、轰击、反伤。\n吞沙引潮：周期性停止普攻并吸沙蓄力，开始时朝向当前攻击目标并锁定本轮喷吐方向。前方扇形内的动物被缓慢拉近，仍按正常规则攻击和施法。腹部膨胀并显示失衡条；蓄力期间实际受到的普攻、技能及持续伤害均可累积失衡，条满则呛沙中断，取消本轮喷吐，直接进入较长的腹部暴露状态。每轮失衡重新计算，不跨轮积累。\n喷沙怒潮：蓄力未被打断时，朝锁定方向喷出沙潮，对前方扇形内动物造成伤害并向外推开，之后由动物自动寻路接战；方向不临时追踪动物。喷吐结束后进入喘息，停止攻击、暴露腹部并承受更高伤害。成功打断时暴露更久，未打断也有反击窗口。\n战前可通过前排朝向与侧方部署减少同时波及的动物；高输出队伍争取打断，防守队伍依靠承伤、护盾和治疗撑过喷吐。按可能命中平衡伤害，不要求手动拖动躲避。清晰显示喷吐范围、蓄力和失衡进度。",
+    "boss_params": {
+      "interval": 7.0,
+      "charge": 4.0,
+      "radius": 310.0,
+      "angle": 1.2,
+      "pull_speed": 15.0,
+      "imbalance_ratio": 0.16,
+      "spit_power": 1.5,
+      "push": 45.0,
+      "exposed": 4.0,
+      "interrupted_exposed": 7.0,
+      "vulnerability": 0.3
+    },
+    "damage_multiplier": 1.0
+  },
+  "scarab_pharaoh": {
+    "name": "甲虫法老",
+    "chapter": 1,
+    "role": "首领",
+    "mechanisms": [
+      "日月圣甲",
+      "王陵裁决"
+    ],
+    "rules": {
+      "boss": "scarab_pharaoh"
+    },
+    "description": "已实装机制：\n房间阵容：甲虫法老×1、圣甲虫卫士×2，移除本房陵旗执掌者。法老固定后排，保留2×2占地与远程普攻；卫士负责近战前排，保留现有反伤。替换法老原骨刺爆发、护盾与自身反伤。\n日月圣甲：按固定节奏在日、月王权间轮换，作用于法老和存活的两名卫士。日之王权为金色甲壳与符文，提高物理防护；月之王权为幽蓝色，提高魔法防护。切换时旧效果立即结束，两种额外防护不并存；防护有限、不使对应伤害无效。头顶显示日月图标与切换进度，不根据玩家刚造成的伤害临时切换。法老死亡时卫士的额外防护立即消失。\n王陵裁决：每次切换王权后选择最远的动物，预警时锁定自己与目标之间的攻击方向并显示路径，之后不再追踪。日之王权沿直线刺出金色甲刃，造成物理伤害；月之王权射出幽蓝光束，造成魔法伤害。攻击可贯穿前排伤及同线后排，同轮不重复命中同一动物；施放时法老停止普攻，卫士继续接战。\n混合伤害队伍可持续发挥，单一伤害队伍也可通关；前排兼顾物理与魔法承伤，输出和辅助错位部署。裁决按可能命中平衡，不要求手动移动。低血量不额外叠加新规则。",
+    "approved_design": "已确认方案，尚未实装；防护幅度、切换间隔、预警时间、伤害与攻击宽度等数值待定。\n房间阵容：甲虫法老×1、圣甲虫卫士×2，移除本房陵旗执掌者。法老固定后排，保留2×2占地与远程普攻；卫士负责近战前排，保留现有反伤。替换法老原骨刺爆发、护盾与自身反伤。\n日月圣甲：按固定节奏在日、月王权间轮换，作用于法老和存活的两名卫士。日之王权为金色甲壳与符文，提高物理防护；月之王权为幽蓝色，提高魔法防护。切换时旧效果立即结束，两种额外防护不并存；防护有限、不使对应伤害无效。头顶显示日月图标与切换进度，不根据玩家刚造成的伤害临时切换。法老死亡时卫士的额外防护立即消失。\n王陵裁决：每次切换王权后选择最远的动物，预警时锁定自己与目标之间的攻击方向并显示路径，之后不再追踪。日之王权沿直线刺出金色甲刃，造成物理伤害；月之王权射出幽蓝光束，造成魔法伤害。攻击可贯穿前排伤及同线后排，同轮不重复命中同一动物；施放时法老停止普攻，卫士继续接战。\n混合伤害队伍可持续发挥，单一伤害队伍也可通关；前排兼顾物理与魔法承伤，输出和辅助错位部署。裁决按可能命中平衡，不要求手动移动。低血量不额外叠加新规则。",
+    "boss_params": {
+      "interval": 8.4,
+      "warning": 1.3,
+      "protection": 0.25,
+      "width": 44.0,
+      "power": 1.5
+    },
+    "damage_multiplier": 1.0
+  },
+  "chain_zombie": {
+    "name": "锁链尸",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "拉取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "pull",
+          "power": 0.55,
+          "interval": 9.8,
+          "warning": 1,
+          "range": 256,
+          "radius": 18
+        }
+      ]
+    },
+    "description": "拉取：近身无动物时钩中前方第一只动物并拉近，造成55%攻击的物理伤害；前排可挡钩。冷却9.8秒。",
+    "counterplay": "用耐打前排承接钩索，保护后排。",
+    "approved_design": "近身挥击；没有拉拽或束缚。\n当前没有额外主动或反制技能。"
+  },
+  "lantern_zombie": {
+    "name": "提灯尸",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "役魂"
+    ],
+    "rules": {
+      "reanimate": 0.3,
+      "soul_cooldown": 8.4
+    },
+    "description": "役魂：将1名阵亡动物的影子变为敌方幽体，保留30%生命、50%攻击，仅普攻，存活14秒；不改变原动物。冷却8.4秒。",
+    "counterplay": "保护残血动物，优先击杀役魂者。",
+    "approved_design": "役魂：施法者存活且未被沉默时，将1名阵亡动物的影子变成敌方幽体，保留30%最大生命和50%攻击。每场1次，持续14秒，无装备、技能、被动和掉落；不改变原棋子。",
+    "damage_multiplier": 1.0
+  },
+  "night_stalker": {
+    "name": "夜巡尸",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却7秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "闪现：开战3秒后预警0.8秒，瞬移到最远动物身旁可站立空位；每10秒一次，每场最多2次。",
+    "damage_multiplier": 1.0
+  },
+  "cinder_zombie": {
+    "name": "怨火尸",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "轰击"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "volley",
+          "power": 1.1,
+          "interval": 8.4,
+          "warning": 1,
+          "radius": 56
+        }
+      ]
+    },
+    "description": "轰击：锁定最近动物的位置，对落点周围造成110%攻击的魔法伤害，不追踪移动。冷却8.4秒。",
+    "counterplay": "分散站位，避免前后排聚集。",
+    "approved_design": "四格射程炽热弹丸普攻；没有灼烧或范围爆炸。\n当前没有额外主动或反制技能。"
+  },
+  "grave_wraith": {
+    "name": "墓地幽魂",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 7.7,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却7.7秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "闪现：开战4秒后预警0.8秒，瞬移到最远动物身旁可站立空位；每11秒一次，每场最多2次。",
+    "damage_multiplier": 1.0
+  },
+  "skeleton_swordsman": {
+    "name": "骸骨剑士",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.25,
+          "interval": 7.7,
+          "warning": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低25%，持续5秒，可净化。冷却7.7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "skeleton_pikeman": {
+    "name": "骸骨长枪手",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低30%，持续5秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "破甲：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物护甲降低30%，持续5秒。",
+    "damage_multiplier": 1.0
+  },
+  "bone_archer": {
+    "name": "枯骨猎弓手",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.3,
+          "interval": 7.7,
+          "warning": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低30%，持续5秒，可净化。冷却7.7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "五格射程的远程射手；生命较低，适合优先突入后排击倒。\n当前没有额外主动或反制技能。"
+  },
+  "bone_crossbowman": {
+    "name": "骨弩哨兵",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "蚀能"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "siphon",
+          "power": 1,
+          "interval": 8.4,
+          "warning": 1,
+          "mana_cap": 15
+        }
+      ]
+    },
+    "description": "蚀能：优先攻击有法力的动物，造成100%攻击的魔法伤害，按实际生命伤害吸取法力，最多15点。冷却8.4秒。",
+    "counterplay": "护盾减伤，避免只依赖一个法力核心。",
+    "approved_design": "五格射程的远程射手；生命较低，适合优先突入后排击倒。\n当前没有额外主动或反制技能。"
+  },
+  "bone_shieldbearer": {
+    "name": "骨盾卫士",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多2名友军提供20%最大生命的护盾，持续5秒。冷却7秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "护盾：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的最多2名友军提供其20%最大生命的护盾，持续5秒。预警时锁定目标，不替换阵亡目标。",
+    "damage_multiplier": 1.0
+  },
+  "grave_bannerbearer": {
+    "name": "送葬旗手",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "分组号令"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 1.0,
+          "recipients": 2
+        }
+      ]
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。",
+    "counterplay": "优先击杀或控制发令者。",
+    "approved_design": "已确认基础机制替换，尚未实装；连击、齐射、发令与间隔等数值待定。原通用攻速战鼓改为分组号令，保留本敌人现有普攻。\n分组号令：按固定顺序向己方其他存活近战单位、远程单位分组发令。近战组进行一轮快速连击，远程组准备一轮齐射；两组错开发动，沿用正常索敌，不指定追杀目标。发令可被控制打断，打断则取消本轮；施法者死亡后停止发令，已发出的攻击正常结算。缺失组别不把号令转给另一组，不召回阵亡成员；同类号令不叠加，作用人数与间隔等数值待定。",
+    "damage_multiplier": 1.0
+  },
+  "crypt_medic": {
+    "name": "地窖缝补师",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "疗愈"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "mend",
+          "power": 0.18,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "疗愈：为生命比例最低的受伤友军回复18%最大生命，可选自己。冷却7秒。",
+    "counterplay": "集中火力、重伤或打断治疗。",
+    "approved_design": "疗愈：开战5秒后预警1秒，此后每10秒一次，每场最多3次。为生命比例最低的1名友军回复其18%最大生命，可选自己。",
+    "damage_multiplier": 1.0
+  },
+  "grave_acolyte": {
+    "name": "墓园侍僧",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "回魂"
+    ],
+    "rules": {
+      "revive": 0.35,
+      "soul_cooldown": 8.4
+    },
+    "description": "回魂：将1名阵亡非首领友军唤回为幽体，保留35%生命、50%攻击，仅普攻，存活14秒；不可再复活。冷却8.4秒。",
+    "counterplay": "优先击杀回魂者，保留后续输出。",
+    "approved_design": "回魂：施法者存活且未被沉默时，将1名刚阵亡的非首领敌军唤回为幽体，保留35%最大生命和50%攻击。每场1次，幽体存活14秒，无装备、技能、被动和掉落，不可再复活。",
+    "damage_multiplier": 1.0
+  },
+  "bone_chanter": {
+    "name": "白骨颂唱者",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "护魂挽歌"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "soul_link",
+          "power": 0.25,
+          "interval": 9.8,
+          "warning": 1.0,
+          "duration": 5.0
+        }
+      ]
+    },
+    "description": "护魂挽歌：引导5秒，为生命上限最高的其他友军分担25%生命伤害；控制或任一方阵亡断链。冷却9.8秒。",
+    "counterplay": "控制或击杀颂唱者，集火切断魂链。",
+    "approved_design": "已确认通用方案，尚未实装；分担比例、引导时间与技能间隔待定。所有房间统一替换原护盾技能，原近战普攻保留。\n护魂挽歌：周期性选择最大生命最高的其他友军，以白色魂链持续连接；本次引导期间停止普攻，将目标受到的一部分生命伤害转移给自己。目标少受相应伤害，颂唱者承受转移部分；攻击受保护目标也能消耗颂唱者生命。\n引导结束、被控制打断或连接任一端死亡时，魂链立即断开。同一目标只接受一条分担链接；转移伤害不会再次分担或触发反伤。巨钟房按同一规则支援沉墓巨钟，其他房间沿用此规则。",
+    "damage_multiplier": 1.0
+  },
+  "grave_hexer": {
+    "name": "墓咒巫师",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "ghost_bride": {
+    "name": "残纱幽魂",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "spectral_duelist": {
+    "name": "幽影决斗者",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "闪现"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blink",
+          "power": 0.0,
+          "interval": 7.7,
+          "warning": 0.8
+        }
+      ]
+    },
+    "description": "闪现：瞬移至最远动物身旁。冷却7.7秒。",
+    "counterplay": "后排配置护卫，避免孤立主力。",
+    "approved_design": "闪现：开战4秒后预警0.8秒，瞬移到最远动物身旁可站立空位；每11秒一次，每场最多2次。",
+    "damage_multiplier": 1.0
+  },
+  "headless_guard": {
+    "name": "无首守卫",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "护盾"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.18,
+          "interval": 8.4,
+          "warning": 1,
+          "recipients": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "护盾：为生命比例最低的最多1名友军提供18%最大生命的护盾，持续5秒。冷却8.4秒。",
+    "counterplay": "集火打破护盾，避免分散伤害。",
+    "approved_design": "生命与护甲较高，攻击缓慢但单次伤害较高。\n当前没有额外主动或反制技能。"
+  },
+  "funeral_drummer": {
+    "name": "葬仪鼓手",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "催魂战鼓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "damage_boost",
+          "power": 0.2,
+          "interval": 9.8,
+          "warning": 1.0,
+          "duration": 5.0
+        }
+      ]
+    },
+    "description": "催魂战鼓：引导5秒，使生命上限最高的其他友军普攻和技能伤害提高20%；控制或任一方阵亡时结束。冷却9.8秒。",
+    "counterplay": "控制或击杀鼓手，中断引导。",
+    "approved_design": "已确认通用方案，尚未实装；伤害增幅、引导时间与技能间隔待定。所有房间统一替换原攻速战鼓，原远程普攻保留。\n催魂战鼓：周期性选择最大生命最高的其他友军，持续击鼓支援；引导期间停止自身普攻，提高目标的普攻和伤害技能威力。引导结束、被控制打断或鼓手死亡时，增幅立即消失；同类增幅不叠加，被打断后也需经过间隔才可再次发动。\n在巨钟房中，增幅作用于钟鸣和余音伤害，不改变钟鸣间隔、沉默时长或余音次数。引导结束后尚未发出的余音恢复原本威力。其他房间沿用同一规则，鼓点波纹清楚标明支援目标。",
+    "damage_multiplier": 1.0
+  },
+  "soul_jar": {
+    "name": "囚魂陶瓮",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "役魂"
+    ],
+    "rules": {
+      "reanimate": 0.3,
+      "soul_cooldown": 8.4
+    },
+    "description": "役魂：将1名阵亡动物的影子变为敌方幽体，保留30%生命、50%攻击，仅普攻，存活14秒；不改变原动物。冷却8.4秒。",
+    "counterplay": "保护残血动物，优先击杀役魂者。",
+    "approved_design": "役魂：施法者存活且未被沉默时，将1名阵亡动物的影子变成敌方幽体，保留30%最大生命和50%攻击。每场1次，持续14秒，无装备、技能、被动和掉落；不改变原棋子。",
+    "damage_multiplier": 1.0
+  },
+  "candle_wraith": {
+    "name": "烛影怨灵",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "余爆"
+    ],
+    "rules": {
+      "death_burst": 1.5
+    },
+    "description": "余爆：阵亡1秒后爆炸，对附近动物造成150%攻击的魔法伤害。",
+    "counterplay": "远程击杀、分散站位。",
+    "approved_design": "余爆：自身死亡时预警1秒，对死亡位置半径72像素（约1.13格）内的动物造成150%攻击力的魔法伤害。"
+  },
+  "haunted_armor": {
+    "name": "游荡空铠",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "反伤"
+    ],
+    "rules": {
+      "reflect": 0.18,
+      "reflect_cap": 18
+    },
+    "description": "反伤：返还18%实际生命伤害，单次最多18点；护盾吸收不触发。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力。",
+    "approved_design": "反伤：向伤害来源返还实际生命损失的18%，每次最多18点真实伤害；最低1点，不反射反伤。"
+  },
+  "tomb_spider": {
+    "name": "墓穴白蛛",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "迟缓"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "slow",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "迟缓：最近动物攻速降低30%，持续4秒，可净化。冷却7秒。",
+    "counterplay": "净化或配置多个输出核心。",
+    "approved_design": "迟缓：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物攻速降低30%，持续4秒。",
+    "damage_multiplier": 1.0
+  },
+  "corpse_hound": {
+    "name": "腐骨猎犬",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1,
+          "interval": 7.7,
+          "warning": 1
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成100%攻击的魔法伤害，按实际生命伤害等量回血。冷却7.7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "近身连续攻击，以较快攻速牵制前排。\n当前没有额外主动或反制技能。"
+  },
+  "bone_swarm": {
+    "name": "攒骨爬群",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "余爆"
+    ],
+    "rules": {
+      "death_burst": 1.5
+    },
+    "description": "余爆：阵亡1秒后爆炸，对附近动物造成150%攻击的魔法伤害。",
+    "counterplay": "远程击杀、分散站位。",
+    "approved_design": "余爆：自身死亡时预警1秒，对死亡位置半径72像素（约1.13格）内的动物造成150%攻击力的魔法伤害。"
+  },
+  "grave_slime": {
+    "name": "墓泥黏怪",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "破甲"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "sunder",
+          "power": 0.3,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "破甲：最近动物护甲降低30%，持续5秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾或轮换承伤目标。",
+    "approved_design": "破甲：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使最近动物护甲降低30%，持续5秒。",
+    "damage_multiplier": 1.0
+  },
+  "carrion_watcher": {
+    "name": "食腐守望者",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "spectral_jailer": {
+    "name": "幽狱看守",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "封印"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "seal",
+          "power": 1.5,
+          "interval": 8.4,
+          "warning": 1.0,
+          "duration": 1.5
+        }
+      ]
+    },
+    "description": "封印：使最高星动物停止行动1.5秒，同星优先高费。冷却8.4秒。",
+    "counterplay": "净化或控制施法者，避免只依赖单一输出核心。",
+    "approved_design": "封印：开战5秒后锁定最高星动物，同星优先高费用；预警1秒后停止其行动1.5秒。每12秒一次，每场最多3次。",
+    "damage_multiplier": 1.0
+  },
+  "plague_carrier": {
+    "name": "疫病行囊者",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "枯萎"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.35,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "枯萎：当前生命最高的动物受到治疗降低35%，持续6秒，可净化。冷却7秒。",
+    "counterplay": "净化、护盾，优先击杀减疗来源。",
+    "approved_design": "枯萎：开战5秒后预警1秒，此后每10秒一次，每场最多3次。使当前生命最高的动物受到的治疗降低35%，持续6秒。",
+    "damage_multiplier": 1.0
+  },
+  "ash_monk": {
+    "name": "灰烬苦修者",
+    "chapter": 2,
+    "role": "普通",
+    "mechanisms": [
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "drain",
+          "power": 1.2,
+          "interval": 7.0,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "汲取：对最近动物造成120%攻击的魔法伤害，按实际生命伤害等量回血。冷却7秒。",
+    "counterplay": "护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "汲取：开战5秒后预警1秒，此后每10秒一次，每场最多3次。对最近动物造成120%攻击力的魔法伤害，并为自身回复实际造成的生命伤害。",
+    "damage_multiplier": 1.0
+  },
+  "coffin_guard": {
+    "name": "棺甲尸",
+    "chapter": 2,
+    "role": "精英",
+    "mechanisms": [
+      "反伤",
+      "拉取"
+    ],
+    "rules": {
+      "reflect": 0.2,
+      "reflect_cap": 22,
+      "actions": [
+        {
+          "kind": "pull",
+          "power": 0.8,
+          "interval": 9.1,
+          "warning": 1.0,
+          "range": 320.0,
+          "radius": 18.0
+        }
+      ]
+    },
+    "description": "反伤：返还20%实际生命伤害，单次最多22点；护盾吸收不触发。\n拉取：近身无动物时钩中前方第一只动物并拉近，造成80%攻击的物理伤害；前排可挡钩。冷却9.1秒。",
+    "counterplay": "护盾吸收伤害，配置治疗并集中火力；用耐打前排承接钩索，保护后排。",
+    "approved_design": "已确认方案，尚未实装；伤害、距离、预警、间隔及其他战斗数值待定。\n房间阵容：棺甲尸×1、枯骨猎弓手×2；猎弓手仅普攻。\n拉取：棺上锁链沿预警锁定方向命中第一只动物，将其拖到自身附近合法空位；前排可挡钩。身边已有动物时停止拉取，正常近战；附近再次空出后，才可按技能间隔再次拉取。\n反伤：按棺甲尸实际生命损失向伤害来源返还伤害，沿用单次上限与不反射反伤的基础规则。\n拉取与反伤独立结算，被钩中不附加额外反伤或新的状态。战前可靠前排挡钩，治疗与护盾维持血线；切后排动物可处理弓手。无需战斗中手动拖动。",
+    "damage_multiplier": 1.0
+  },
+  "bell_zombie": {
+    "name": "丧钟尸",
+    "chapter": 2,
+    "role": "精英",
+    "mechanisms": [
+      "封印",
+      "汲取"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "seal",
+          "power": 2.0,
+          "interval": 10.5,
+          "warning": 1.0
+        },
+        {
+          "kind": "drain",
+          "power": 1.1,
+          "interval": 10.5,
+          "warning": 1.0
+        }
+      ]
+    },
+    "description": "封印：使最高星动物停止行动2秒，同星优先高费。冷却10.5秒。\n汲取：对最近动物造成110%攻击的魔法伤害，按实际生命伤害等量回血。冷却10.5秒。",
+    "counterplay": "净化或控制施法者，避免只依赖单一输出核心；护盾与减伤减少汲取量，施加重伤。",
+    "approved_design": "已确认方案，尚未实装；伤害、治疗、持续时间、间隔及其他战斗数值待定。\n房间阵容：丧钟尸×1、无首守卫×2；守卫仅近战普攻。\n封印：敲响破钟，预警后封印最高星动物，同星优先高费用，暂时停止其行动。\n汲取：独立施法，对最近动物造成魔法伤害，按实际造成的生命伤害治疗自身；护盾吸收的伤害不提供相应回血，不抽取法力。\n两种技能错开施放，中间保留正常输出窗口。通过多输出点、控制打断与减疗应对；不新增永久控制、储能或其他独立规则。",
+    "damage_multiplier": 1.0
+  },
+  "revenant_knight": {
+    "name": "归魂骑士",
+    "chapter": 2,
+    "role": "精英",
+    "mechanisms": [
+      "回魂",
+      "护盾"
+    ],
+    "rules": {
+      "revive": 0.35,
+      "soul_cooldown": 8.4,
+      "actions": [
+        {
+          "kind": "ward",
+          "power": 0.18,
+          "interval": 9.1,
+          "warning": 1,
+          "recipients": 2,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "回魂：将1名阵亡非首领友军唤回为幽体，保留35%生命、50%攻击，仅普攻，存活14秒；不可再复活。冷却8.4秒。\n护盾：为生命比例最低的最多2名友军提供18%最大生命的护盾，持续5秒。冷却9.1秒。",
+    "counterplay": "优先击杀回魂者，保留后续输出；集火打破护盾，避免分散伤害。",
+    "approved_design": "已确认方案，尚未实装；伤害、预警、幽体属性与持续时间等战斗数值待定。\n房间阵容：归魂骑士×1、烛影怨灵×2、枯骨猎弓手×1；猎弓手仅普攻。\n余爆由烛影怨灵提供：近战接敌，阵亡后在死亡位置预警并造成局部范围伤害。\n归魂骑士使用基础回魂，将阵亡的非首领敌方随从唤回为临时幽体，每名施法者每场一次；同一尸体不能重复利用。\n幽体只有普攻，无装备、额外技能、被动和掉落，不继承余爆，也不能再次被回魂，不形成爆炸或复活循环。\n前排倒下仍留下爆炸与短暂第二轮阻挡。通过战前分散部署、护盾、治疗和清场能力应对；伤害按自动战斗可能命中来平衡，不要求手动拖动躲避。",
+    "damage_multiplier": 1.0
+  },
+  "crypt_conductor": {
+    "name": "墓乐指挥者",
+    "chapter": 2,
+    "role": "精英",
+    "mechanisms": [
+      "分组号令",
+      "召唤"
+    ],
+    "rules": {
+      "actions": [
+        {
+          "kind": "rally",
+          "power": 0.0,
+          "interval": 7.0,
+          "warning": 1.0,
+          "recipients": 2
+        }
+      ],
+      "summon": {
+        "ids": [
+          "skeleton_swordsman",
+          "bone_archer"
+        ],
+        "health": 110,
+        "attack": 10,
+        "active_cap": 4,
+        "interval": 12.6,
+        "warning": 1.0
+      }
+    },
+    "description": "分组号令：交替指挥最多2名近战或远程友军；近战连击两次、每次65%攻击，远程齐射一次、85%攻击；额外攻击不回蓝。冷却7秒。\n召唤：召出2只随从（生命110、攻击10），仅普攻，最多在场4只；主人阵亡时消失，无掉落。冷却12.6秒。",
+    "counterplay": "范围伤害清理随从，优先击杀召唤者；优先击杀或控制发令者。",
+    "approved_design": "已确认方案，尚未实装；号令攻击、召唤属性、数量上限、施法间隔及其他战斗数值待定。\n开局阵容：墓乐指挥者×1、骸骨剑士×1、枯骨猎弓手×1；初始随从仅普攻。\n分组号令：按固定顺序向其他近战友军下达连击、向远程友军下达齐射；沿用正常索敌，发令可打断，缺失组别不转移号令，同类不叠加。\n召唤：在己方合法空位补充预设近战与远程临时随从，复用骸骨剑士、枯骨猎弓手外观，独立配置属性、仅普攻，分别参加对应组别号令。作为技能产物，不新增图鉴种类。\n召唤与发令错开，召唤物出现后正常接敌，不落地立即齐射。沿用基础召唤的在场与每场次数限制，不携带额外被动、不递归施法或额外掉落。\n指挥者死亡后停止发令，已发出的攻击正常结算，召唤物消失且不触发死亡技能。补员不能无限抵消玩家输出，清理初始随从仍有收益。",
+    "damage_multiplier": 1.0
+  },
+  "soul_collector": {
+    "name": "收魂执役",
+    "chapter": 2,
+    "role": "精英",
+    "mechanisms": [
+      "役魂",
+      "枯萎"
+    ],
+    "rules": {
+      "reanimate": 0.3,
+      "soul_cooldown": 8.4,
+      "actions": [
+        {
+          "kind": "blight",
+          "power": 0.25,
+          "interval": 9.1,
+          "warning": 1,
+          "duration": 5
+        }
+      ]
+    },
+    "description": "役魂：将1名阵亡动物的影子变为敌方幽体，保留30%生命、50%攻击，仅普攻，存活14秒；不改变原动物。冷却8.4秒。\n枯萎：当前生命最高的动物受到治疗降低25%，持续5秒，可净化。冷却9.1秒。",
+    "counterplay": "保护残血动物，优先击杀役魂者；净化、护盾，优先击杀减疗来源。",
+    "approved_design": "已确认精英房方案，尚未实装；幽体属性、持续时间、枯萎幅度及其他战斗数值待定。\n精英房阵容：收魂执役×1、墓咒巫师×1、骸骨剑士×2；剑士仅普攻。\n枯萎由墓咒巫师提供：选择当前生命最高的动物，降低其受到的治疗。剑士正面接战，持续施加普攻压力。\n收魂执役保留基础役魂：施法者存活且未被沉默时，将阵亡动物的影子复制成敌方临时幽体，每名施法者每场一次。幽体仅普攻，无装备、技能、被动和额外掉落，不改变原棋子；没有动物阵亡时不发动。\n通过保持全员存活、保护受伤动物或优先处理后排应对，役魂不无限增殖。\n枯萎只来自本房随从，不加入执役自身技能。苍白典狱长房中，执役继续仅使用已确认的役魂，其幽体与首领囚影规则分开、死亡不触发首领反噬。",
+    "damage_multiplier": 1.0
+  },
+  "plague_king": {
+    "name": "疫冕君王",
+    "chapter": 2,
+    "role": "首领",
+    "mechanisms": [
+      "疫种播撒",
+      "疫冕汲取"
+    ],
+    "rules": {
+      "boss": "plague_king"
+    },
+    "description": "已实装机制：\n房间阵容：疫冕君王×1、锁链尸×2；锁链尸仅负责普通近战接战，不附加传染能力，不保留本房其他随从。君王固定后排，保留2×2占地与远程普攻，替换原骨刺爆发、封印、役魂。\n疫种播撒：周期性随机选择一只动物，短暂预警后施加疫种，持续造成魔法伤害；感染者照常攻击、移动和施法。所有感染者（包括继发感染者）经过传播延迟后，向附近本轮尚未感染的动物传播一次；新感染者继续按同样规则传染，允许多代传播。同轮每只动物最多感染一次，不叠层、不因重复接触刷新时间。每次感染有固定结束时间；动物阵亡时感染消失，不额外传播。初始感染者显示带王冠的疫病图标，继发感染者显示普通图标，各感染者传播前显示范围提示。\n疫冕汲取：本轮传播开始后按既定时序读条，不因新增感染重置施法时序。读条期间停止普攻，可被控制或沉默打断；完成时清除所有存活感染者的本轮疫病及待触发传播，按实际回收的感染数量治疗君王，单次治疗有上限，不附带爆炸伤害。被打断后本轮不立即重试，剩余感染按原计时自然结束，尚未完成的传播仍按疫种规则执行。\n本轮疫病全部消失后，经过间隔再开始下一轮；君王死亡时所有感染与待触发传播立即解除。分散后排减少传播；持续治疗和护盾帮助承伤，控制可打断汲取，输出可减少感染轮数；不额外叠加减疗。按近战正常接战后的聚集情况平衡，不要求手动移动。",
+    "approved_design": "已确认方案，尚未实装；疫病伤害、传播范围与延迟、持续时间、技能间隔、回收治疗量及上限等数值待定。\n房间阵容：疫冕君王×1、锁链尸×2；锁链尸仅负责普通近战接战，不附加传染能力，不保留本房其他随从。君王固定后排，保留2×2占地与远程普攻，替换原骨刺爆发、封印、役魂。\n疫种播撒：周期性随机选择一只动物，短暂预警后施加疫种，持续造成魔法伤害；感染者照常攻击、移动和施法。所有感染者（包括继发感染者）经过传播延迟后，向附近本轮尚未感染的动物传播一次；新感染者继续按同样规则传染，允许多代传播。同轮每只动物最多感染一次，不叠层、不因重复接触刷新时间。每次感染有固定结束时间；动物阵亡时感染消失，不额外传播。初始感染者显示带王冠的疫病图标，继发感染者显示普通图标，各感染者传播前显示范围提示。\n疫冕汲取：本轮传播开始后按既定时序读条，不因新增感染重置施法时序。读条期间停止普攻，可被控制或沉默打断；完成时清除所有存活感染者的本轮疫病及待触发传播，按实际回收的感染数量治疗君王，单次治疗有上限，不附带爆炸伤害。被打断后本轮不立即重试，剩余感染按原计时自然结束，尚未完成的传播仍按疫种规则执行。\n本轮疫病全部消失后，经过间隔再开始下一轮；君王死亡时所有感染与待触发传播立即解除。分散后排减少传播；持续治疗和护盾帮助承伤，控制可打断汲取，输出可减少感染轮数；不额外叠加减疗。按近战正常接战后的聚集情况平衡，不要求手动移动。",
+    "boss_params": {
+      "interval": 6.3,
+      "warning": 1.0,
+      "infection_duration": 9.0,
+      "spread_delay": 2.5,
+      "spread_radius": 100.0,
+      "tick_power": 0.14,
+      "recover_at": 6.0,
+      "recover_warning": 1.5,
+      "recover_ratio": 0.025,
+      "recover_cap": 0.1
+    },
+    "damage_multiplier": 1.0
+  },
+  "bell_abomination": {
+    "name": "沉墓巨钟",
+    "chapter": 2,
+    "role": "首领",
+    "mechanisms": [
+      "镇魂钟鸣",
+      "余音回荡"
+    ],
+    "rules": {
+      "boss": "bell_abomination"
+    },
+    "description": "已实装机制：\n房间阵容：沉墓巨钟×1、葬仪鼓手×1、白骨颂唱者×1，移除烛影怨灵。巨钟固定原地、占2×2格，替换原骨刺爆发、轰击、反伤。随从沿用各自新版通用技能：鼓手引导增伤，颂唱者用魂链分担伤害；两者选择最大生命最高的其他友军，在本房支援巨钟。\n镇魂钟鸣：周期性摆动钟锤并蓄力，停止普攻；敲响时对全体动物造成一轮魔法伤害并短暂沉默。沉默只禁止开始新的主动技能，动物仍可移动、普攻、触发被动、积累法力；已释放技能、现存护盾及持续治疗继续生效。满法力保留，沉默结束后按正常自动战斗规则释放技能。\n余音回荡：沉默结束后再产生两次较轻的全体魔法伤害；余音不再次沉默、不刷新控制，每次钟鸣只产生这一组余音，不额外复制或无限叠加。全部余音结束后进入正常接战间歇，再开始下一轮。巨钟死亡时尚未发出的余音立即停止。\n鼓手的增幅只提高钟鸣和余音伤害；停止引导后尚未发出的余音恢复原威力。攻击巨钟也会通过魂链消耗颂唱者。普攻与被动型动物在沉默期间稳定发挥，技能型动物保留法力应对余音。钟声按全场命中平衡，不要求手动躲避。钟锤摆动、三枚依次熄灭的钟纹和沉默图标表达节奏，静音也可辨识。",
+    "approved_design": "已确认方案，尚未实装；伤害、沉默时间、蓄力、余音与轮次间隔等数值待定。\n房间阵容：沉墓巨钟×1、葬仪鼓手×1、白骨颂唱者×1，移除烛影怨灵。巨钟固定原地、占2×2格，替换原骨刺爆发、轰击、反伤。随从沿用各自新版通用技能：鼓手引导增伤，颂唱者用魂链分担伤害；两者选择最大生命最高的其他友军，在本房支援巨钟。\n镇魂钟鸣：周期性摆动钟锤并蓄力，停止普攻；敲响时对全体动物造成一轮魔法伤害并短暂沉默。沉默只禁止开始新的主动技能，动物仍可移动、普攻、触发被动、积累法力；已释放技能、现存护盾及持续治疗继续生效。满法力保留，沉默结束后按正常自动战斗规则释放技能。\n余音回荡：沉默结束后再产生两次较轻的全体魔法伤害；余音不再次沉默、不刷新控制，每次钟鸣只产生这一组余音，不额外复制或无限叠加。全部余音结束后进入正常接战间歇，再开始下一轮。巨钟死亡时尚未发出的余音立即停止。\n鼓手的增幅只提高钟鸣和余音伤害；停止引导后尚未发出的余音恢复原威力。攻击巨钟也会通过魂链消耗颂唱者。普攻与被动型动物在沉默期间稳定发挥，技能型动物保留法力应对余音。钟声按全场命中平衡，不要求手动躲避。钟锤摆动、三枚依次熄灭的钟纹和沉默图标表达节奏，静音也可辨识。",
+    "boss_params": {
+      "interval": 5.6,
+      "warning": 1.8,
+      "bell_power": 0.8,
+      "silence": 1.5,
+      "echo_power": 0.38,
+      "echo_interval": 1.7,
+      "rest": 3.0
+    },
+    "damage_multiplier": 1.0
+  },
+  "pale_archivist": {
+    "name": "苍白典狱长",
+    "chapter": 2,
+    "role": "首领",
+    "mechanisms": [
+      "禁狱复写",
+      "破卷反噬"
+    ],
+    "rules": {
+      "boss": "pale_archivist"
+    },
+    "description": "已实装机制：\n房间阵容：苍白典狱长×1、幽狱看守×1、收魂执役×1；本房移除白骨颂唱者。典狱长固定后排，占2×2格，保留远程普攻，替换原骨刺爆发、封印、反伤。幽狱看守保留封印，收魂执役保留役魂。\n禁狱复写：周期性随机记录两只不同的存活动物，清楚预警后在敌方前排合法空位生成对应囚影；原动物照常行动。存活动物不足两只时按实际数量生成，无合法空位则少生成。囚影复制外观、普攻方式和射程，并从原动物的基础战斗技能中选取一种合资格技能，每只囚影最多释放一次；仅允许伤害、治疗、护盾或普通控制，无合资格技能则仅普攻。复合技能含经济、永久成长、复活或召唤等禁用效果时整项排除。囚影不携带装备、专长或额外被动，其生命和技能威力独立配置，不复制玩家叠加的训练与永久成长数值。\n场上最多同时存在两只囚影；本批全部消失后经过间隔才开启下一轮，不持续追加。囚影采用苍白配色，名称显示“囚影·动物名”，技能栏展示本次实际复制的技能，属于技能产物、不新增敌人图鉴条目。\n破卷反噬：囚影与典狱长之间显示档案符文连线；每只囚影被击败时连线断裂、书页焚毁，对典狱长造成一次反噬伤害。囚影不额外掉落金币或装备。典狱长死亡时立即清除囚影并停止复写；这种清除不触发反噬。\n收魂执役的幽体来自阵亡动物，只会普攻；它不属于禁狱复写囚影，不占囚影名额，也不触发破卷反噬。两种产物使用不同名称与外观标记。动物依照正常索敌和技能规则自动接战，不要求玩家在战斗中手动移动或指定目标。",
+    "approved_design": "已确认方案，尚未实装；囚影基础属性、反噬伤害、施法与轮次间隔等数值待定。\n房间阵容：苍白典狱长×1、幽狱看守×1、收魂执役×1；本房移除白骨颂唱者。典狱长固定后排，占2×2格，保留远程普攻，替换原骨刺爆发、封印、反伤。幽狱看守保留封印，收魂执役保留役魂。\n禁狱复写：周期性随机记录两只不同的存活动物，清楚预警后在敌方前排合法空位生成对应囚影；原动物照常行动。存活动物不足两只时按实际数量生成，无合法空位则少生成。囚影复制外观、普攻方式和射程，并从原动物的基础战斗技能中选取一种合资格技能，每只囚影最多释放一次；仅允许伤害、治疗、护盾或普通控制，无合资格技能则仅普攻。复合技能含经济、永久成长、复活或召唤等禁用效果时整项排除。囚影不携带装备、专长或额外被动，其生命和技能威力独立配置，不复制玩家叠加的训练与永久成长数值。\n场上最多同时存在两只囚影；本批全部消失后经过间隔才开启下一轮，不持续追加。囚影采用苍白配色，名称显示“囚影·动物名”，技能栏展示本次实际复制的技能，属于技能产物、不新增敌人图鉴条目。\n破卷反噬：囚影与典狱长之间显示档案符文连线；每只囚影被击败时连线断裂、书页焚毁，对典狱长造成一次反噬伤害。囚影不额外掉落金币或装备。典狱长死亡时立即清除囚影并停止复写；这种清除不触发反噬。\n收魂执役的幽体来自阵亡动物，只会普攻；它不属于禁狱复写囚影，不占囚影名额，也不触发破卷反噬。两种产物使用不同名称与外观标记。动物依照正常索敌和技能规则自动接战，不要求玩家在战斗中手动移动或指定目标。",
+    "boss_params": {
+      "interval": 7.0,
+      "warning": 1.5,
+      "shadows": 2,
+      "shadow_health": 140,
+      "shadow_attack": 12,
+      "shadow_skill_power": 0.6,
+      "backlash": 0.04,
+      "shadow_skill_cooldown": 4.2
+    },
+    "damage_multiplier": 1.0
+  }
+}

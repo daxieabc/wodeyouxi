@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/battle_stats/battle_stats.gd" id="1_script"]
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="2_unit"]
+[ext_resource type="Resource" path="res://data/enemies/zombie.tres" id="3_slime"]
+
+[resource]
+script = ExtResource("1_script")
+weight = 3.0
+gold_reward_min = 5
+gold_reward_max = 8
+xp_reward = 4
+enemies = Array[ExtResource("2_unit")]([ExtResource("3_slime"), ExtResource("3_slime")])
+enemies_position = Array[Vector2i]([Vector2i(2, 0), Vector2i(5, 0)])

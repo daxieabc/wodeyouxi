@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cqudsyk36crsy"]
+
+[ext_resource type="Script" path="res://scenes/reroll_button/reroll_button.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/sfx/interface/reroll.wav" id="2"]
+
+[node name="RerollButton" type="Button"]
+custom_minimum_size = Vector2(113, 42)
+texture_filter = 1
+mouse_default_cursor_shape = 2
+text = "刷新 2金"
+script = ExtResource("1")
+reroll_sound = ExtResource("2")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

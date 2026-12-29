@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/_effects/attack_smear_effect.tscn" id="2_melee"]
+[ext_resource type="Texture2D" path="res://assets/units/enemies/classic/skeleton_mage.png" id="3_tex"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/ring_ring_fireball.tscn" id="4_spell"]
+
+[resource]
+script = ExtResource("1_script")
+name = "Skeleton Mage"
+skin_texture = ExtResource("3_tex")
+team = 1
+max_health = Array[int]([8, 12, 16])
+attack_damage = Array[int]([5, 8, 10])
+attack_speed = 0.7
+attack_range = 3
+ranged_attack = ExtResource("4_spell")

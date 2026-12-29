@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://c0gdg1d6v1drn"]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "普通僵尸"
+skin_texture_path = "res://assets/units/core/enemies/zombie/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/zombie/tier1_frames.tres"
+team = 1
+max_health = Array[int]([32, 53, 85])
+attack_damage = Array[int]([4, 6, 10])
+attack_speed = 0.8
+attack_range = 1
+armor = 3
+magic_resist = 1
+sprite_content_extent = 110.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+body_size = 1
+
+metadata/enemy_balance_v2 = true

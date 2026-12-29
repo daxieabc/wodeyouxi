@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/goblin_spark.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "残纱幽魂"
+unit_id = "ghost_bride"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/ghost_bride/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/ghost_bride/tier1_frames.tres"
+max_health = Array[int]([92, 152, 244])
+attack_damage = Array[int]([9, 15, 24])
+attack_speed = 0.85
+armor = 5
+magic_resist = 10
+attack_range = 2
+body_size = 1
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 108.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true

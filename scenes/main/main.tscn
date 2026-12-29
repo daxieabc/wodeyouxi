@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://d1pyadagwgwat"]
+
+[ext_resource type="Script" uid="uid://mcs3e4sc4hqh" path="res://scenes/main/main.gd" id="1_main"]
+[ext_resource type="Texture2D" path="res://assets/ui/main_menu/pixel_gouache_trail_background.png" id="2_background"]
+[ext_resource type="Script" path="res://scenes/main/trail_backdrop.gd" id="3_breeze"]
+
+[node name="MainMenu" type="Control" unique_id=502884503]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="TextureRect" parent="." unique_id=184812527]
+script = ExtResource("3_breeze")
+layout_mode = 0
+mouse_filter = 2
+texture = ExtResource("2_background")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="SaveSlotsButton" type="Button" parent="." unique_id=464014243]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 30.0
+offset_right = 260.0
+offset_bottom = 118.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 22
+text = "1"
+alignment = 0
+
+[node name="Title" type="Label" parent="." unique_id=841242930]
+layout_mode = 0
+offset_left = 780.0
+offset_top = 164.0
+offset_right = 1244.0
+offset_bottom = 246.0
+theme_override_colors/font_color = Color(0.18, 0.33, 0.28, 1)
+theme_override_colors/font_shadow_color = Color(0.76, 0.84, 0.69, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 50
+text = "动物远征队"
+
+[node name="MenuContainer" type="Control" parent="." unique_id=884761489]
+anchors_preset = 0
+offset_left = 788.0
+offset_top = 264.0
+offset_right = 1236.0
+offset_bottom = 702.0
+mouse_filter = 2
+
+[node name="StartButton" type="Button" parent="MenuContainer" unique_id=438650748]
+custom_minimum_size = Vector2(372, 64)
+layout_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 30
+text = "新的旅程"
+
+[node name="ContinueButton" type="Button" parent="MenuContainer" unique_id=517011145]
+custom_minimum_size = Vector2(372, 52)
+layout_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "继续旅程"
+
+[node name="SettingsButton" type="Button" parent="MenuContainer" unique_id=1963663582]
+custom_minimum_size = Vector2(372, 44)
+layout_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "设置"
+
+[node name="ExitButton" type="Button" parent="MenuContainer" unique_id=724094451]
+custom_minimum_size = Vector2(372, 44)
+layout_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "退出游戏"
+
+[connection signal="pressed" from="MenuContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="MenuContainer/ContinueButton" to="." method="_on_continue_button_pressed"]
+[connection signal="pressed" from="MenuContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MenuContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+

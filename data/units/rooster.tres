@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/rooster_feather.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "公鸡"
+unit_id = "rooster"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/rooster/portrait.tres"
+sprite_frames_path = "res://assets/animals/rooster/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/rooster/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/rooster/tier3_frames.tres"
+max_health = Array[int]([38, 68, 119])
+attack_damage = Array[int]([6, 10, 18])
+attack_speed = 1.05
+armor = 6
+attack_range = 3
+ranged_attack = ExtResource("6")
+magic_resist = 5
+starting_mana = 0
+max_mana = 70
+ability_power = 0
+sprite_content_extent = 70.0
+tier2_content_extent = 73.64157473502054
+tier3_content_extent = 72.00098590160702
+sprite_anchor = Vector2(0.5, 0.8521739130434783)
+body_size = 1
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")

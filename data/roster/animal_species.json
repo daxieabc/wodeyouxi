@@ -1,0 +1,263 @@
+[
+  {
+    "id": "species_feline",
+    "name": "猫族",
+    "required_ids": [
+      "orange_cat",
+      "calico_cat",
+      "ragdoll",
+      "lion",
+      "snow_leopard",
+      "tiger",
+      "black_cat"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "critical",
+    "amounts": [
+      0.06,
+      0.12,
+      0.2
+    ],
+    "description": "2/4/6种：全体友军暴击率额外提高6%/12%/20%，基础暴击伤害不变。"
+  },
+  {
+    "id": "species_canine",
+    "name": "犬族",
+    "required_ids": [
+      "beagle",
+      "shiba",
+      "corgi",
+      "fennec",
+      "wolf",
+      "arctic_fox",
+      "husky"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "attack_speed",
+    "amounts": [
+      0.08,
+      0.16,
+      0.26
+    ],
+    "description": "2/4/6种：全体友军攻击速度提高8%/16%/26%。"
+  },
+  {
+    "id": "species_bird",
+    "name": "鸟族",
+    "required_ids": [
+      "duck",
+      "penguin",
+      "crow",
+      "rooster",
+      "owl",
+      "parrot",
+      "ostrich",
+      "red_crowned_crane"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "ability_power",
+    "amounts": [
+      0.1,
+      0.2,
+      0.32
+    ],
+    "description": "2/4/6种：全体友军法强提高10%/20%/32%。"
+  },
+  {
+    "id": "species_bear",
+    "name": "熊族",
+    "required_ids": [
+      "black_bear",
+      "panda",
+      "brown_bear",
+      "polar_bear"
+    ],
+    "thresholds": [
+      2,
+      3,
+      4
+    ],
+    "effect": "damage_reduction",
+    "amounts": [
+      0.05,
+      0.09,
+      0.14
+    ],
+    "description": "2/3/4种：全体友军受到的伤害降低5%/9%/14%。"
+  },
+  {
+    "id": "species_glires",
+    "name": "啮形",
+    "required_ids": [
+      "mouse",
+      "squirrel",
+      "chinchilla",
+      "capybara",
+      "beaver",
+      "rabbit",
+      "lop_rabbit"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "opening_mana",
+    "amounts": [
+      8,
+      16,
+      25
+    ],
+    "description": "2/4/6种：全体友军开战时获得8/16/25点法力，无主动技能的动物不受益。"
+  },
+  {
+    "id": "species_ungulate",
+    "name": "蹄兽",
+    "required_ids": [
+      "goat",
+      "zebra",
+      "pig",
+      "deer",
+      "alpaca",
+      "sheep",
+      "cow"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "armor",
+    "amounts": [
+      8,
+      16,
+      24
+    ],
+    "description": "2/4/6种：全体友军护甲提高8/16/24点。"
+  },
+  {
+    "id": "species_giant",
+    "name": "巨兽",
+    "required_ids": [
+      "rhino",
+      "hippo",
+      "elephant",
+      "giraffe"
+    ],
+    "thresholds": [
+      2,
+      3,
+      4
+    ],
+    "effect": "max_health",
+    "amounts": [
+      0.1,
+      0.18,
+      0.28
+    ],
+    "description": "2/3/4种：全体友军最大生命提高10%/18%/28%，仅本场生效。"
+  },
+  {
+    "id": "species_primate",
+    "name": "猿猴",
+    "required_ids": [
+      "gorilla",
+      "macaque",
+      "golden_monkey"
+    ],
+    "thresholds": [
+      2,
+      3
+    ],
+    "effect": "attack_damage",
+    "amounts": [
+      0.1,
+      0.18
+    ],
+    "description": "2/3种：全体友军攻击力提高10%/18%。"
+  },
+  {
+    "id": "species_herpetile",
+    "name": "两栖爬行",
+    "required_ids": [
+      "turtle",
+      "frog",
+      "gecko",
+      "crocodile"
+    ],
+    "thresholds": [
+      2,
+      3,
+      4
+    ],
+    "effect": "magic_resist",
+    "amounts": [
+      8,
+      16,
+      24
+    ],
+    "description": "2/3/4种：全体友军魔抗提高8/16/24点。"
+  },
+  {
+    "id": "species_marine",
+    "name": "海族",
+    "required_ids": [
+      "otter",
+      "crab",
+      "seal",
+      "dolphin",
+      "manatee",
+      "orca",
+      "blue_whale"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "healing_shield",
+    "amounts": [
+      0.1,
+      0.2,
+      0.32
+    ],
+    "description": "2/4/6种：全体友军造成的治疗与给予的护盾提高10%/20%/32%。"
+  },
+  {
+    "id": "species_rare",
+    "name": "珍兽",
+    "required_ids": [
+      "red_panda",
+      "raccoon",
+      "sloth",
+      "koala",
+      "kangaroo",
+      "hedgehog",
+      "meerkat"
+    ],
+    "thresholds": [
+      2,
+      4,
+      6
+    ],
+    "effect": "opening_shield",
+    "amounts": [
+      0.08,
+      0.14,
+      0.22
+    ],
+    "description": "2/4/6种：全体友军开战时获得自身最大生命8%/14%/22%的护盾，持续8秒。"
+  }
+]

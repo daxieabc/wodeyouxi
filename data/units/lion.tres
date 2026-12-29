@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "狮子"
+unit_id = "lion"
+rarity = 3
+gold_cost = 4
+skin_texture_path = "res://assets/animals/lion/portrait.tres"
+sprite_frames_path = "res://assets/animals/lion/tier1_frames.tres"
+max_health = Array[int]([94, 169, 296])
+attack_damage = Array[int]([15, 25, 43])
+attack_speed = 0.95
+armor = 15
+magic_resist = 12
+attack_range = 1
+starting_mana = 0
+max_mana = 80
+ability_power = 0
+tier2_frames_path = "res://assets/animals/lion/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/lion/tier3_frames.tres"
+sprite_content_extent = 81.8764587525151
+tier2_content_extent = 82.41741357234315
+tier3_content_extent = 78.05396153326427
+sprite_anchor = Vector2(0.5, 0.8479166666666668)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")

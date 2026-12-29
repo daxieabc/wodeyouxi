@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[resource]
+script = ExtResource("stats")
+name = "哈士奇"
+unit_id = "husky"
+rarity = 2
+gold_cost = 3
+skin_texture_path = "res://assets/animals/husky/portrait.tres"
+sprite_frames_path = "res://assets/animals/husky/tier1_frames.tres"
+visual_scale = 1.0
+max_health = Array[int]([65, 116, 204])
+attack_damage = Array[int]([12, 20, 36])
+attack_speed = 1.15
+armor = 12
+magic_resist = 10
+attack_range = 1
+starting_mana = 0
+max_mana = 0
+ability_power = 0
+tier2_frames_path = "res://assets/animals/husky/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/husky/tier3_frames.tres"
+sprite_content_extent = 68.0
+tier2_content_extent = 68.0
+tier3_content_extent = 74.37735849056604
+sprite_anchor = Vector2(0.5, 0.8519999999999999)
+body_size = 1

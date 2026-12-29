@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[resource]
+script = ExtResource("1")
+name = "沙海掠夺者"
+unit_id = "sand_bandit"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/sand_bandit/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/sand_bandit/tier1_frames.tres"
+max_health = Array[int]([93, 154, 246])
+attack_damage = Array[int]([13, 21, 32])
+attack_speed = 0.6
+armor = 16
+magic_resist = 5
+attack_range = 1
+body_size = 1
+sprite_content_extent = 111.0
+sprite_anchor = Vector2(0.5, 0.8486842105263158)
+
+metadata/enemy_balance_v2 = true

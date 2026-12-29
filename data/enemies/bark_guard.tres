@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "腐木盾尸"
+unit_id = "bark_guard"
+rarity = 2
+skin_texture_path = "res://assets/units/core/enemies/bark_guard/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/bark_guard/tier1_frames.tres"
+team = 1
+max_health = Array[int]([86, 143, 229])
+attack_damage = Array[int]([7, 11, 18])
+attack_speed = 0.65
+armor = 20
+magic_resist = 5
+attack_range = 1
+sprite_content_extent = 108.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+body_size = 2
+
+metadata/enemy_balance_v2 = true

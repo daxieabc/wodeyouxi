@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "河马"
+unit_id = "hippo"
+rarity = 2
+gold_cost = 3
+skin_texture_path = "res://assets/animals/hippo/portrait.tres"
+sprite_frames_path = "res://assets/animals/hippo/tier1_frames.tres"
+visual_scale = 1.0
+max_health = Array[int]([141, 255, 445])
+attack_damage = Array[int]([17, 29, 50])
+attack_speed = 0.75
+armor = 22
+magic_resist = 16
+attack_range = 1
+starting_mana = 0
+max_mana = 80
+ability_power = 0
+tier2_frames_path = "res://assets/animals/hippo/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/hippo/tier3_frames.tres"
+sprite_content_extent = 64.54700854700856
+tier2_content_extent = 70.7844827586207
+tier3_content_extent = 72.0
+sprite_anchor = Vector2(0.5, 0.8477272727272727)
+body_size = 2
+
+ability = ExtResource("animal_skill")

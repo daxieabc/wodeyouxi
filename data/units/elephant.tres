@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("stats")
+name = "大象"
+unit_id = "elephant"
+rarity = 4
+gold_cost = 5
+skin_texture_path = "res://assets/animals/elephant/portrait.tres"
+sprite_frames_path = "res://assets/animals/elephant/tier1_frames.tres"
+visual_scale = 1.0
+max_health = Array[int]([260, 468, 819])
+attack_damage = Array[int]([30, 51, 89])
+attack_speed = 0.7
+armor = 34
+magic_resist = 24
+attack_range = 1
+starting_mana = 0
+max_mana = 100
+ability_power = 0
+tier2_frames_path = "res://assets/animals/elephant/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/elephant/tier3_frames.tres"
+sprite_content_extent = 70.5923076923077
+tier2_content_extent = 69.52671755725191
+tier3_content_extent = 73.0
+sprite_anchor = Vector2(0.5, 0.8489130434782608)
+body_size = 2
+
+ability = ExtResource("animal_skill")

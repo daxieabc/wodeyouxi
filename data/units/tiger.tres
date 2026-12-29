@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/tiger_claw_wave.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "老虎"
+unit_id = "tiger"
+rarity = 4
+gold_cost = 5
+skin_texture_path = "res://assets/animals/tiger/portrait.tres"
+sprite_frames_path = "res://assets/animals/tiger/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/tiger/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/tiger/tier3_frames.tres"
+max_health = Array[int]([120, 216, 378])
+attack_damage = Array[int]([25, 41, 71])
+attack_speed = 1.2
+armor = 14
+attack_range = 1
+ranged_attack = ExtResource("6")
+magic_resist = 10
+starting_mana = 0
+max_mana = 90
+ability_power = 0
+sprite_content_extent = 168.90532544378698
+tier2_content_extent = 165.97633136094674
+tier3_content_extent = 164.97619047619048
+sprite_anchor = Vector2(0.5, 0.8511363636363637)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")

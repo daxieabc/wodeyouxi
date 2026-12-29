@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/zombie_spit.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+name = "提灯尸"
+unit_id = "lantern_zombie"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/lantern_zombie/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/lantern_zombie/tier1_frames.tres"
+team = 1
+max_health = Array[int]([70, 116, 186])
+attack_damage = Array[int]([8, 14, 20])
+attack_speed = 1.0
+armor = 3
+magic_resist = 16
+attack_range = 4
+ranged_attack = ExtResource("4")
+sprite_content_extent = 108.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+body_size = 1
+
+metadata/enemy_balance_v2 = true

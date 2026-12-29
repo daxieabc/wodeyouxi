@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/leaders/portraits_v44/priest.png" id="1_portrait"]
+[ext_resource type="Script" path="res://data/character/character_stats.gd" id="2_stats"]
+
+[resource]
+script = ExtResource("2_stats")
+character_name = "艾琳"
+profession = "牧师"
+backstory = "小镇诊所的牧师，习惯把药草和绷带装满挎包。她将诊所交给学徒，踏上远征寻找失传的疗方，也为路上无处求助的生命留一盏灯。"
+hero_id = "priest"
+description = "温柔祷言，守护濒危伙伴"
+passive_description = "仁心 · 治疗量＋25%\n动物、装备和领队均生效"
+portrait = ExtResource("1_portrait")
+init_hp = 3
+init_gold = 10

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+name = "夜巡尸"
+unit_id = "night_stalker"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/night_stalker/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/night_stalker/tier1_frames.tres"
+team = 1
+max_health = Array[int]([72, 118, 190])
+attack_damage = Array[int]([8, 14, 20])
+attack_speed = 1.2
+armor = 3
+magic_resist = 7
+attack_range = 1
+sprite_content_extent = 112.0
+sprite_anchor = Vector2(0.5, 0.8472222222222222)
+body_size = 1
+
+metadata/enemy_balance_v2 = true

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3 uid="uid://c27uwo8ud6jck"]
+
+[ext_resource type="Texture2D" path="res://assets/leaders/gouache_v1/warrior_portrait.png" id="1_5bdxe"]
+[ext_resource type="Script" uid="uid://dqo7hgv055f1w" path="res://data/character/character_stats.gd" id="1_fr518"]
+
+[resource]
+script = ExtResource("1_fr518")
+character_name = "马洛"
+profession = "战士"
+backstory = "边境车队的护卫，曾为救一群被遗弃的动物错过撤离。如今他带着修补的旧剑重走商道，想让每个落后的伙伴都能平安回家。"
+hero_id = "warrior"
+description = "稳住阵线，守护伙伴"
+passive_description = "全队生命＋8%\n开场前两行护甲、魔抗＋4"
+portrait = ExtResource("1_5bdxe")
+init_hp = 3
+init_gold = 8
+metadata/_custom_type_script = "uid://dqo7hgv055f1w"

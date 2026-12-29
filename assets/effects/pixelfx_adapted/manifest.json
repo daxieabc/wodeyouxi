@@ -1,0 +1,489 @@
+{
+  "upstream": "https://github.com/winkidney/pixelfx-godot",
+  "commit": "88eeaaf3033987843265eb81f6061510c0dd664d",
+  "license": "MIT",
+  "effects": {
+    "paw": {
+      "source_id": "melee/claw-swipe",
+      "resource": "res://assets/effects/pixelfx_adapted/paw.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 36,
+      "bounds": [
+        8,
+        18,
+        37,
+        54
+      ],
+      "frames": 7,
+      "fps": 32,
+      "duration": 0.21875,
+      "counts": [
+        103,
+        230,
+        261,
+        233,
+        200,
+        156,
+        0
+      ],
+      "sha256": "c6e21e7ca7324348cd44a47af2890f5a41efdfbb5a69d72d40517d95e4879991"
+    },
+    "hit": {
+      "source_id": "impacts/hit-spark",
+      "resource": "res://assets/effects/pixelfx_adapted/hit.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 34,
+      "bounds": [
+        25,
+        22,
+        59,
+        40
+      ],
+      "frames": 7,
+      "fps": 34,
+      "duration": 0.20588235294117646,
+      "counts": [
+        61,
+        59,
+        17,
+        13,
+        15,
+        13,
+        0
+      ],
+      "sha256": "a1d9678a3e0f90c6b1f03f7cf64eea639668d2a227a23afdcc8aae3717728970"
+    },
+    "thump": {
+      "source_id": "impacts/blunt-hit",
+      "resource": "res://assets/effects/pixelfx_adapted/thump.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 44,
+      "bounds": [
+        14,
+        9,
+        55,
+        53
+      ],
+      "frames": 9,
+      "fps": 30,
+      "duration": 0.3,
+      "counts": [
+        256,
+        245,
+        241,
+        166,
+        183,
+        197,
+        196,
+        180,
+        0
+      ],
+      "sha256": "4279121a025f56f1839b824d170538c080e7efe6bd86780ead719f97f99412d2"
+    },
+    "water": {
+      "source_id": "water/splash",
+      "resource": "res://assets/effects/pixelfx_adapted/water.tres",
+      "origin": [
+        32,
+        40
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 47,
+      "bounds": [
+        6,
+        19,
+        53,
+        50
+      ],
+      "frames": 12,
+      "fps": 26,
+      "duration": 0.46153846153846156,
+      "counts": [
+        107,
+        161,
+        184,
+        156,
+        122,
+        143,
+        160,
+        186,
+        195,
+        206,
+        213,
+        0
+      ],
+      "sha256": "415e988071bee6fd2ffa2674469128a9f8afe3d5f95da859efa0b650bbcc575a"
+    },
+    "frost": {
+      "source_id": "ice/snowflake-burst",
+      "resource": "res://assets/effects/pixelfx_adapted/frost.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 45,
+      "bounds": [
+        8,
+        12,
+        53,
+        53
+      ],
+      "frames": 12,
+      "fps": 26,
+      "duration": 0.46153846153846156,
+      "counts": [
+        100,
+        132,
+        132,
+        120,
+        128,
+        91,
+        110,
+        96,
+        88,
+        107,
+        104,
+        0
+      ],
+      "sha256": "38507c21df26ed67bb7d82c51a98c7c2fb5bb58d513b3d45cc93249621a6bf99"
+    },
+    "toxin": {
+      "source_id": "nature/acid-splash",
+      "resource": "res://assets/effects/pixelfx_adapted/toxin.tres",
+      "origin": [
+        32,
+        42
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 47,
+      "bounds": [
+        7,
+        23,
+        54,
+        45
+      ],
+      "frames": 11,
+      "fps": 25,
+      "duration": 0.44,
+      "counts": [
+        59,
+        137,
+        128,
+        77,
+        73,
+        74,
+        102,
+        117,
+        128,
+        136,
+        0
+      ],
+      "sha256": "1bac97a908d5fe2b37496257342382f92bc7adbecffd1220aa5ef4567a18b8ad"
+    },
+    "heal": {
+      "source_id": "holy/heal-aoe",
+      "resource": "res://assets/effects/pixelfx_adapted/heal.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 29,
+      "bounds": [
+        17,
+        16,
+        46,
+        41
+      ],
+      "frames": 13,
+      "fps": 26,
+      "duration": 0.5,
+      "counts": [
+        24,
+        74,
+        116,
+        127,
+        123,
+        110,
+        115,
+        47,
+        11,
+        9,
+        5,
+        3,
+        0
+      ],
+      "sha256": "26fc3f9b6d0aff182a80e0ae2358112cf65d1bf36663b90d807b9e879424bf2f"
+    },
+    "block": {
+      "source_id": "impacts/shield-block",
+      "resource": "res://assets/effects/pixelfx_adapted/block.tres",
+      "origin": [
+        32,
+        32
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 41,
+      "bounds": [
+        20,
+        11,
+        60,
+        52
+      ],
+      "frames": 11,
+      "fps": 25,
+      "duration": 0.44,
+      "counts": [
+        478,
+        369,
+        374,
+        374,
+        368,
+        359,
+        359,
+        359,
+        359,
+        359,
+        0
+      ],
+      "sha256": "ec5bc93bbb94dacbc3b422e35dad329c3b526c4b1a9efab75ddc65374be63413"
+    },
+    "leaf_wind": {
+      "source_id": "nature/leaf-storm",
+      "resource": "res://assets/effects/pixelfx_adapted/leaf_wind.tres",
+      "origin": [
+        32,
+        47
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 44,
+      "bounds": [
+        11,
+        12,
+        55,
+        51
+      ],
+      "frames": 13,
+      "fps": 25,
+      "duration": 0.52,
+      "counts": [
+        255,
+        267,
+        266,
+        226,
+        235,
+        238,
+        248,
+        258,
+        229,
+        252,
+        225,
+        222,
+        0
+      ],
+      "sha256": "893aff801e2acbce7623869fbd14688b6d89ad7024853d9d60552fb773d03f17"
+    },
+    "starfall": {
+      "source_id": "arcane/star-fall",
+      "resource": "res://assets/effects/pixelfx_adapted/starfall.tres",
+      "origin": [
+        44,
+        55
+      ],
+      "frame_size": [
+        88,
+        88
+      ],
+      "painted_span": 74,
+      "bounds": [
+        6,
+        23,
+        80,
+        57
+      ],
+      "frames": 17,
+      "fps": 24,
+      "duration": 0.7083333333333334,
+      "counts": [
+        52,
+        76,
+        117,
+        128,
+        158,
+        154,
+        159,
+        167,
+        160,
+        132,
+        108,
+        104,
+        80,
+        62,
+        33,
+        14,
+        0
+      ],
+      "sha256": "a4bfd2915c31d119e035288fd5489d13662aed77fbc0bb1de98d2f429096597a"
+    },
+    "bloom": {
+      "source_id": "nature/healing-bloom",
+      "resource": "res://assets/effects/pixelfx_adapted/bloom.tres",
+      "origin": [
+        32,
+        47
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 46,
+      "bounds": [
+        6,
+        2,
+        51,
+        48
+      ],
+      "frames": 14,
+      "fps": 24,
+      "duration": 0.5833333333333334,
+      "counts": [
+        143,
+        148,
+        162,
+        156,
+        167,
+        169,
+        176,
+        178,
+        181,
+        200,
+        208,
+        176,
+        152,
+        0
+      ],
+      "sha256": "8fd73d938ade40ca8430b076b479c2bffe031485d8acdac97929139d0b1f83bd"
+    },
+    "quake": {
+      "source_id": "impacts/ground-slam",
+      "resource": "res://assets/effects/pixelfx_adapted/quake.tres",
+      "origin": [
+        44,
+        52
+      ],
+      "frame_size": [
+        88,
+        88
+      ],
+      "painted_span": 73,
+      "bounds": [
+        8,
+        21,
+        81,
+        57
+      ],
+      "frames": 14,
+      "fps": 26,
+      "duration": 0.5384615384615384,
+      "counts": [
+        86,
+        159,
+        203,
+        259,
+        294,
+        312,
+        327,
+        349,
+        363,
+        397,
+        425,
+        454,
+        471,
+        0
+      ],
+      "sha256": "c856515ac8673faeb55f65da6c32bda6c685ef10d4328c6c16e9ba3fc6528b4b"
+    },
+    "summon": {
+      "source_id": "spawn/spawn-portal",
+      "resource": "res://assets/effects/pixelfx_adapted/summon.tres",
+      "origin": [
+        32,
+        40
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "painted_span": 48,
+      "bounds": [
+        6,
+        16,
+        54,
+        47
+      ],
+      "frames": 17,
+      "fps": 24,
+      "duration": 0.7083333333333334,
+      "counts": [
+        168,
+        174,
+        166,
+        153,
+        143,
+        151,
+        157,
+        166,
+        158,
+        189,
+        217,
+        234,
+        235,
+        267,
+        269,
+        281,
+        0
+      ],
+      "sha256": "7fd9e6573d7a7cf72d8351abc7f955937637e903df69a9a07500f731e457705f"
+    }
+  }
+}

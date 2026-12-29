@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3 uid="uid://bkwys7ej8hel7"]
+
+[ext_resource type="Texture2D" path="res://assets/leaders/gouache_v1/wizard_portrait.png" id="1_g0u2i"]
+[ext_resource type="Script" uid="uid://dqo7hgv055f1w" path="res://data/character/character_stats.gd" id="1_rfxw7"]
+
+[resource]
+script = ExtResource("1_rfxw7")
+character_name = "诺亚"
+profession = "法师"
+backstory = "离开学院的年轻法师，在废弃观星台发现了异变前的记录。他相信动物能感知人类忽略的征兆，便追随伙伴的脚步寻找灾变源头。"
+hero_id = "wizard"
+description = "预备奥术，星陨破阵"
+passive_description = "开场额外20%最大法力\n使用法强的动物法强＋15"
+portrait = ExtResource("1_g0u2i")
+init_hp = 3
+init_gold = 12
+metadata/_custom_type_script = "uid://dqo7hgv055f1w"

@@ -1,0 +1,55 @@
+# Godot rebuilds this cache. Keep *.import and *.uid alongside the sources.
+/.godot/
+/override.cfg
+/export_credentials.cfg
+/export_templates/
+/feature_profiles/
+/text_editor_themes/
+*.translation
+
+# Local test profiles, capture files and builds
+/AnimalExpeditionPixel/
+/.tutorial_qa/
+/.source-check/
+/artifacts/**
+!/artifacts/**/
+!/artifacts/.gdignore
+!/artifacts/animal_combat_animation_20261102/reviews/.gdignore
+!/artifacts/animal_combat_animation_20261102/body_installation/.gdignore
+!/artifacts/dolphin_rear_reference_fix_20261109/.gdignore
+!/artifacts/transition_perf_20261214/.gdignore
+/assets/animals_preview/
+/delivery/
+/outputs/
+/build/
+/dist/
+*.exe
+*.pck
+*.log
+*.tmp
+*.zip
+*.bak
+*.tmp.*
+*.import~
+*.gd~
+
+# Local tooling
+/.agents/
+/skills-lock.json
+/.codex/
+/.idea/
+/.vscode/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+/tools/animal_skill_fx/staged/
+/tools/animal_skill_fx/package/
+
+# Local production notes, design workbooks and account preferences
+/AGENTS.md
+/docs/

@@ -1,0 +1,2650 @@
+[
+  {
+    "id": "orange_cat",
+    "name": "橘猫",
+    "rarity": 0,
+    "cost": 1,
+    "role": "近战开场破口；用一轮接敌攻势换取前期优势",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "orange_cat",
+        "name": "抢先扑击",
+        "description": "首次接敌追加90/105/120%攻击的物理伤害，并提高30/36/42%攻速，持续4秒。每场一次。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "calico_cat",
+    "name": "三花猫",
+    "rarity": 1,
+    "cost": 2,
+    "role": "高血破口与有限追击；打开完整敌人后继续完成一轮近战攻势",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "calico_cat",
+        "name": "初见花爪",
+        "description": "首次命中生命不低于70%的敌人，追加85%攻击的物理伤害；随后4秒内再追击2次，每次45%攻击。换目标丢失花痕。"
+      },
+      {
+        "kind": "passive",
+        "mode": "calico_cat",
+        "name": "连爪补势",
+        "description": "连续普攻同一目标4次，追加70%攻击的物理伤害；换目标或4秒未命中清空计数。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "ragdoll",
+    "name": "布偶猫",
+    "rarity": 2,
+    "cost": 3,
+    "role": "有效治疗日记",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "ragdoll",
+        "name": "陪伴照护",
+        "description": "治疗范围内生命比例最低的受伤友军，治疗量包含自身累计的永久治疗成长。",
+        "mana": 70,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "ragdoll",
+        "name": "陪伴日记",
+        "description": "每为队友实际恢复12生命，战后永久增加1治疗，无房间上限；合成保留成长。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "ragdoll",
+      "name": "陪伴照护",
+      "description": "治疗范围内生命比例最低的受伤友军，治疗量包含自身累计的永久治疗成长。",
+      "mana": 70,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.051,
+      0.085,
+      0.1445
+    ],
+    "magic_skill_ratio": [
+      0.06,
+      0.1,
+      0.17
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "狮子",
+    "rarity": 3,
+    "cost": 4,
+    "role": "近战集火组织者",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "lion",
+        "name": "狮王号令",
+        "description": "令附近最多2名近战伙伴各追加一次普攻，优先集火支援敌人；需满足伙伴自身射程，额外攻击不回蓝。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "lion",
+        "name": "合围破口",
+        "description": "普攻本轮号令目标时，降低其20%护甲4秒。每轮一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "lion",
+      "name": "狮王号令",
+      "description": "令附近最多2名近战伙伴各追加一次普攻，优先集火支援敌人；需满足伙伴自身射程，额外攻击不回蓝。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "snow_leopard",
+    "name": "雪豹",
+    "rarity": 3,
+    "cost": 4,
+    "role": "有限距离后排袭扰",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "snow_leopard",
+        "name": "踏雪扑袭",
+        "description": "扑向可抵达的后排，优先疗愈、号令和轰击者，造成180/210/240%攻击的物理伤害。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 224,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "snow_leopard",
+        "name": "雪爪破口",
+        "description": "扑袭后的首次普攻使该目标护甲降低22%，持续4秒。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "snow_leopard",
+      "name": "踏雪扑袭",
+      "description": "扑向可抵达的后排，优先疗愈、号令和轰击者，造成180/210/240%攻击的物理伤害。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 224,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "tiger",
+    "name": "老虎",
+    "rarity": 4,
+    "cost": 5,
+    "role": "持续猎杀单一强敌",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "tiger",
+        "name": "锁猎撕咬",
+        "description": "锁定范围内生命上限最高的敌人，连续重咬3次，每次造成100/115/130%攻击的物理伤害。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.2,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "tiger",
+        "name": "獠痕锁猎",
+        "description": "普攻猎物积攒獠痕，最多3层、持续4秒；主技能末次重咬每层增伤12%，消耗全部獠痕。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "tiger",
+      "name": "锁猎撕咬",
+      "description": "锁定范围内生命上限最高的敌人，连续重咬3次，每次造成100/115/130%攻击的物理伤害。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.2,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "black_cat",
+    "name": "黑猫",
+    "rarity": 1,
+    "cost": 2,
+    "role": "残血收割与击杀转场",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "black_cat",
+        "name": "暗巷追击",
+        "description": "追击附近生命比例最低的敌人，造成180/210/240%攻击的物理伤害；目标低于40%生命时增伤35%。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 224,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "black_cat",
+        "name": "夜行转场",
+        "description": "亲手击杀后提高35%移速3秒，击杀正式敌人另回20法力。每轮扑击最多一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "black_cat",
+      "name": "暗巷追击",
+      "description": "追击附近生命比例最低的敌人，造成180/210/240%攻击的物理伤害；目标低于40%生命时增伤35%。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 224,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "beagle",
+    "name": "比格犬",
+    "rarity": 0,
+    "cost": 1,
+    "role": "便宜单点削盾；用有限破障储备削去当前敌人的护盾",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "beagle",
+        "name": "嗅迹破障",
+        "description": "每3次普攻储备一次破障；下次命中带盾敌人时，额外削减100/120/140%攻击的护盾。最多储备1次。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "shiba",
+    "name": "柴犬",
+    "rarity": 1,
+    "cost": 2,
+    "role": "永久攻击成长；以二费基础逐步积累击杀攻击，合成保留各只成长",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "shiba",
+        "name": "勇气积累",
+        "description": "亲手击杀正式敌人，永久增加1攻击，无房间上限。每只独立积累，合成时相加；重试不重复计算同一敌人。"
+      },
+      {
+        "kind": "passive",
+        "mode": "shiba",
+        "name": "循弱追咬",
+        "description": "开战提高18/22/26%攻速5秒；普攻优先选择射程内生命最低的敌人。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "corgi",
+    "name": "柯基",
+    "rarity": 0,
+    "cost": 1,
+    "role": "单人近身护卫；替被突入的后排接走一发普攻",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "corgi",
+        "name": "短腿截护",
+        "description": "护卫最近远程队友，迎击贴近它的普通近战敌人，将敌人的下一次普攻引向自己。冷却3秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "fennec",
+    "name": "耳廓狐",
+    "rarity": 1,
+    "cost": 2,
+    "role": "辨影法术；对幽体和影子增伤",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "fennec",
+        "name": "辨影回声",
+        "description": "攻击当前目标，造成10.8/21/40.8%法强的魔法伤害；对幽体和影子伤害翻倍。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "fennec",
+      "name": "辨影回声",
+      "description": "攻击当前目标，造成10.8/21/40.8%法强的魔法伤害；对幽体和影子伤害翻倍。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.054,
+      0.09,
+      0.153
+    ],
+    "magic_skill_ratio": [
+      0.06,
+      0.1,
+      0.17
+    ]
+  },
+  {
+    "id": "wolf",
+    "name": "灰狼",
+    "rarity": 2,
+    "cost": 3,
+    "role": "近身残血收割",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "wolf",
+        "name": "追猎伤口",
+        "description": "普攻残血目标时，若其生命低于40%，追加35/45/55%攻击的物理伤害。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "arctic_fox",
+    "name": "北极狐",
+    "rarity": 3,
+    "cost": 4,
+    "role": "冰霜抑制普攻",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "arctic_fox",
+        "name": "凝霜结界",
+        "description": "在目标脚下留下4秒冰区，每秒对最多3名敌人造成3.882/6.471/11%法强的魔法伤害，并降低22%攻速。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "arctic_fox",
+      "name": "凝霜结界",
+      "description": "在目标脚下留下4秒冰区，每秒对最多3名敌人造成3.882/6.471/11%法强的魔法伤害，并降低22%攻速。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.069882,
+      0.116471,
+      0.198
+    ],
+    "magic_skill_ratio": [
+      0.077647,
+      0.129412,
+      0.22
+    ]
+  },
+  {
+    "id": "husky",
+    "name": "哈士奇",
+    "rarity": 2,
+    "cost": 3,
+    "role": "中费移动追猎；追上主动脱离接触的同一猎物",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "husky",
+        "name": "嗅迹追咬",
+        "description": "目标离开射程时，加速追踪3秒；重新接触后的首次普攻追加90%攻击的物理伤害。冷却5秒，可追踪闪现者。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "duck",
+    "name": "小黄鸭",
+    "rarity": 0,
+    "cost": 1,
+    "role": "低费法术补伤；用水泡打击紧邻目标",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "duck",
+        "name": "水泡串流",
+        "description": "水泡命中目标及附近另一敌人，各造成7.2/14.7/26.4%法强的魔法伤害。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "duck",
+      "name": "水泡串流",
+      "description": "水泡命中目标及附近另一敌人，各造成7.2/14.7/26.4%法强的魔法伤害。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.036,
+      0.063,
+      0.099
+    ],
+    "magic_skill_ratio": [
+      0.04,
+      0.07,
+      0.11
+    ]
+  },
+  {
+    "id": "penguin",
+    "name": "企鹅",
+    "rarity": 1,
+    "cost": 2,
+    "role": "单体雪球法伤；为前期阵容提供便宜法术与追击干扰",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "penguin",
+        "name": "冰雪球",
+        "description": "对目标造成14.04/27.3/53.04%法强的魔法伤害，并降低25%移速3秒。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "penguin",
+      "name": "冰雪球",
+      "description": "对目标造成14.04/27.3/53.04%法强的魔法伤害，并降低25%移速3秒。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.0702,
+      0.117,
+      0.1989
+    ],
+    "magic_skill_ratio": [
+      0.078,
+      0.13,
+      0.221
+    ]
+  },
+  {
+    "id": "crow",
+    "name": "乌鸦",
+    "rarity": 1,
+    "cost": 2,
+    "role": "远程抑疗与精英搜材；压住敌方回血，亲手击杀精英后获胜可获得装备组件",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "crow",
+        "name": "疫羽啄痕",
+        "description": "普攻使目标受到的治疗降低30/50/70%，持续4秒；重复命中刷新时间。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "rooster",
+    "name": "公鸡",
+    "rarity": 1,
+    "cost": 2,
+    "role": "晨哨清援兵",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "rooster",
+        "name": "晨哨扫群",
+        "description": "齐射一簇敌人，最多3名，各受135%攻击的物理伤害；对临时随从和幽体额外增伤30%。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "rooster",
+      "name": "晨哨扫群",
+      "description": "齐射一簇敌人，最多3名，各受135%攻击的物理伤害；对临时随从和幽体额外增伤30%。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "owl",
+    "name": "猫头鹰",
+    "rarity": 2,
+    "cost": 3,
+    "role": "蓄力远程重炮",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "owl",
+        "name": "月羽蓄矢",
+        "description": "蓄力射击高血量敌人，造成21.6/42/81.6%法强的魔法伤害；蓄力中受近战普攻或换目标时伤害降至55%。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 1.1,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "owl",
+      "name": "月羽蓄矢",
+      "description": "蓄力射击高血量敌人，造成21.6/42/81.6%法强的魔法伤害；蓄力中受近战普攻或换目标时伤害降至55%。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 1.1,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.054,
+      0.09,
+      0.153
+    ],
+    "magic_skill_ratio": [
+      0.06,
+      0.1,
+      0.17
+    ]
+  },
+  {
+    "id": "parrot",
+    "name": "鹦鹉",
+    "rarity": 2,
+    "cost": 3,
+    "role": "小范围沉默；压制敌人连续施法",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "parrot",
+        "name": "扰咒尖鸣",
+        "description": "尖鸣沉默当前目标及附近另一名敌人1.5/2/2.5秒，并打断施法；首领仅打断可中断引导。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "parrot",
+      "name": "扰咒尖鸣",
+      "description": "尖鸣沉默当前目标及附近另一名敌人1.5/2/2.5秒，并打断施法；首领仅打断可中断引导。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "ostrich",
+    "name": "鸵鸟",
+    "rarity": 2,
+    "cost": 3,
+    "role": "高生命目标重踢",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "ostrich",
+        "name": "破坚重踢",
+        "description": "满法力后，下次普攻追加目标10/15/20%最大生命的物理伤害。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 7.0,
+        "cast_time": 0.28,
+        "reserve": true,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "ostrich",
+      "name": "破坚重踢",
+      "description": "满法力后，下次普攻追加目标10/15/20%最大生命的物理伤害。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 7.0,
+      "cast_time": 0.28,
+      "reserve": true,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "red_crowned_crane",
+    "name": "丹顶鹤",
+    "rarity": 4,
+    "cost": 5,
+    "role": "有限目标危急群疗与持续恢复",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "red_crowned_crane",
+        "name": "鹤鸣急救",
+        "description": "范围内有友军低于35%生命时，强化治疗最多3名受伤友军；否则常规治疗生命比例最低的一名。",
+        "mana": 100,
+        "starting_mana": 10,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "red_crowned_crane",
+        "name": "鹤羽余温",
+        "description": "主技能实际治疗到的友军继续恢复3秒；离开治疗范围后停止。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "red_crowned_crane",
+      "name": "鹤鸣急救",
+      "description": "范围内有友军低于35%生命时，强化治疗最多3名受伤友军；否则常规治疗生命比例最低的一名。",
+      "mana": 100,
+      "starting_mana": 10,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.1955,
+      0.323,
+      0.5525
+    ],
+    "magic_skill_ratio": [
+      0.23,
+      0.38,
+      0.65
+    ]
+  },
+  {
+    "id": "black_bear",
+    "name": "黑熊",
+    "rarity": 1,
+    "cost": 2,
+    "role": "连续普攻承压；把密集的物理连击拖进抵挡窗口",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "black_bear",
+        "name": "厚掌架势",
+        "description": "短时间内连受3次普攻后，接下来3次普攻伤害降低25/29/33%。持续2秒，冷却6秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "panda",
+    "name": "熊猫",
+    "rarity": 2,
+    "cost": 3,
+    "role": "胜利耐久前排",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "panda",
+        "name": "抱竹守势",
+        "description": "开战获得20/24/28%最大生命的护盾6秒；首次低于35%生命时，再获得13/15/17%的护盾4秒。"
+      },
+      {
+        "kind": "passive",
+        "mode": "panda",
+        "name": "安稳成长",
+        "description": "上阵获胜且战末存活，永久增加3/5/8生命；每房间结算一次。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "brown_bear",
+    "name": "棕熊",
+    "rarity": 3,
+    "cost": 4,
+    "role": "邻近小队承压",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "brown_bear",
+        "name": "护住同伴",
+        "description": "为自身及附近最多2名友军提供23/27/31%最大生命的护盾，持续4.5秒。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "brown_bear",
+        "name": "挡在前面",
+        "description": "受近距普攻后，降低该攻击者对自身22%普攻伤害2.5秒。冷却3秒，只防最近触发的一名敌人。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "brown_bear",
+      "name": "护住同伴",
+      "description": "为自身及附近最多2名友军提供23/27/31%最大生命的护盾，持续4.5秒。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "polar_bear",
+    "name": "北极熊",
+    "rarity": 4,
+    "cost": 5,
+    "role": "自身重装抗压",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "polar_bear",
+        "name": "冰壳守势",
+        "description": "获得38/42/46%最大生命的护盾，并降低22%所受普攻伤害，持续5秒；守势期间不重复施放。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "polar_bear",
+        "name": "北地复苏",
+        "description": "守势自然结束且仍存活时，回复12%最大生命；护盾提前耗尽也可回复。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "polar_bear",
+      "name": "冰壳守势",
+      "description": "获得38/42/46%最大生命的护盾，并降低22%所受普攻伤害，持续5秒；守势期间不重复施放。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.189,
+      0.315,
+      0.54
+    ],
+    "magic_skill_ratio": [
+      0.21,
+      0.35,
+      0.6
+    ]
+  },
+  {
+    "id": "mouse",
+    "name": "老鼠",
+    "rarity": 0,
+    "cost": 1,
+    "role": "远程啃甲；低费持续暴露同一前排的护甲薄弱处",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "mouse",
+        "name": "啃开甲缝",
+        "description": "普攻降低目标5/6.5/8%护甲，最多3层，持续4秒；再次命中刷新持续时间。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "squirrel",
+    "name": "松鼠",
+    "rarity": 0,
+    "cost": 1,
+    "role": "近邻弹射输出；处理扎堆的小型单位",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "squirrel",
+        "name": "跳壳坚果",
+        "description": "每4次普攻向邻近另一敌人弹射，造成65/80/95%攻击的物理伤害，优先命中临时随从。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "chinchilla",
+    "name": "龙猫",
+    "rarity": 1,
+    "cost": 2,
+    "role": "胜利刷新券与近战过渡；用战斗胜利准备下一次商店调整",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "chinchilla",
+        "name": "凯旋预备",
+        "description": "上阵获胜后，下一个战斗商店的首次刷新免费。多只不叠加，重试不重复发放。"
+      },
+      {
+        "kind": "passive",
+        "mode": "chinchilla",
+        "name": "沙浴绒甲",
+        "description": "首次受到魔法生命伤害后，魔抗提高11/14/17，持续4秒。每场一次。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "capybara",
+    "name": "水豚",
+    "rarity": 2,
+    "cost": 3,
+    "role": "局部持续恢复",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "capybara",
+        "name": "安宁水域",
+        "description": "为附近生命比例最低的最多3名友军持续治疗4秒；离开范围后停止，同名效果不叠加。",
+        "mana": 70,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "capybara",
+      "name": "安宁水域",
+      "description": "为附近生命比例最低的最多3名友军持续治疗4秒；离开范围后停止，同名效果不叠加。",
+      "mana": 70,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.0425,
+      0.068,
+      0.119
+    ],
+    "magic_skill_ratio": [
+      0.05,
+      0.08,
+      0.14
+    ]
+  },
+  {
+    "id": "beaver",
+    "name": "河狸",
+    "rarity": 3,
+    "cost": 4,
+    "role": "周期筑垒与主坦保护",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "beaver",
+        "name": "筑坝护甲",
+        "description": "绑定附近生命上限最高的友军，为其提供25/29/33%最大生命的护盾5秒；超出范围时靠近搭档。",
+        "mana": 80,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "beaver",
+        "name": "固堤锚点",
+        "description": "搭档持有筑坝护盾时，可消耗部分护盾缩短一次普通拉取的距离。每轮一次，不影响首领强制位移。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "beaver",
+      "name": "筑坝护甲",
+      "description": "绑定附近生命上限最高的友军，为其提供25/29/33%最大生命的护盾5秒；超出范围时靠近搭档。",
+      "mana": 80,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "rabbit",
+    "name": "白兔",
+    "rarity": 0,
+    "cost": 1,
+    "role": "低血持续照护；帮助已经脱离爆发危险的队友慢慢恢复",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "rabbit",
+        "name": "细草调养",
+        "description": "为附近生命低于65%的友军施加4秒持续治疗；离开范围仍生效，恢复至65%时结束。",
+        "mana": 60,
+        "starting_mana": 10,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "rabbit",
+      "name": "细草调养",
+      "description": "为附近生命低于65%的友军施加4秒持续治疗；离开范围仍生效，恢复至65%时结束。",
+      "mana": 60,
+      "starting_mana": 10,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.0255,
+      0.0425,
+      0.0765
+    ],
+    "magic_skill_ratio": [
+      0.03,
+      0.05,
+      0.09
+    ]
+  },
+  {
+    "id": "lop_rabbit",
+    "name": "垂耳兔",
+    "rarity": 1,
+    "cost": 2,
+    "role": "近战接续护理；用自身普攻维持一名前线友军的恢复",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "lop_rabbit",
+        "name": "贴身护理",
+        "description": "每3次普攻治疗周围八格内一名受伤近战队友，并持续恢复3秒；离开八格范围后停止。冷却4秒。"
+      }
+    ],
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.034,
+      0.0595,
+      0.102
+    ],
+    "magic_skill_ratio": [
+      0.04,
+      0.07,
+      0.12
+    ]
+  },
+  {
+    "id": "goat",
+    "name": "山羊",
+    "rarity": 0,
+    "cost": 1,
+    "role": "反复顶线；冲撞并临时提高护甲",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "goat",
+        "name": "低角顶线",
+        "description": "普攻追加90/105/120%攻击的物理伤害并推开普通敌人，自身护甲提高8/11/14，持续4秒。冷却6秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "zebra",
+    "name": "斑马",
+    "rarity": 0,
+    "cost": 1,
+    "role": "助跑开路；用一次真实追击后的冲撞取得接敌优势",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "zebra",
+        "name": "斑纹助跑",
+        "description": "追击一段距离后储备冲撞，下次普攻追加100/120/140%攻击的物理伤害。最多储备1次，兑现后重新助跑。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "pig",
+    "name": "小猪",
+    "rarity": 0,
+    "cost": 1,
+    "role": "胜利资源位；不移动、不普攻，上阵获胜后获得金币",
+    "role_key": "tank",
+    "can_attack": false,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "pig",
+        "name": "安静守候",
+        "description": "自身不移动、不普攻。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "deer",
+    "name": "梅花鹿",
+    "rarity": 1,
+    "cost": 2,
+    "role": "定点群体续航；护理能站住位置的前线小组",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "deer",
+        "name": "回春草地",
+        "description": "在附近受伤近战友军脚下铺设治疗草地，持续4秒；每秒治疗其中生命比例最低的最多2名友军。",
+        "mana": 60,
+        "starting_mana": 10,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "deer",
+      "name": "回春草地",
+      "description": "在附近受伤近战友军脚下铺设治疗草地，持续4秒；每秒治疗其中生命比例最低的最多2名友军。",
+      "mana": 60,
+      "starting_mana": 10,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.0425,
+      0.068,
+      0.119
+    ],
+    "magic_skill_ratio": [
+      0.05,
+      0.08,
+      0.14
+    ]
+  },
+  {
+    "id": "alpaca",
+    "name": "羊驼",
+    "rarity": 2,
+    "cost": 3,
+    "role": "远程射手牵制",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "alpaca",
+        "name": "警戒口水",
+        "description": "受到远程普攻并损失生命后，反击造成5.85/9.75/16.9%法强的魔法伤害并缴械攻击者1.3秒。冷却2.5秒。"
+      }
+    ],
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.081,
+      0.135,
+      0.234
+    ],
+    "magic_skill_ratio": [
+      0.09,
+      0.15,
+      0.26
+    ]
+  },
+  {
+    "id": "sheep",
+    "name": "绵羊",
+    "rarity": 0,
+    "cost": 1,
+    "role": "局部法术承压；用有限绒衣减少生命损失与汲取回血",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "sheep",
+        "name": "暖绒两衫",
+        "description": "开战保护自己和最近伙伴，使接下来2次魔法伤害降低22/26/30%；最多持续7秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "cow",
+    "name": "奶牛",
+    "rarity": 3,
+    "cost": 4,
+    "role": "近旁前排持续补给",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "cow",
+        "name": "鲜乳补给",
+        "description": "为自身及附近最多2名受伤近战友军持续治疗4秒；离开范围后停止。",
+        "mana": 90,
+        "starting_mana": 10,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "cow",
+        "name": "储乳回甘",
+        "description": "受到近距普攻后，下一轮鲜乳补给对自身的治疗提高35%，不叠加。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "cow",
+      "name": "鲜乳补给",
+      "description": "为自身及附近最多2名受伤近战友军持续治疗4秒；离开范围后停止。",
+      "mana": 90,
+      "starting_mana": 10,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.106857,
+      0.173643,
+      0.300536
+    ],
+    "magic_skill_ratio": [
+      0.125714,
+      0.204286,
+      0.353571
+    ]
+  },
+  {
+    "id": "rhino",
+    "name": "犀牛",
+    "rarity": 2,
+    "cost": 3,
+    "role": "有限路径冲撞",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "rhino",
+        "name": "犀角冲线",
+        "description": "沿直线冲撞最多3名敌人，造成物理伤害并打断普通敌人；优先引导者。首领仅可打断明确可中断的引导。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 224,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "rhino",
+        "name": "稳住犀角",
+        "description": "受到普通拉取时缩短位移距离，仍承受伤害；不影响首领强制位移。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "rhino",
+      "name": "犀角冲线",
+      "description": "沿直线冲撞最多3名敌人，造成物理伤害并打断普通敌人；优先引导者。首领仅可打断明确可中断的引导。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 224,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "hippo",
+    "name": "河马",
+    "rarity": 2,
+    "cost": 3,
+    "role": "身边区域守线",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "hippo",
+        "name": "河岸震荡",
+        "description": "震荡附近最多3名敌人，造成155%攻击的物理伤害，并降低25%攻速3秒；对首领减弱。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "hippo",
+        "name": "厚皮守岸",
+        "description": "受近距普攻后，降低该攻击者对自身22%普攻伤害2.5秒。冷却3秒，只防最近触发的一名敌人。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "hippo",
+      "name": "河岸震荡",
+      "description": "震荡附近最多3名敌人，造成155%攻击的物理伤害，并降低25%攻速3秒；对首领减弱。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "elephant",
+    "name": "大象",
+    "rarity": 4,
+    "cost": 5,
+    "role": "近旁群盾与前方控场",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "elephant",
+        "name": "象群踏阵",
+        "description": "践踏前方最多3名敌人，造成105%攻击的物理伤害，降低25%攻速2秒并短暂打断普通敌人；首领免疫打断。",
+        "mana": 100,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "elephant",
+        "name": "长鼻庇护",
+        "description": "踏阵命中后，为自身及附近最多2名友军提供22/25/28%最大生命的护盾4秒。每轮一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "elephant",
+      "name": "象群踏阵",
+      "description": "践踏前方最多3名敌人，造成105%攻击的物理伤害，降低25%攻速2秒并短暂打断普通敌人；首领免疫打断。",
+      "mana": 100,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "giraffe",
+    "name": "长颈鹿",
+    "rarity": 3,
+    "cost": 4,
+    "role": "超远程单点持续射击",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "giraffe",
+        "name": "高枝点射",
+        "description": "优先点射范围内支援敌人，连续3发，每发100/115/130%攻击的物理伤害；移动或失去目标时停止。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.2,
+        "reserve": false,
+        "range": 352,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "giraffe",
+        "name": "高地优势",
+        "description": "普攻和主技能命中距离越远，伤害越高，最多提高30%；贴身无加成。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "giraffe",
+      "name": "高枝点射",
+      "description": "优先点射范围内支援敌人，连续3发，每发100/115/130%攻击的物理伤害；移动或失去目标时停止。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.2,
+      "reserve": false,
+      "range": 352,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "gorilla",
+    "name": "大猩猩",
+    "rarity": 3,
+    "cost": 4,
+    "role": "近战清杂；用面向敌群的重拳处理临时随从",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "gorilla",
+        "name": "扫地重拳",
+        "description": "重拳横扫面前最多3名敌人，造成150%攻击的物理伤害；被命中的临时随从额外缴械1.2秒。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "gorilla",
+      "name": "扫地重拳",
+      "description": "重拳横扫面前最多3名敌人，造成150%攻击的物理伤害；被命中的临时随从额外缴械1.2秒。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "macaque",
+    "name": "猕猴",
+    "rarity": 1,
+    "cost": 2,
+    "role": "单目标持续缠斗",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "macaque",
+        "name": "攀枝缠斗",
+        "description": "连续普攻同一目标，每层提高5/6/7%普攻伤害，最多5层；换目标或4秒未命中清空。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "golden_monkey",
+    "name": "金丝猴",
+    "rarity": 4,
+    "cost": 5,
+    "role": "小组远程支援",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "golden_monkey",
+        "name": "树冠协射",
+        "description": "支援附近最多2名远程友军，其5秒内下次普攻附带23.164/38.055/66.182%法强的魔法伤害。",
+        "mana": 80,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "golden_monkey",
+        "name": "圣林回响",
+        "description": "协射命中且伙伴仍存活、仍在支援范围内时，治疗这名伙伴一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "golden_monkey",
+      "name": "树冠协射",
+      "description": "支援附近最多2名远程友军，其5秒内下次普攻附带23.164/38.055/66.182%法强的魔法伤害。",
+      "mana": 80,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.151455,
+      0.248818,
+      0.432727
+    ],
+    "magic_skill_ratio": [
+      0.178182,
+      0.292727,
+      0.509091
+    ]
+  },
+  {
+    "id": "turtle",
+    "name": "乌龟",
+    "rarity": 0,
+    "cost": 1,
+    "role": "承压护卫；以间歇缩壳换取稳住前排的时间",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "turtle",
+        "name": "缩壳",
+        "description": "受到普攻后缩壳2.5秒，护甲提高11/14/17，期间停止移动和普攻。冷却6秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "frog",
+    "name": "青蛙",
+    "rarity": 0,
+    "cost": 1,
+    "role": "低费单体攻速干扰；压住依靠普攻的小型敌人",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "frog",
+        "name": "黏舌迟滞",
+        "description": "对目标造成4.8/8.4/13.2%法强的魔法伤害，并降低22/26/30%攻速3秒。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "frog",
+      "name": "黏舌迟滞",
+      "description": "对目标造成4.8/8.4/13.2%法强的魔法伤害，并降低22/26/30%攻速3秒。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.036,
+      0.063,
+      0.099
+    ],
+    "magic_skill_ratio": [
+      0.04,
+      0.07,
+      0.11
+    ]
+  },
+  {
+    "id": "gecko",
+    "name": "壁虎",
+    "cost": 1,
+    "rarity": 0,
+    "role": "低费近战；断尾护身，抵御一轮爆发",
+    "role_key": "tank",
+    "can_attack": true,
+    "uses_ability_power": false,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "gecko",
+        "name": "断尾脱身",
+        "description": "首次低于40%生命时，获得自身最大生命25%/30%/35%的护盾与20%移速，持续3秒。每场一次。"
+      }
+    ]
+  },
+  {
+    "id": "crocodile",
+    "name": "鳄鱼",
+    "cost": 4,
+    "rarity": 3,
+    "role": "近战前排；单点咬击并压制敌人的攻击节奏",
+    "role_key": "tank",
+    "can_attack": true,
+    "uses_ability_power": false,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "crocodile",
+        "name": "鳄口锁咬",
+        "description": "咬住当前目标，造成180/210/240%攻击的物理伤害，并使目标攻速降低20%，持续2秒。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "crocodile",
+      "name": "鳄口锁咬",
+      "description": "咬住当前目标，造成180/210/240%攻击的物理伤害，并使目标攻速降低20%，持续2秒。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    }
+  },
+  {
+    "id": "otter",
+    "name": "海獭",
+    "rarity": 0,
+    "cost": 1,
+    "role": "开场保护；为最近友军提供护盾",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "otter",
+        "name": "漂木护航",
+        "description": "开战为最近的友军提供其12/16/20%最大生命的护盾，持续8秒。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "crab",
+    "name": "螃蟹",
+    "rarity": 1,
+    "cost": 2,
+    "role": "单体缴械与拾荒；压住敌方普攻，通过参战胜利积累装备组件",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "crab",
+        "name": "双钳缴械",
+        "description": "造成180/210/240%攻击的物理伤害，缴械1.4/1.6/1.8秒，阻止新普攻及号令追加攻击；首领改为攻速降低。",
+        "mana": 60,
+        "starting_mana": 0,
+        "min_interval": 4.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "crab",
+        "name": "硬壳接阵",
+        "description": "首次受到普攻前，护甲提高9/12/15，持续3秒。每场一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "crab",
+      "name": "双钳缴械",
+      "description": "造成180/210/240%攻击的物理伤害，缴械1.4/1.6/1.8秒，阻止新普攻及号令追加攻击；首领改为攻速降低。",
+      "mana": 60,
+      "starting_mana": 0,
+      "min_interval": 4.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "seal",
+    "name": "海豹",
+    "rarity": 2,
+    "cost": 3,
+    "role": "定向浪击穿群",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "seal",
+        "name": "踏浪直击",
+        "description": "水浪穿透最多3名敌人，首个目标受到10.8/21/40.8%法强的魔法伤害，每次穿透递减20%。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "seal",
+      "name": "踏浪直击",
+      "description": "水浪穿透最多3名敌人，首个目标受到10.8/21/40.8%法强的魔法伤害，每次穿透递减20%。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.054,
+      0.09,
+      0.153
+    ],
+    "magic_skill_ratio": [
+      0.06,
+      0.1,
+      0.17
+    ]
+  },
+  {
+    "id": "dolphin",
+    "name": "海豚",
+    "rarity": 2,
+    "cost": 3,
+    "role": "有限连锁解封",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "dolphin",
+        "name": "净水回响",
+        "description": "治疗生命比例最低的友军并净化普通封印、迟缓、破甲和枯萎；向近邻弹跳，最多3名，治疗逐次递减25%。",
+        "mana": 80,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "dolphin",
+      "name": "净水回响",
+      "description": "治疗生命比例最低的友军并净化普通封印、迟缓、破甲和枯萎；向近邻弹跳，最多3名，治疗逐次递减25%。",
+      "mana": 80,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.085,
+      0.1445,
+      0.255
+    ],
+    "magic_skill_ratio": [
+      0.1,
+      0.17,
+      0.3
+    ]
+  },
+  {
+    "id": "manatee",
+    "name": "海牛",
+    "rarity": 3,
+    "cost": 4,
+    "role": "小范围灾后恢复",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "manatee",
+        "name": "回潮",
+        "description": "治疗附近生命比例最低的最多2名受伤友军，可治疗自己。",
+        "mana": 80,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "manatee",
+        "name": "潮痕抚平",
+        "description": "附近友军受敌方技能伤害后留下潮痕5秒；下一次回潮对其治疗提高35%，随后消耗潮痕。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "manatee",
+      "name": "回潮",
+      "description": "治疗附近生命比例最低的最多2名受伤友军，可治疗自己。",
+      "mana": 80,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.0935,
+      0.153,
+      0.2635
+    ],
+    "magic_skill_ratio": [
+      0.11,
+      0.18,
+      0.31
+    ]
+  },
+  {
+    "id": "orca",
+    "name": "虎鲸",
+    "rarity": 4,
+    "cost": 5,
+    "role": "单体魔法破坚",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "orca",
+        "name": "深潮声击",
+        "description": "冲击目标，造成64.4/121.6/237.6%法强的魔法伤害，并降低18%魔抗4秒。",
+        "mana": 90,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "orca",
+        "name": "声压裂缝",
+        "description": "主技能命中使目标魔抗降低18%，持续4秒，不叠加。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "orca",
+      "name": "深潮声击",
+      "description": "冲击目标，造成64.4/121.6/237.6%法强的魔法伤害，并降低18%魔抗4秒。",
+      "mana": 90,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.207,
+      0.342,
+      0.594
+    ],
+    "magic_skill_ratio": [
+      0.23,
+      0.38,
+      0.66
+    ]
+  },
+  {
+    "id": "blue_whale",
+    "name": "蓝鲸",
+    "rarity": 4,
+    "cost": 5,
+    "role": "有准备过程的范围法术清场",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "blue_whale",
+        "name": "潮声共鸣",
+        "description": "蓄力1.1秒轰击锁定区域，对最多5名敌人造成40/75.9/148.2%法强的魔法伤害；临时随从额外增伤25%。",
+        "mana": 100,
+        "starting_mana": 0,
+        "min_interval": 6.0,
+        "cast_time": 1.1,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "blue_whale",
+        "name": "潮声辨影",
+        "description": "潮鸣优先命中临时随从、幽体和影子，对其伤害提高25%。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "blue_whale",
+      "name": "潮声共鸣",
+      "description": "蓄力1.1秒轰击锁定区域，对最多5名敌人造成40/75.9/148.2%法强的魔法伤害；临时随从额外增伤25%。",
+      "mana": 100,
+      "starting_mana": 0,
+      "min_interval": 6.0,
+      "cast_time": 1.1,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.18,
+      0.297,
+      0.513
+    ],
+    "magic_skill_ratio": [
+      0.2,
+      0.33,
+      0.57
+    ]
+  },
+  {
+    "id": "red_panda",
+    "name": "小熊猫",
+    "rarity": 1,
+    "cost": 2,
+    "role": "闪避反击；以灵巧身法对抗普攻敌人",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "red_panda",
+        "name": "灵巧反击",
+        "description": "有15/20/25%概率闪避普攻；闪避后，下次普攻追加60/80/100%攻击的物理伤害，最多储备一次。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "raccoon",
+    "name": "浣熊",
+    "rarity": 1,
+    "cost": 2,
+    "role": "近身牵制与胜利赏金；亲手击杀正式敌人，获胜后兑现有限金币",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "raccoon",
+        "name": "顺手牵制",
+        "description": "满法力后，下次普攻追加100%攻击的物理伤害，并使敌人下次普攻伤害降低28%。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": true,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "raccoon",
+      "name": "顺手牵制",
+      "description": "满法力后，下次普攻追加100%攻击的物理伤害，并使敌人下次普攻伤害降低28%。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": true,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "sloth",
+    "name": "树懒",
+    "cost": 2,
+    "rarity": 1,
+    "role": "慢速前排；以间歇自愈维持阵线",
+    "role_key": "tank",
+    "can_attack": true,
+    "uses_ability_power": false,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "sloth",
+        "name": "稳枝休憩",
+        "description": "每6秒恢复自身最大生命6%/8%/10%，仅在受伤时生效。"
+      }
+    ]
+  },
+  {
+    "id": "koala",
+    "name": "考拉",
+    "rarity": 2,
+    "cost": 3,
+    "role": "贴身单体牵制",
+    "role_key": "tank",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "koala",
+        "name": "缠抱牵制",
+        "description": "缠抱近敌2秒，使普通敌人减速、缴械；可打断明确可中断的引导。远离后解除，首领只受攻速降低。",
+        "mana": 80,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 96,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "koala",
+        "name": "桉叶稳抱",
+        "description": "首次普攻命中本轮缠抱目标，获得13%最大生命的护盾3秒。每轮一次。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "koala",
+      "name": "缠抱牵制",
+      "description": "缠抱近敌2秒，使普通敌人减速、缴械；可打断明确可中断的引导。远离后解除，首领只受攻速降低。",
+      "mana": 80,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 96,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": false
+  },
+  {
+    "id": "kangaroo",
+    "name": "袋鼠",
+    "rarity": 3,
+    "cost": 4,
+    "role": "近距危急搭救",
+    "role_key": "heal",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "kangaroo",
+        "name": "育儿袋救援",
+        "description": "将附近生命低于35%的友军带向安全空位，并治疗。每名友军每场只位移一次。",
+        "mana": 80,
+        "starting_mana": 10,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 128,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "kangaroo",
+        "name": "护袋余温",
+        "description": "救援成功落地后，伙伴接下来一次所受普攻伤害降低25%。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "kangaroo",
+      "name": "育儿袋救援",
+      "description": "将附近生命低于35%的友军带向安全空位，并治疗。每名友军每场只位移一次。",
+      "mana": 80,
+      "starting_mana": 10,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 128,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.1275,
+      0.2125,
+      0.3655
+    ],
+    "magic_skill_ratio": [
+      0.15,
+      0.25,
+      0.43
+    ]
+  },
+  {
+    "id": "hedgehog",
+    "name": "刺猬",
+    "rarity": 0,
+    "cost": 1,
+    "role": "近战反伤；惩罚高攻速近战敌人",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "passive",
+        "mode": "hedgehog",
+        "name": "卷刺回击",
+        "description": "受到近战普攻并损失生命后，立即反刺攻击者，造成65%攻击的物理伤害。"
+      }
+    ],
+    "uses_ability_power": false
+  },
+  {
+    "id": "meerkat",
+    "name": "狐獴",
+    "rarity": 0,
+    "cost": 1,
+    "role": "永久法强成长；参战后稳定积累法术能力",
+    "role_key": "damage",
+    "can_attack": true,
+    "passives": [
+      {
+        "kind": "active",
+        "mode": "meerkat",
+        "name": "巡林沙弹",
+        "description": "向当前目标发射沙弹，造成8.471/16.059/31.059%法强的魔法伤害。",
+        "mana": 70,
+        "starting_mana": 0,
+        "min_interval": 5.0,
+        "cast_time": 0.28,
+        "reserve": false,
+        "range": 256,
+        "amount": [
+          1.8,
+          2.1,
+          2.4
+        ]
+      },
+      {
+        "kind": "passive",
+        "mode": "meerkat",
+        "name": "巡林心得",
+        "description": "每场参战后永久增加2/3/5法强，无需获胜或存活；同一房间只结算一次，合成保留。"
+      }
+    ],
+    "active_skill": {
+      "kind": "active",
+      "mode": "meerkat",
+      "name": "巡林沙弹",
+      "description": "向当前目标发射沙弹，造成8.471/16.059/31.059%法强的魔法伤害。",
+      "mana": 70,
+      "starting_mana": 0,
+      "min_interval": 5.0,
+      "cast_time": 0.28,
+      "reserve": false,
+      "range": 256,
+      "amount": [
+        1.8,
+        2.1,
+        2.4
+      ]
+    },
+    "uses_ability_power": true,
+    "magic_attack_ratio": [
+      0.042353,
+      0.068824,
+      0.116471
+    ],
+    "magic_skill_ratio": [
+      0.047059,
+      0.076471,
+      0.129412
+    ]
+  }
+]

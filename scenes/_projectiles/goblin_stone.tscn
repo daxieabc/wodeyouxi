@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://components/projectile.gd" id="1"]
+[ext_resource type="Script" path="res://components/hitbox.gd" id="2"]
+[sub_resource type="CircleShape2D" id="Shape"]
+radius = 4.0
+[node name="goblin_stone" type="Node2D"]
+script = ExtResource("1")
+speed = 280
+[node name="Outline" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-5,-3, -2,-5, 3,-4, 5,0, 3,4, -2,5, -5,2)
+color = Color(0.25,0.27,0.25,1)
+[node name="Highlight" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-2,-3, 2,-3, 3,0, -2,1)
+color = Color(0.6,0.63,0.57,1)
+[node name="HitBox" type="Area2D" parent="."]
+script = ExtResource("2")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+shape = SubResource("Shape")
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+

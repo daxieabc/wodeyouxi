@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/skull_bone_shard.tscn" id="projectile"]
+
+[resource]
+script = ExtResource("1")
+name = "枯骨猎弓手"
+unit_id = "bone_archer"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/bone_archer/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/bone_archer/tier1_frames.tres"
+max_health = Array[int]([76, 126, 202])
+attack_damage = Array[int]([15, 24, 38])
+attack_speed = 0.8
+armor = 2
+magic_resist = 4
+attack_range = 5
+body_size = 1
+ranged_attack = ExtResource("projectile")
+sprite_content_extent = 96.0
+sprite_anchor = Vector2(0.5, 0.8515625)
+
+metadata/enemy_balance_v2 = true

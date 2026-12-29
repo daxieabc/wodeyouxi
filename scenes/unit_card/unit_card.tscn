@@ -1,0 +1,141 @@
+[gd_scene load_steps=4 format=3 uid="uid://vdsh8er0jfuo"]
+
+[ext_resource type="Script" path="res://scenes/unit_card/unit_card.gd" id="1"]
+[ext_resource type="Resource" path="res://data/units/orange_cat.tres" id="2"]
+[ext_resource type="AudioStream" path="res://assets/sfx/interface/buy.wav" id="3"]
+
+[node name="UnitCard" type="Button"]
+custom_minimum_size = Vector2(234, 84)
+offset_right = 234.0
+offset_bottom = 84.0
+texture_filter = 1
+mouse_default_cursor_shape = 2
+script = ExtResource("1")
+unit_stats = ExtResource("2")
+buy_sound = ExtResource("3")
+
+[node name="BackDrop" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="RarityStripe" type="ColorRect" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 8.0
+offset_bottom = 78.0
+mouse_filter = 2
+
+[node name="PortraitPaper" type="ColorRect" parent="BackDrop"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 78.0
+offset_bottom = 74.0
+mouse_filter = 2
+color = Color(0.84, 0.90, 0.82, 1)
+
+[node name="UnitIcon" type="TextureRect" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 13.0
+offset_top = 9.0
+offset_right = 77.0
+offset_bottom = 73.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="UnitName" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 82.0
+offset_top = 5.0
+offset_right = 184.0
+offset_bottom = 29.0
+mouse_filter = 2
+text = "橘猫"
+
+[node name="Price" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 184.0
+offset_top = 5.0
+offset_right = 224.0
+offset_bottom = 29.0
+mouse_filter = 2
+horizontal_alignment = 2
+text = "1 金"
+
+[node name="Traits" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 82.0
+offset_top = 27.0
+offset_right = 224.0
+offset_bottom = 49.0
+mouse_filter = 2
+text = "猫科 · 决斗家"
+
+[node name="Range" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 82.0
+offset_top = 52.0
+offset_right = 154.0
+offset_bottom = 76.0
+mouse_filter = 2
+text = "物理 · 近战"
+
+[node name="PurchaseHint" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 158.0
+offset_top = 52.0
+offset_right = 224.0
+offset_bottom = 76.0
+mouse_filter = 2
+text = ""
+
+[node name="OwnedBadge" type="Label" parent="BackDrop"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 13.0
+offset_top = 59.0
+offset_right = 77.0
+offset_bottom = 79.0
+mouse_filter = 2
+horizontal_alignment = 1
+text = "已有×1"
+
+[node name="EmptyPlaceholder" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+mouse_filter = 2
+color = Color(0.89, 0.92, 0.86, 1)
+
+[node name="EmptyTitle" type="Label" parent="EmptyPlaceholder"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 26.0
+offset_right = 226.0
+offset_bottom = 50.0
+mouse_filter = 2
+text = "已招募"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

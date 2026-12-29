@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_leaf.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://scenes/_abilities/animal_skill.tscn" id="animal_skill"]
+
+[resource]
+script = ExtResource("1")
+name = "梅花鹿"
+unit_id = "deer"
+rarity = 1
+gold_cost = 2
+skin_texture_path = "res://assets/animals/deer/portrait.tres"
+sprite_frames_path = "res://assets/animals/deer/tier1_frames.tres"
+max_health = Array[int]([46, 83, 145])
+attack_damage = Array[int]([0, 0, 0])
+attack_speed = 0.9
+armor = 6
+magic_resist = 8
+attack_range = 3
+ranged_attack = ExtResource("6")
+starting_mana = 10
+max_mana = 60
+ability_power = 100
+tier2_frames_path = "res://assets/animals/deer/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/deer/tier3_frames.tres"
+sprite_content_extent = 151.96026490066225
+tier2_content_extent = 152.98013245033113
+tier3_content_extent = 152.98013245033113
+sprite_anchor = Vector2(0.5, 0.8479166666666668)
+body_size = 2
+visual_scale = 1.0
+
+ability = ExtResource("animal_skill")
+
+magic_attack_ratio = Array[float]([0.0425, 0.068, 0.119])
+
+magic_skill_ratio = Array[float]([0.05, 0.08, 0.14])

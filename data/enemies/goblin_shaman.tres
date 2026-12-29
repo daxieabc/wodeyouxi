@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/goblin_spark.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+name = "哥布林萨满"
+unit_id = "goblin_shaman"
+rarity = 0
+skin_texture_path = "res://assets/units/core/enemies/goblin_shaman/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/goblin_shaman/tier1_frames.tres"
+team = 1
+max_health = Array[int]([38, 63, 101])
+attack_damage = Array[int]([4, 7, 10])
+attack_speed = 0.8
+armor = 3
+magic_resist = 16
+attack_range = 3
+ranged_attack = ExtResource("4")
+max_mana = 0
+starting_mana = 0
+sprite_content_extent = 107.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+body_size = 0
+
+metadata/enemy_balance_v2 = true

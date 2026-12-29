@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BattleStatsPool" load_steps=12 format=3 uid="uid://cuyv4svmdc7ee"]
+
+[ext_resource type="Script" uid="uid://de1nosav165u5" path="res://data/battle_stats/battle_stats.gd" id="1_btl"]
+[ext_resource type="Script" uid="uid://djebwim00id3q" path="res://data/battle_stats/battle_stats_pool.gd" id="2_pool"]
+[ext_resource type="Resource" uid="uid://orpd3adtua22" path="res://data/battle_stats/battles/floor1_tier1_zombies.tres" id="3_zombies"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_2slimes.tres" id="4_2slimes"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_3bats.tres" id="5_3bats"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_slime_2bats.tres" id="6_slime2bats"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_2snakes_bat.tres" id="7_2snakes"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_warrior_archer.tres" id="8_warrior_archer"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_mage_2warriors.tres" id="9_mage2warriors"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_zombie_snake_bat.tres" id="10_zombie_snake"]
+[ext_resource type="Resource" path="res://data/battle_stats/battles/floor1_archer_mage_slime.tres" id="11_archer_mage"]
+
+[resource]
+script = ExtResource("2_pool")
+pool = Array[ExtResource("1_btl")]([ExtResource("3_zombies"), ExtResource("4_2slimes"), ExtResource("5_3bats"), ExtResource("6_slime2bats"), ExtResource("7_2snakes"), ExtResource("8_warrior_archer"), ExtResource("9_mage2warriors"), ExtResource("10_zombie_snake"), ExtResource("11_archer_mage")])

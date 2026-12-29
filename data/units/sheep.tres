@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="stats"]
+
+[ext_resource type="PackedScene" path="res://scenes/_projectiles/animal_leaf.tscn" id="animal_basic_projectile"]
+
+[resource]
+script = ExtResource("stats")
+name = "绵羊"
+unit_id = "sheep"
+rarity = 0
+gold_cost = 1
+skin_texture_path = "res://assets/animals/sheep/portrait.tres"
+sprite_frames_path = "res://assets/animals/sheep/tier1_frames.tres"
+tier2_frames_path = "res://assets/animals/sheep/tier2_frames.tres"
+tier3_frames_path = "res://assets/animals/sheep/tier3_frames.tres"
+body_size = 1
+max_health = Array[int]([38, 69, 122])
+attack_damage = Array[int]([3, 5, 8])
+attack_speed = 0.8
+attack_range = 2
+armor = 5
+magic_resist = 9
+ability_power = 0
+max_mana = 0
+starting_mana = 0
+sprite_content_extent = 65.86666666666667
+tier2_content_extent = 68.88311688311688
+tier3_content_extent = 70.35000000000001
+sprite_anchor = Vector2(0.5, 0.8517857142857144)
+visual_scale = 1.0
+
+ranged_attack = ExtResource("animal_basic_projectile")

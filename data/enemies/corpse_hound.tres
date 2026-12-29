@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/units/unit_stats.gd" id="1"]
+[resource]
+script = ExtResource("1")
+name = "腐骨猎犬"
+unit_id = "corpse_hound"
+rarity = 0
+team = 1
+skin_texture_path = "res://assets/units/core/enemies/corpse_hound/portrait.tres"
+sprite_frames_path = "res://assets/units/core/enemies/corpse_hound/tier1_frames.tres"
+max_health = Array[int]([90, 148, 238])
+attack_damage = Array[int]([12, 19, 30])
+attack_speed = 1.1
+armor = 4
+magic_resist = 3
+attack_range = 1
+body_size = 1
+sprite_content_extent = 104.0
+sprite_anchor = Vector2(0.5, 0.8529411764705882)
+
+metadata/enemy_balance_v2 = true
